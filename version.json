@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.5",
+  "versionCode": 9,
+  "versionName": "2.6",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Neu: Pro & Contra je Aktie aus 9 getrennten Quellen (Kurs, Markt, heute, Rückrechnung, Quartalszahlen, Insider, SEC-Meldungen, News, Analysten), gewichtet nach Verlässlichkeit. Mit eigenem Claude-Schlüssel wägt die KI ab, auch im Autopilot vor jedem Kauf. Prüfung genau zum Kerzenschluss, Wiederholung bei Netzfehlern, Strategie-Labor wöchentlich automatisch."
+  "notes": "Neu: Profis vergleichen. Die Depots von Buffett, Burry, Ackman, Druckenmiller und weiteren aus ihren amtlichen SEC-Meldungen, gegen deine Aktien, mit nachgerechneter Rendite gegen den S&P 500 und dein Konto. Dazu Firmenlogos bei allen Aktien, Fotos der Investoren und Abgeordneten und Icons in allen Bereichen."
 }
