@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "2.3",
+  "versionCode": 7,
+  "versionName": "2.4",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Strategie-Labor: testet 1.728 Einstellungen auf 60 Tagen echter Kurse und prüft die beste auf getrennten Tagen. Neue Standard-Filter (Volumen, VWAP, Gesamtmarkt, Einstieg bis 11:30) und Aktien im Fokus für den Auto-Modus."
+  "notes": "Die App heißt jetzt Orbit. Neu: der Autopilot in der Mitte der Leiste. Aktie wählen, den Rest macht die App: News, Einstieg, Stop und Ziel, Zeitmaschine, Risiko-Prüfung, Order, Alarme, Glattstellen. Bei Echtgeld bestätigst du die Order selbst."
 }
