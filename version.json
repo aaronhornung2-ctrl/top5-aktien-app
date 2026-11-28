@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.4",
+  "versionCode": 8,
+  "versionName": "2.5",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Die App heißt jetzt Orbit. Neu: der Autopilot in der Mitte der Leiste. Aktie wählen, den Rest macht die App: News, Einstieg, Stop und Ziel, Zeitmaschine, Risiko-Prüfung, Order, Alarme, Glattstellen. Bei Echtgeld bestätigst du die Order selbst."
+  "notes": "Neu: Pro & Contra je Aktie aus 9 getrennten Quellen (Kurs, Markt, heute, Rückrechnung, Quartalszahlen, Insider, SEC-Meldungen, News, Analysten), gewichtet nach Verlässlichkeit. Mit eigenem Claude-Schlüssel wägt die KI ab, auch im Autopilot vor jedem Kauf. Prüfung genau zum Kerzenschluss, Wiederholung bei Netzfehlern, Strategie-Labor wöchentlich automatisch."
 }
