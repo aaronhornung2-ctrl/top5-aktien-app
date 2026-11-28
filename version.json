@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2.2",
+  "versionCode": 6,
+  "versionName": "2.3",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Auto-Modus (Day-Trading → Auto-Modus): sucht Eröffnungs-Ausbrüche, meldet Signale und kauft auf Wunsch selbst, aber nur mit Übungsgeld. Neu: Echtgeld über Alpaca (Einstellungen → Broker: Echtgeld). Jede Echtgeld-Order bestätigst du einzeln."
+  "notes": "Strategie-Labor: testet 1.728 Einstellungen auf 60 Tagen echter Kurse und prüft die beste auf getrennten Tagen. Neue Standard-Filter (Volumen, VWAP, Gesamtmarkt, Einstieg bis 11:30) und Aktien im Fokus für den Auto-Modus."
 }
