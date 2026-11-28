@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2.1",
+  "versionCode": 5,
+  "versionName": "2.2",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Alpaca Paper anbinden: Orders für US-Aktien gehen auf Wunsch an dein Alpaca-Übungskonto (echter Broker, Übungsgeld). Einrichten unter Mehr → Einstellungen → Broker."
+  "notes": "Auto-Modus (Day-Trading → Auto-Modus): sucht Eröffnungs-Ausbrüche, meldet Signale und kauft auf Wunsch selbst, aber nur mit Übungsgeld. Neu: Echtgeld über Alpaca (Einstellungen → Broker: Echtgeld). Jede Echtgeld-Order bestätigst du einzeln."
 }
