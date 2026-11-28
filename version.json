@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.6",
+  "versionCode": 10,
+  "versionName": "2.7",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Neu: Profis vergleichen. Die Depots von Buffett, Burry, Ackman, Druckenmiller und weiteren aus ihren amtlichen SEC-Meldungen, gegen deine Aktien, mit nachgerechneter Rendite gegen den S&P 500 und dein Konto. Dazu Firmenlogos bei allen Aktien, Fotos der Investoren und Abgeordneten und Icons in allen Bereichen."
+  "notes": "Orbit 2.7: Broker-Look mit neuem Depot (Kaufkraft, Margin, Verlauf) und Order-Ticket mit Prüfschritt. Spielgeld: Hebel 1x bis 4x mit Liquidationspreis, Leerverkauf, Stop-, Stop-Limit- und Trailing-Orders, Gültigkeit Tag oder bis auf Widerruf. KI: Signal-Qualität 0 bis 100, Claude prüft jeden konkreten Trade, Stop auf Einstand, Nachzieh- und Zeit-Stop. Echtgeld bleibt 1x und nur Kauf, jede Order bestätigst du selbst."
 }
