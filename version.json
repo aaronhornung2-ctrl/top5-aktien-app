@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0",
+  "versionCode": 4,
+  "versionName": "2.1",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Neue Broker-Oberfläche: Spielgeld-Depot, Charts, Day-Trading-Werkzeuge, News, Quartalszahlen, Kongress-Trades und Kursalarme."
+  "notes": "Alpaca Paper anbinden: Orders für US-Aktien gehen auf Wunsch an dein Alpaca-Übungskonto (echter Broker, Übungsgeld). Einrichten unter Mehr → Einstellungen → Broker."
 }
