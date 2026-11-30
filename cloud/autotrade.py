@@ -188,6 +188,20 @@ def cmd_status():
             print(f"  Order {o['symbol']} {o['side']} {o['qty']} {o['type']} {o.get('stop_price') or ''} -> {o['status']}")
 
 
+def leftover():
+    """Sicherheitsnetz: Orbit-Positionen von früheren Tagen (falls das Glattstellen am Abend ausfiel) schließen."""
+    d = today_ny().replace("-", "")
+    old = set()
+    for o in tr("GET", "/v2/orders?status=all&limit=500&nested=true"):
+        cid = o.get("client_order_id") or ""
+        if cid.startswith(TAG) and not cid.startswith(f"{TAG}-{d}"):
+            old.add(o["symbol"])
+    for p in tr("GET", "/v2/positions"):
+        if p["symbol"] in old:
+            tr("DELETE", f"/v2/positions/{p['symbol']}")
+            print(f"Sicherheitsnetz: {p['symbol']} vom Vortag glattgestellt ({p['qty']} Stk., {p['unrealized_pl']} $)")
+
+
 def cmd_open(dry, only):
     clock = tr("GET", "/v2/clock")
     if not clock["is_open"]:
@@ -195,6 +209,8 @@ def cmd_open(dry, only):
     now = datetime.now(NY)
     if now.hour * 60 + now.minute < 570 + CFG["orMinutes"]:
         print("Spanne noch nicht fertig. Später erneut."); return
+    if not dry:
+        leftover()
     a = tr("GET", "/v2/account")
     if a.get("trading_blocked"):
         raise SystemExit("Konto gesperrt.")
