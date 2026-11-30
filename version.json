@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.7",
+  "versionCode": 11,
+  "versionName": "2.8",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Orbit 2.7: Broker-Look mit neuem Depot (Kaufkraft, Margin, Verlauf) und Order-Ticket mit Prüfschritt. Spielgeld: Hebel 1x bis 4x mit Liquidationspreis, Leerverkauf, Stop-, Stop-Limit- und Trailing-Orders, Gültigkeit Tag oder bis auf Widerruf. KI: Signal-Qualität 0 bis 100, Claude prüft jeden konkreten Trade, Stop auf Einstand, Nachzieh- und Zeit-Stop. Echtgeld bleibt 1x und nur Kauf, jede Order bestätigst du selbst."
+  "notes": "Orbit 2.8: Neuer KI-Autopilot mit einem Knopf. Die App zeigt die Aktien, die sie selbst handeln kann (US-Werte aus den Top 5 plus Aktien im Fokus), und ein Tipp auf „KI übernimmt alles“ genügt. Claude prüft jeden Trade, gekauft wird mit Übungsgeld; Echtgeld nie ohne dein Ja. Keine ständigen Warte-Meldungen mehr. Top 5 vom 30.11. sind eingebaut."
 }
