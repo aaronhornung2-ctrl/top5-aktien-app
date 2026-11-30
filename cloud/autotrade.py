@@ -188,6 +188,20 @@ def cmd_status():
             print(f"  Order {o['symbol']} {o['side']} {o['qty']} {o['type']} {o.get('stop_price') or ''} -> {o['status']}")
 
 
+def leftover():
+    """Sicherheitsnetz: Orbit-Positionen von früheren Tagen (falls das Glattstellen am Abend ausfiel) schließen."""
+    d = today_ny().replace("-", "")
+    old = set()
+    for o in tr("GET", "/v2/orders?status=all&limit=500&nested=true"):
+        cid = o.get("client_order_id") or ""
+        if cid.startswith(TAG) and not cid.startswith(f"{TAG}-{d}"):
+            old.add(o["symbol"])
+    for p in tr("GET", "/v2/positions"):
+        if p["symbol"] in old:
+            tr("DELETE", f"/v2/positions/{p['symbol']}")
+            print(f"Sicherheitsnetz: {p['symbol']} vom Vortag glattgestellt ({p['qty']} Stk., {p['unrealized_pl']} $)")
+
+
 def cmd_open(dry, only):
     clock = tr("GET", "/v2/clock")
     if not clock["is_open"]:
@@ -195,6 +209,8 @@ def cmd_open(dry, only):
     now = datetime.now(NY)
     if now.hour * 60 + now.minute < 570 + CFG["orMinutes"]:
         print("Spanne noch nicht fertig. Später erneut."); return
+    if not dry:
+        leftover()
     a = tr("GET", "/v2/account")
     if a.get("trading_blocked"):
         raise SystemExit("Konto gesperrt.")
@@ -258,9 +274,25 @@ def cmd_close():
     print("Abend-Glattstellung fertig.")
 
 
+def cmd_auto():
+    """Für den GitHub-Zeitplan (alle 5 Min.): entscheidet nach der Uhrzeit in New York, was zu tun ist."""
+    now = datetime.now(NY)
+    m = now.hour * 60 + now.minute
+    if now.weekday() >= 5:
+        print("Wochenende."); return
+    if 570 + CFG["orMinutes"] <= m < CFG.get("noAfter", 690):
+        cmd_open(False, None)
+    elif CFG.get("noAfter", 690) <= m < CFG.get("noAfter", 690) + 15:
+        cmd_cutoff()
+    elif m >= CFG.get("flatBy", 944):
+        cmd_close()
+    else:
+        print(f"{now:%H:%M} New York: nichts zu tun.")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:] or ["status"]
     only = None
     if "--only" in a:
         only = [s.strip().upper() for s in a[a.index("--only") + 1].split(",") if s.strip()]
-    {"status": cmd_status, "open": lambda: cmd_open("--dry" in a, only), "cutoff": cmd_cutoff, "close": cmd_close}[a[0]]()
+    {"status": cmd_status, "auto": cmd_auto, "open": lambda: cmd_open("--dry" in a, only), "cutoff": cmd_cutoff, "close": cmd_close}[a[0]]()
