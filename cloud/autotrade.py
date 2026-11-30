@@ -274,9 +274,25 @@ def cmd_close():
     print("Abend-Glattstellung fertig.")
 
 
+def cmd_auto():
+    """Für den GitHub-Zeitplan (alle 5 Min.): entscheidet nach der Uhrzeit in New York, was zu tun ist."""
+    now = datetime.now(NY)
+    m = now.hour * 60 + now.minute
+    if now.weekday() >= 5:
+        print("Wochenende."); return
+    if 570 + CFG["orMinutes"] <= m < CFG.get("noAfter", 690):
+        cmd_open(False, None)
+    elif CFG.get("noAfter", 690) <= m < CFG.get("noAfter", 690) + 15:
+        cmd_cutoff()
+    elif m >= CFG.get("flatBy", 944):
+        cmd_close()
+    else:
+        print(f"{now:%H:%M} New York: nichts zu tun.")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:] or ["status"]
     only = None
     if "--only" in a:
         only = [s.strip().upper() for s in a[a.index("--only") + 1].split(",") if s.strip()]
-    {"status": cmd_status, "open": lambda: cmd_open("--dry" in a, only), "cutoff": cmd_cutoff, "close": cmd_close}[a[0]]()
+    {"status": cmd_status, "auto": cmd_auto, "open": lambda: cmd_open("--dry" in a, only), "cutoff": cmd_cutoff, "close": cmd_close}[a[0]]()

@@ -1,6 +1,6 @@
 {
   "maxLoss": 50,
-  "maxTrades": 4,
+  "maxTrades": 5,
   "maxPosPct": 25,
   "orMinutes": 15,
   "targetR": 2,
@@ -16,5 +16,7 @@
     "PLTR"
   ],
   "inplayTop": 8,
-  "minRelVol": 1.5
+  "minRelVol": 1.5,
+  "noAfter": 900,
+  "flatBy": 944
 }

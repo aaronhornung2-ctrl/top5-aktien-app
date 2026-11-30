@@ -1,0 +1,32 @@
+name: Orbit Cloud-Autopilot (Alpaca Paper)
+
+# Alle 5 Minuten an Börsentagen (UTC 13:30 bis 21:00 deckt Sommer- und Winterzeit ab).
+# Das Skript entscheidet nach der Uhrzeit in New York: Einstiege 9:45 bis 11:30,
+# danach nicht ausgelöste Einstiege streichen, ab 15:44 alles glattstellen.
+# Nur Alpaca PAPER (Übungsgeld): die Adresse ist fest im Skript.
+on:
+  schedule:
+    - cron: "*/5 13-20 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Autopilot
+        env:
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          if [ -z "$ALPACA_KEY_ID" ]; then echo "Keine Alpaca-Schlüssel hinterlegt (Settings → Secrets → Actions)."; exit 0; fi
+          python3 cloud/autotrade.py auto
+          python3 cloud/autotrade.py status
