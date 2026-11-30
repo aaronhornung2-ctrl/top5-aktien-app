@@ -1,9 +1,20 @@
 {
   "maxLoss": 50,
-  "maxTrades": 3,
+  "maxTrades": 4,
   "maxPosPct": 25,
   "orMinutes": 15,
   "targetR": 2,
   "minPrice": 5,
-  "extra": ["NVDA", "AMD", "AAPL", "MSFT", "META", "AMZN", "TSLA", "PLTR"]
+  "extra": [
+    "NVDA",
+    "AMD",
+    "AAPL",
+    "MSFT",
+    "META",
+    "AMZN",
+    "TSLA",
+    "PLTR"
+  ],
+  "inplayTop": 8,
+  "minRelVol": 1.5
 }

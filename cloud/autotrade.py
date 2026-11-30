@@ -31,7 +31,11 @@ DATA = "https://data.alpaca.markets"
 TAG = "orbit-cloud"
 
 CFG = {"maxLoss": 50.0, "maxTrades": 3, "maxPosPct": 25.0, "orMinutes": 15, "targetR": 2.0,
-       "minPrice": 5.0, "extra": ["NVDA", "AMD", "AAPL", "MSFT", "META", "AMZN", "TSLA", "PLTR"]}
+       "minPrice": 5.0, "extra": ["NVDA", "AMD", "AAPL", "MSFT", "META", "AMZN", "TSLA", "PLTR"],
+       "inplayTop": 8, "minRelVol": 1.5,
+       "universe": ("AAPL MSFT NVDA AMZN GOOGL META TSLA AVGO JPM LLY V UNH XOM MA COST ABBV MRK CVX WMT BAC CRM ADBE NFLX AMD ORCL "
+                    "ACN MCD CSCO ABT DIS WFC INTC VZ TXN QCOM INTU AMGN IBM CAT GS AMAT MS BA UBER ABNB SHOP PYPL PLTR SNOW COIN "
+                    "MU PANW CRWD SMCI ARM DELL SOFI HOOD MARA AFRM DKNG PWR GE F GM RIVN LCID NKE DAL UAL CCL OXY FSLR ENPH").split()}
 try:
     CFG.update(json.load(open(os.path.join(HERE, "config.json"))))
 except FileNotFoundError:
@@ -71,6 +75,38 @@ def ours(o):
     return (o.get("client_order_id") or "").startswith(TAG)
 
 
+def inplay():
+    """Aktien im Fokus: Volumen der ersten 15 Minuten heute im Vergleich zu den letzten 10 Tagen."""
+    U = [s for s in CFG["universe"]]
+    start = (datetime.now(NY) - timedelta(days=16)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out, tok = {}, None
+    while True:
+        q = urllib.parse.urlencode({"symbols": ",".join(U), "timeframe": "15Min", "start": start, "feed": "iex", "limit": 10000, "adjustment": "raw"})
+        r = req("GET", f"{DATA}/v2/stocks/bars?{q}" + (f"&page_token={tok}" if tok else ""))
+        for s, L in (r.get("bars") or {}).items():
+            out.setdefault(s, []).extend(L)
+        tok = r.get("next_page_token")
+        if not tok:
+            break
+    d, res = datetime.now(NY).date(), []
+    for s, L in out.items():
+        first = {}
+        for b in L:
+            t = datetime.fromisoformat(b["t"].replace("Z", "+00:00")).astimezone(NY)
+            if t.hour == 9 and t.minute == 30:
+                first[t.date()] = b["v"]
+        if d not in first:
+            continue
+        prev = [v for k, v in sorted(first.items()) if k < d][-10:]
+        if len(prev) < 3 or not sum(prev):
+            continue
+        rv = first[d] / (sum(prev) / len(prev))
+        if rv >= CFG["minRelVol"]:
+            res.append((rv, s))
+    res.sort(reverse=True)
+    return [(s, round(rv, 1)) for rv, s in res[:CFG["inplayTop"]]]
+
+
 def candidates():
     syms = []
     try:
@@ -81,10 +117,19 @@ def candidates():
                 syms.append(y)
     except Exception as e:
         print("Hinweis: picks.json nicht lesbar:", e)
+    try:
+        ip = inplay()
+        if ip:
+            print("Aktien im Fokus heute: " + ", ".join(f"{s} {rv}x" for s, rv in ip))
+        for s, _ in ip:
+            if s not in syms:
+                syms.append(s)
+    except Exception as e:
+        print("Hinweis: Aktien im Fokus nicht ermittelbar:", e)
     for s in CFG["extra"]:
         if s not in syms:
             syms.append(s)
-    return syms[:25]
+    return syms[:30]
 
 
 def bars_today(syms):

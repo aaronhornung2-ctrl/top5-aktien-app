@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.8",
+  "versionCode": 12,
+  "versionName": "2.9",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Orbit 2.8: Neuer KI-Autopilot mit einem Knopf. Die App zeigt die Aktien, die sie selbst handeln kann (US-Werte aus den Top 5 plus Aktien im Fokus), und ein Tipp auf „KI übernimmt alles“ genügt. Claude prüft jeden Trade, gekauft wird mit Übungsgeld; Echtgeld nie ohne dein Ja. Keine ständigen Warte-Meldungen mehr. Top 5 vom 30.11. sind eingebaut."
+  "notes": "Orbit 2.9: Ein Übungskonto statt Spielgeld und Alpaca Paper getrennt. Mit Alpaca-Schlüssel ist Alpaca dein Übungskonto (US-Aktien), Europa-Werte führt die App darin mit. Die KI handelt in der Cloud jeden Börsentag selbst, auch wenn dein Handy aus ist, mit mehr Kandidaten (Aktien im Fokus) und zwei Einstiegsrunden."
 }
