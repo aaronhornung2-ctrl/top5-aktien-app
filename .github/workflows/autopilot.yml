@@ -1,12 +1,22 @@
 name: Orbit Cloud-Autopilot (Alpaca Paper)
 
-# Alle 5 Minuten an Börsentagen (UTC 13:30 bis 21:00 deckt Sommer- und Winterzeit ab).
+# Feste Zeiten an Börsentagen (UTC; deckt Sommer- und Winterzeit ab). GitHub lässt sehr häufige
+# Zeitpläne oft ausfallen, deshalb wenige feste Läufe zu ungeraden Minuten. Die Orders selbst
+# (Kauf-Stop mit Stop und Ziel) liegen beim Broker und brauchen keinen Lauf zum Auslösen.
 # Das Skript entscheidet nach der Uhrzeit in New York: Einstiege 9:45 bis 11:30,
 # danach nicht ausgelöste Einstiege streichen, ab 15:44 alles glattstellen.
 # Nur Alpaca PAPER (Übungsgeld): die Adresse ist fest im Skript.
 on:
   schedule:
-    - cron: "*/5 13-20 * * 1-5"
+    - cron: "47,58 13 * * 1-5"
+    - cron: "17,37,58 14 * * 1-5"
+    - cron: "23,47 15 * * 1-5"
+    - cron: "13,43 16 * * 1-5"
+    - cron: "13,43 17 * * 1-5"
+    - cron: "13,43 18 * * 1-5"
+    - cron: "13,43 19 * * 1-5"
+    - cron: "46,51,56 19 * * 1-5"
+    - cron: "46,51,56 20 * * 1-5"
   workflow_dispatch:
 
 concurrency:
