@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.10",
+  "versionCode": 14,
+  "versionName": "2.11",
   "apk": "https://raw.githubusercontent.com/aaronhornung2-ctrl/top5-aktien-app/main/Top5Aktien.apk",
-  "notes": "Orbit 2.10: Die KI handelt jetzt den ganzen Börsentag (15:45 bis 21:00 Uhr bei dir) statt nur bis 17:30, mit weniger strengen Filtern. Ein Tipp auf „KI übernimmt alles“ stellt das ein. Risiko-Grenzen bleiben. Neu: Cloud-Handel über GitHub, auch bei ausgeschaltetem Handy."
+  "notes": "Orbit 2.11: Im Depot hat jetzt jede Aktie eine Karte mit Stück, Einstand, aktuellem Kurs und Gewinn/Verlust. Mit „Nachkaufen“ und „Verkaufen“ handelst du direkt dort. Käufe der KI (auch vom Cloud-Autopilot) sind mit „KI“ markiert. Nur Übungsgeld."
 }
