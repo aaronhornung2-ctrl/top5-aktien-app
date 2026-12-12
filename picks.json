@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-11T06:11:39.000Z",
+ "updated": "2026-12-12T06:11:45.000Z",
  "days": [
+  {
+   "d": "2026-12-12",
+   "titel": "Wochenrückblick: Airbnb doppelt hochgestuft, Cloudflare, BHP und Howmet mit frischen Kaufvoten, Heidelberg Materials als Baustoff-Favorit",
+   "markt": "Eine schwache Woche: Der Dax verlor rund 2,3 Prozent und schloss am Freitag 1,1 Prozent tiefer bei 25.315,60 Punkten, weit weg vom Rekord nahe 27.000 Punkten von Mitte November. Belastet haben Sorgen um die schuldenfinanzierten KI-Investitionen und die Erwartung weiterer Zinserhöhungen der Fed; kommende Woche dürfte auch die EZB straffen. Deutlich gefallene Ölpreise stützten dagegen Luftfahrt- und Reisewerte, und an der Wall Street stabilisierten sich die Kurse am Freitag über der 200-Tage-Linie.",
+   "picks": [
+    {
+     "n": "Airbnb",
+     "t": "US0090661010 · Nasdaq",
+     "y": "ABNB",
+     "kurs": 184.07,
+     "ziel": 225,
+     "cur": "$",
+     "haus": "JPMorgan (Doug Anmuth); Piper Sandler (Thomas Champion)",
+     "rating": "Overweight (vorher Neutral), 11.12.; Piper Sandler Overweight, Ziel 180 → 215 $",
+     "these": "Zwei Hochstufungen an einem Tag: JPMorgan hebt das Ziel von 202 auf 225 Dollar und hält die KI-Sorge für übertrieben, weil über 60 Prozent des Angebots exklusiv auf Airbnb zu finden sind und KI-Agenten diese Unterkünfte nur über die Plattform buchen können. Für 2027 erwartet die Bank rund 11 Prozent mehr Übernachtungen, Buchungen und Umsatz bei stabiler Ebitda-Marge von 36 Prozent.",
+     "jetzt": "Neue Treiber stehen vor der Tür: ein KI-Reiseassistent im ersten Halbjahr 2027, dynamische Preise für Gastgeber, Hotels und Erlebnisse sowie 'Jetzt buchen, später zahlen'. Vom Schlusskurs am Donnerstag (184,07 Dollar) sind es rund 22 Prozent bis zum JPMorgan-Ziel, und der Rückgang der Ölpreise hilft dem Reisesektor.",
+     "risiko": "Die Aktie ist 2026 schon stark gestiegen, die Bewertung ist das Hauptrisiko; Regulierung von Kurzzeitvermietungen und eine schwächere Reisenachfrage bei steigenden Zinsen können bremsen.",
+     "q": [
+      [
+       "aktiencheck.de: Airbnb – JPMorgan stuft auf Overweight hoch und hebt Kursziel auf 225 Dollar, 11.12.2026",
+       "https://aktiencheck.de/artikel/airbnb-aktie-jpmorgan-hochstufung-overweight-kursziel-225-dollar-2026-12-11"
+      ],
+      [
+       "Goldesel: Airbnb – JPMorgan und Piper heben auf Overweight hoch, 11.12.2026",
+       "https://goldesel.de/aktien/news/airbnb-a-aktie-jpmorgan-und-piper-heben-auf-overweight-hoch"
+      ]
+     ]
+    },
+    {
+     "n": "Cloudflare",
+     "t": "US18915M1071 · NYSE",
+     "y": "NET",
+     "kurs": null,
+     "ziel": 500,
+     "cur": "$",
+     "haus": "Jefferies",
+     "rating": "Buy (vorher Hold), Ziel 315 → 500 $, 11.12.",
+     "these": "Jefferies sieht Rückenwind durch die Plattform Workers und die KI-Angebote von Cloudflare, mögliche Aufwärtsrevisionen durch nutzungsabhängige Umsätze, einen neuen Vertriebschef mit besserer Vertriebsproduktivität und erste Erlöse aus 'Act IV'.",
+     "jetzt": "Die Hochstufung kam mitten in der KI-Skepsis der Woche: Laut Jefferies handelt die Aktie gemessen am wachstumsbereinigten Umsatzmultiple für 2028 mit 20 bis 40 Prozent Abschlag zu den großen Vergleichswerten. Die Aktie stieg vorbörslich um 4,4 Prozent; einen verlässlichen Kurs zum Studienzeitpunkt nennt die Quelle nicht.",
+     "risiko": "Hohe Bewertung und starke Schwankungen bei Wachstumswerten; anhaltende Zweifel an KI-Investitionen und steigende Zinsen können die Aktie hart treffen.",
+     "q": [
+      [
+       "GuruFocus: Cloudflare (NET) Upgraded to Buy by Jefferies, Price Target Raised to $500, 11.12.2026",
+       "https://www.gurufocus.com/news/9252433/cloudflare-net-upgraded-to-buy-by-jefferies-price-target-raised-to-500"
+      ]
+     ]
+    },
+    {
+     "n": "BHP Group (ADR)",
+     "t": "US0886061086 · NYSE",
+     "y": "BHP",
+     "kurs": 73.84,
+     "ziel": 90,
+     "cur": "$",
+     "haus": "Jefferies (Christopher LeFemina)",
+     "rating": "Buy (vorher Hold), 11.12.",
+     "these": "Jefferies hebt den weltgrößten Bergbaukonzern auf Buy mit Kursziel 90 Dollar für die US-Hinterlegungsscheine; die Ertragskraft aus Eisenerz und Kupfer sei im Kurs noch nicht voll eingepreist.",
+     "jetzt": "Frische Hochstufung vom Freitag: Rohstoffwerte waren zuletzt im Aufwind (Morgan Stanley stufte am Donnerstag schon Alcoa hoch). Vom Kurs von 73,84 Dollar sind es rund 22 Prozent bis zum Ziel, dazu kommt eine solide Dividende.",
+     "risiko": "Abhängig von Chinas Stahl- und Bauwirtschaft und damit vom Eisenerzpreis; ein stärkerer Dollar und eine Abkühlung der Weltwirtschaft können belasten.",
+     "q": [
+      [
+       "GuruFocus: BHP Upgraded to Buy by Jefferies, Price Target Set at $90, 11.12.2026",
+       "https://www.gurufocus.com/news/9252470/bhp-upgraded-to-buy-by-jefferies-price-target-set-at-90"
+      ]
+     ]
+    },
+    {
+     "n": "Howmet Aerospace",
+     "t": "US4432011082 · NYSE",
+     "y": "HWM",
+     "kurs": 234.27,
+     "ziel": 275,
+     "cur": "$",
+     "haus": "Wells Fargo (David Strauss)",
+     "rating": "Overweight (vorher Equal Weight), Ziel 255 → 275 $, 11.12.",
+     "these": "Der Zulieferer von Triebwerksteilen und Verbindungselementen profitiert von hoher Nachfrage nach Triebwerkskomponenten und dem Ersatzteil- und Wartungsgeschäft; Wells Fargo stuft auf Overweight hoch.",
+     "jetzt": "Sinkende Ölpreise entlasten die Airlines und stützen Flugzeugbestellungen und Wartung. Die Aktie war am Freitag mit plus 5,5 Prozent auf 234,27 Dollar Tagesgewinner im S&P 500; bis zum Ziel bleiben rund 17 Prozent.",
+     "risiko": "Abhängig von den Produktionsraten der Flugzeugbauer; nach dem starken Lauf ist die Bewertung hoch, und steigende Zinsen drücken auf hoch bewertete Aktien.",
+     "q": [
+      [
+       "aktiencheck.de: Howmet Aerospace – Wells Fargo steigt um, die Aktie hebt ab, 11.12.2026",
+       "https://aktiencheck.de/artikel/howmet-aerospace-aktie-sp-500-gewinner-des-tages-2026-12-11"
+      ]
+     ]
+    },
+    {
+     "n": "Heidelberg Materials",
+     "t": "DE0006047004 · Xetra",
+     "y": "HEI.DE",
+     "kurs": 186.25,
+     "ziel": 225,
+     "cur": "€",
+     "haus": "Barclays (Celine Soo-Huynh); JPMorgan (Elodie Rall)",
+     "rating": "Overweight (Wiederaufnahme), 08.12.; JPMorgan Overweight, Top-Favorit, Ziel 230 €, 03.12.",
+     "these": "Zwei große Häuser setzen in derselben Woche auf den Zementkonzern: JPMorgan macht ihn zum Top-Favoriten der europäischen Baustoffbranche für 2027, Barclays nimmt die Bewertung mit Overweight und Ziel 225 Euro wieder auf und sieht eine Optimierungsstory mit zyklischer Würze.",
+     "jetzt": "Die Aktie liegt seit Jahresbeginn rund 16,5 Prozent im Minus und ist damit günstiger als viele Sektorwerte. Zum Kurs von 186,25 Euro am Mittwoch sind es rund 21 Prozent bis zum Barclays-Ziel; Infrastrukturprogramme und Preisdisziplin stützen die Margen.",
+     "risiko": "Die Baukonjunktur leidet unter steigenden Zinsen (die EZB dürfte kommende Woche erhöhen); hohe Energie- und CO2-Kosten belasten die Zementherstellung.",
+     "q": [
+      [
+       "onvista/dpa-AFX: Barclays nimmt Heidelberg Materials mit Overweight wieder auf, 09.12.2026",
+       "https://www.onvista.de/news/2026/12-09-analyse-flash-barclays-nimmt-heidelberg-materials-mit-overweight-wieder-auf-0-10-26589376"
+      ],
+      [
+       "finanzen.ch: Heidelberg Materials Overweight von JP Morgan Chase & Co., 04.12.2026",
+       "https://www.finanzen.ch/analyse/heidelberg-materials-overweight-1124543"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-11",
    "titel": "Nach dem Zins-Schock: Analysten sehen Einstiegschancen bei Pharma, Baustoffen, Aluminium und Versorgern",
@@ -1496,128 +1606,6 @@
        "https://behindthemarkets.com/market-updates/strong-buy-stocks-for-friday-november-27-2026-five-names-backed-by-fresh-analyst-calls"
       ]
      ]
-    }
-   ]
-  },
-  {
-   "d": "2026-11-28",
-   "titel": "Hochstufungen nach dem Abverkauf: Pharma und Gesundheit führen die Liste an",
-   "markt": "Die Woche war nervös. In den USA fiel der S&P 500 am Mittwoch zeitweise um 3,2 Prozent, schloss nach einer Erholung aber nur 0,25 Prozent im Minus; Nvidia verlor im November rund 27 Prozent, der Volatilitätsindex VIX stand bei etwa 28. Höhere Inflationsdaten machen eine Zinserhöhung der Fed im Dezember wahrscheinlich, der Ölpreis (Brent) stieg auf rund 95 Dollar. In diesem Umfeld haben Analysten vor allem defensive und günstig bewertete Werte hochgestuft. Heute ist Samstag, die Kurse sind die Schlusskurse bzw. Studienkurse vom 26. und 27. November.",
-   "picks": [
-    {
-     "n": "Sanofi",
-     "t": "FR0000120578 · Euronext Paris",
-     "kurs": 97,
-     "ziel": 115,
-     "cur": "€",
-     "haus": "Deutsche Bank, Barclays, BofA, RBC",
-     "rating": "Buy / Overweight (drei Hochstufungen am 25.11.)",
-     "these": "Sanofi übernimmt das US-Biotechunternehmen Insmed für rund 41 Mrd. Dollar. Barclays (Ziel 120 €) und BofA erwarten, dass der Zukauf die Lücke schließt, die das Patentende des Kassenschlagers Dupixent ab etwa 2031 reißt; BofA rechnet mit rund 20 Prozent mehr Gewinn je Aktie im Jahr 2033.",
-     "jetzt": "Gleich drei große Häuser haben innerhalb eines Tages hochgestuft, die Deutsche Bank hat ihr Ziel am 27.11. von 95 auf 115 € angehoben. Die Aktie ist mit einem KGV um 11 im Branchenvergleich günstig, und Pharma gilt in einem unruhigen Markt als defensiv.",
-     "risiko": "Große Übernahmen bergen Integrations- und Preisrisiken. Die Abhängigkeit von Dupixent bleibt hoch, und ein Teil der Erwartung ist nach dem Kurssprung von rund 5 Prozent schon eingepreist.",
-     "q": [
-      [
-       "finanzen.net: Sanofi Buy (Deutsche Bank), 27.11.2026",
-       "https://finanzen.net/analyse/sanofi_buy-deutsche_bank_ag_1123487"
-      ],
-      [
-       "boerse.de / dpa-AFX: Barclays Sanofi Overweight, 25.11.2026",
-       "https://www.boerse.de/nachrichten/BARCLAYS-Sanofi-buy/38739348"
-      ],
-      [
-       "Behind the Markets: Analystenstimmen vom 27.11.2026",
-       "https://behindthemarkets.com/market-updates/strong-buy-stocks-for-friday-november-27-2026-five-names-backed-by-fresh-analyst-calls"
-      ]
-     ],
-     "y": "SAN.PA"
-    },
-    {
-     "n": "Fresenius SE",
-     "t": "DE0005785604 · Xetra",
-     "kurs": 52.62,
-     "ziel": 67,
-     "cur": "€",
-     "haus": "Goldman Sachs (Richard Felton)",
-     "rating": "Buy (vorher Neutral), 27.11.",
-     "these": "Goldman sieht das Biopharma-Geschäft (Kabi) als zunehmend berechenbar. Vor allem Biosimilars, also Nachahmer biologischer Medikamente, sollen bis in die nächste Dekade starkes Wachstum bringen. Das Kursziel steigt von 52 auf 67 €.",
-     "jetzt": "Die Hochstufung ist ganz frisch und der Abstand zum Kursziel mit rund 27 Prozent groß. Gesundheitswerte sind weniger konjunkturabhängig, was in der aktuellen Unruhe hilft.",
-     "risiko": "Preisdruck bei Generika und Biosimilars, Regulierung in den USA und Europa. Die Klinik-Tochter Helios ist von Kostensteigerungen im Gesundheitswesen abhängig.",
-     "q": [
-      [
-       "onvista / dpa-AFX: Goldman hebt Fresenius auf Buy, 27.11.2026",
-       "https://www.onvista.de/news/2026/11-27-analyse-flash-goldman-hebt-fresenius-se-auf-buy-biopharma-berechenbarkeit-0-10-26581475"
-      ],
-      [
-       "finanzen.at: Fresenius Buy (Goldman Sachs), 27.11.2026",
-       "https://www.finanzen.at/analyse/fresenius-seco-buy-1123485"
-      ]
-     ],
-     "y": "FRE.DE"
-    },
-    {
-     "n": "SMA Solar",
-     "t": "DE000A0DJ6J9 · Xetra",
-     "kurs": 47.44,
-     "ziel": 65,
-     "cur": "€",
-     "haus": "Berenberg (Lasse Stueben)",
-     "rating": "Buy (vorher Hold), 27.11.",
-     "these": "Berenberg hält die Markterwartungen für 2027 für zu vorsichtig. Großprojekte, Batteriespeicher und Stromversorgung für Rechenzentren füllen die Auftragsbücher, der Konkurrenzdruck soll leicht nachlassen. Kursziel von 60 auf 65 €.",
-     "jetzt": "Neben Berenberg haben in derselben Woche auch Deutsche Bank und Jefferies ihre Kaufempfehlung bestätigt. Die Aktie hat zwar schon rund 12 Prozent seit Mittwoch zugelegt, liegt aber weiter deutlich unter dem Ziel.",
-     "risiko": "Sehr schwankungsanfällig. Das Geschäft mit Privat- und Gewerbekunden bleibt schwach, asiatische Anbieter drücken auf die Preise. Nach dem schnellen Anstieg sind Rücksetzer wahrscheinlich.",
-     "q": [
-      [
-       "onvista / dpa-AFX: Berenberg hebt SMA Solar auf Buy, 27.11.2026",
-       "https://www.onvista.de/news/2026/11-27-analyse-flash-berenberg-hebt-sma-solar-auf-buy-konsens-zu-zurueckhaltend-0-10-26581482"
-      ],
-      [
-       "aktiencheck.de: SMA Solar SDAX-Gewinner, 27.11.2026",
-       "https://aktiencheck.de/artikel/sma-solar-aktie-sdax-gewinner-am-morgen-2026-11-27"
-      ]
-     ],
-     "y": "S92.DE"
-    },
-    {
-     "n": "Deutsche Telekom",
-     "t": "DE0005557508 · Xetra",
-     "kurs": 27.07,
-     "ziel": 35,
-     "cur": "€",
-     "haus": "Deutsche Bank (Robert Grindle)",
-     "rating": "Buy (bestätigt), 26.11.",
-     "these": "Die Bewertungen europäischer Telekomkonzerne sind in der zweiten Jahreshälfte 2026 auf ein wieder attraktives Niveau gefallen. Für 2027 sprechen laut Deutsche Bank stabile Geschäfte, Dividendenrendite und Konsolidierung in der Branche.",
-     "jetzt": "Die Aktie notiert rund 29 Prozent unter dem Kursziel. Als Wert mit planbaren Erträgen und Dividende passt sie in einen Markt, der Technologie gerade abstraft. Die Bank hat ihr Ziel zwar von 40 auf 35 € gesenkt, sieht aber weiter deutliches Potenzial.",
-     "risiko": "Gesenktes Kursziel zeigt, dass die Erwartungen gedämpft wurden. Steigende Zinsen machen Dividendenwerte relativ weniger attraktiv; die Entwicklung der US-Tochter T-Mobile bestimmt viel vom Kurs.",
-     "q": [
-      [
-       "finanzen.at: Deutsche Telekom Buy (Deutsche Bank), 26.11.2026",
-       "https://www.finanzen.at/analyse/deutsche-telekom-buy-1123403"
-      ]
-     ],
-     "y": "DTE.DE"
-    },
-    {
-     "n": "Siltronic",
-     "t": "DE000WAF3001 · Xetra",
-     "kurs": 50.1,
-     "ziel": 90,
-     "cur": "€",
-     "haus": "Berenberg (Gustav Froberg)",
-     "rating": "Buy (vorher Hold), 18.11.",
-     "these": "Der Waferhersteller sei ein „Spätblüher“: Die hohe Nachfrage nach Servern bis 2028 soll einen Ergebnis- und Cashflow-Boom auslösen. Berenberg sieht deshalb einen guten Zeitpunkt für den Wiedereinstieg, Kursziel 90 €.",
-     "jetzt": "Der große Abstand zum Kursziel ist der Grund für Platz 5: Der Ausverkauf bei Chipwerten im November hat die Aktie mitgezogen, obwohl die Bank den Aufschwung erst noch kommen sieht. Am Freitag zog sie um 5 Prozent an.",
-     "risiko": "Hohes Risiko: Die Empfehlung ist zehn Tage alt, der Kurs (50,10 €, Schluss 27.11.) stammt nicht vom Studientag. Halbleiterwerte reagieren stark auf die KI-Stimmung, die gerade kippt.",
-     "q": [
-      [
-       "finanznachrichten.de / dpa-AFX: Berenberg hebt Siltronic auf Buy, 18.11.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-11/70162262-analyse-flash-berenberg-hebt-siltronic-auf-buy-ziel-bleibt-90-euro-016.htm"
-      ],
-      [
-       "Capp Notes: Marktbericht 25.11.2026",
-       "https://cappnotes.substack.com/p/closing-look-wednesday-november-25"
-      ]
-     ],
-     "y": "WAF.DE"
     }
    ]
   }
