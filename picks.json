@@ -1,6 +1,124 @@
 {
- "updated": "2026-12-13T06:11:30.000Z",
+ "updated": "2026-12-14T06:12:28.000Z",
  "days": [
+  {
+   "d": "2026-12-14",
+   "titel": "Nach der Fed-Woche: frische Kaufvoten für Duolingo, Affirm und IBM, Fresenius und RWE mit Abstand zum Kursziel",
+   "markt": "Der Dax startet bei rund 25.280 Punkten in die Woche, das Rekordhoch von gut 27.000 Punkten aus dem November ist weit weg; Zinssorgen nach der Fed-Erhöhung und Zweifel an der Finanzierung des KI-Ausbaus belasten vor allem Chip- und KI-Werte. Am Donnerstag (17.12.) wird auch von der EZB eine Zinserhöhung erwartet, am selben Tag kommen Ifo und die Zahlen von Micron. Die Ölpreise haben im Ausverkauf deutlich nachgegeben, was den Inflationsdruck etwas mindern könnte. Die Stimmung ist frostig, Anleger sichern vor dem großen Verfall am Freitag Gewinne.",
+   "picks": [
+    {
+     "n": "Duolingo",
+     "t": "US26603R1068 · Nasdaq",
+     "y": "DUOL",
+     "kurs": 157.59,
+     "ziel": 200,
+     "cur": "$",
+     "haus": "JPMorgan (Bryan Smilek)",
+     "rating": "Overweight (vorher Neutral), 11.12.",
+     "these": "JPMorgan hebt das Kursziel von 155 auf 200 Dollar. Duolingo hat 2026 bewusst auf Nutzerwachstum und Lernwirkung statt auf Monetarisierung gesetzt; Smilek erwartet für 2027 einen ausgewogeneren Kurs mit weiter starkem Nutzerwachstum und wieder anziehenden Bookings.",
+     "jetzt": "Die Aktie liegt seit Jahresbeginn rund 5 Prozent im Minus; vom Schlusskurs vor der Studie (157,59 Dollar) sind es rund 27 Prozent bis zum neuen Ziel. Die Hochstufung kam erst am Freitag, die Aktie stieg darauf zeitweise um gut 8 Prozent.",
+     "risiko": "KI-Sprachtools könnten das Geschäftsmodell angreifen (Jefferies warnte vor dieser Gefahr), und höhere Ausgaben drücken die Marge; im aktuellen Tech-Ausverkauf schwanken Wachstumswerte stark.",
+     "q": [
+      [
+       "stock3: JPMorgan setzt auf Duolingo, Roblox und AppLovin, 11.12.2026",
+       "https://stock3.com/news/jpmorgan-setzt-auf-duolingo-roblox-und-applovin-17442449"
+      ],
+      [
+       "Unusual Whales: Why is Duolingo stock up? JPMorgan upgrade, 11.12.2026",
+       "https://unusualwhales.com/news/why-is-duolingo-stock-up-jpmorgan-upgrade-2026-12-11"
+      ]
+     ]
+    },
+    {
+     "n": "Affirm",
+     "t": "US00827B1061 · Nasdaq",
+     "y": "AFRM",
+     "kurs": 61.64,
+     "ziel": 96,
+     "cur": "$",
+     "haus": "RBC Capital",
+     "rating": "Outperform (vorher Sector Perform), 11.12.",
+     "these": "RBC hebt das Ziel von 83 auf 96 Dollar. Die mittelfristigen Wachstums- und Gewinnziele seien belastbarer als gedacht: größere Skalierung, breiter gestreute Wachstumstreiber, Vorteile bei Kreditprüfung und Refinanzierung sowie Produktivitätsgewinne durch KI. Laut MarketBeat raten 27 Analysten zum Kauf, 4 zum Halten, das Durchschnittsziel liegt bei knapp 97 Dollar.",
+     "jetzt": "Die Aktie hat sich vom Sommerhoch deutlich entfernt; vom Schlusskurs vor der Studie (61,64 Dollar) sind es rund 56 Prozent bis zum RBC-Ziel. Mit RBC schwenkt ein bisher skeptisches Haus um.",
+     "risiko": "Als Ratenkauf-Anbieter reagiert Affirm empfindlich auf steigende Zinsen und Kreditausfälle; nach dem Kurssprung am Freitag (+7,8 Prozent) sind Gewinnmitnahmen möglich.",
+     "q": [
+      [
+       "Goldesel: Affirm – RBC erhöht Kursziel auf 96 Dollar, 11.12.2026",
+       "https://goldesel.de/aktien/news/affirm-holdings-a-aktie-rbc-erhoht-kursziel-auf-96-dollar"
+      ],
+      [
+       "The Cerbat Gem: Affirm stock jumps 7.8% on analyst upgrade, 11.12.2026",
+       "https://www.thecerbatgem.com/2026/12/11/affirm-nasdaqafrm-stock-jumps-7-8-on-analyst-upgrade.html"
+      ]
+     ]
+    },
+    {
+     "n": "IBM",
+     "t": "US4592001014 · NYSE",
+     "y": "IBM",
+     "kurs": 275.3,
+     "ziel": 345,
+     "cur": "$",
+     "haus": "Citi (Fatima Boolani); JPMorgan; Morgan Stanley",
+     "rating": "Buy bestätigt, Ziel 280 → 345 $, 11.12.; JPMorgan Ziel 293 $",
+     "these": "Citi sieht in der Post-Quanten-Kryptografie einen kurzfristigen Wachstumstreiber mit mehrjährigem Modernisierungszyklus: Unternehmen und Behörden müssen ihre Verschlüsselung umstellen, und IBM war an drei der vier NIST-Standards beteiligt. Auch JPMorgan und Morgan Stanley haben am selben Tag ihre Ziele angehoben.",
+     "jetzt": "Gleich drei große Häuser erhöhten am Freitag die Ziele; vom Kurs zum Studienzeitpunkt (275,30 Dollar) sind es rund 25 Prozent bis zum Citi-Ziel. Anders als reine KI-Chipwerte ist IBM ein Software- und Beratungswert mit Dividende, der im aktuellen Halbleiter-Ausverkauf weniger angreifbar wirkt.",
+     "risiko": "Die Aktie hat nach der Quanten-Rallye bereits stark zugelegt, Morgan Stanley bleibt nur bei Equal Weight, und die PQC-Umsätze müssen sich in den Zahlen erst zeigen.",
+     "q": [
+      [
+       "aktiencheck: Kursziel-Radar KW 50 – die größten Hoch- und Herabstufungen, 12.12.2026",
+       "https://aktiencheck.de/artikel/kursziel-radar-hochstufungen-herabstufungen-kw-50-2026"
+      ],
+      [
+       "trading-treff: IBM-Aktie – Citi wittert Chance auf mehr Budgets, 05.12.2026",
+       "https://trading-treff.de/trading/ibm-aktie-citi-wittert-chance-auf-mehr-budgets"
+      ]
+     ]
+    },
+    {
+     "n": "Fresenius SE",
+     "t": "DE0005785604 · Xetra",
+     "y": "FRE.DE",
+     "kurs": 51.38,
+     "ziel": 62,
+     "cur": "€",
+     "haus": "Jefferies; JPMorgan; Goldman Sachs",
+     "rating": "Jefferies Buy, Ziel 62 €, 10.12.; JPMorgan Overweight, Ziel 60,40 €, 10.12.; Goldman Buy (Ende November hochgestuft), Ziel 67 €",
+     "these": "Mehrere große Häuser sind sich einig: Jefferies (Buy, 62 Euro) und JPMorgan (Overweight, 60,40 Euro) bestätigten am 10.12. ihre Kaufvoten, Goldman Sachs hatte Ende November auf Buy hochgestuft (67 Euro), Barclays sieht 65 Euro. Die Ziele stützen sich auf die angehobene Gewinnprognose des Gesundheitskonzerns (Kliniken Helios, Kabi).",
+     "jetzt": "Die Aktie ist von gut 52,50 Euro auf 51,38 Euro (Xetra-Schluss 11.12.) zurückgefallen, vor allem weil die rund 20-Prozent-Beteiligung an FMC nach einem Leerverkäufer-Bericht von Viceroy unter Druck steht, nicht wegen eigener Nachrichten. Bis zum Jefferies-Ziel sind es rund 21 Prozent, bis zum Goldman-Ziel rund 30 Prozent.",
+     "risiko": "Eskaliert der Streit um FMC (die DZ Bank hat FMC bereits auf Halten gesenkt), belastet das auch Fresenius; zudem drücken steigende Zinsen auf die Bewertung des verschuldeten Konzerns.",
+     "q": [
+      [
+       "aktiencheck: Fresenius-Aktie Dax-Verlierer am Mittag, 10.12.2026",
+       "https://aktiencheck.de/artikel/fresenius-aktie-dax-verlierer-am-mittag-2026-12-10"
+      ],
+      [
+       "finanznachrichten.de: Fresenius Aktien News (JPMorgan Overweight 60,40 €, Jefferies Buy 62 €)",
+       "https://www.finanznachrichten.de/nachrichten-aktien/fresenius-se-co-kgaa.htm"
+      ]
+     ]
+    },
+    {
+     "n": "RWE",
+     "t": "DE0007037129 · Xetra",
+     "y": "RWE.DE",
+     "kurs": 58.18,
+     "ziel": 81,
+     "cur": "€",
+     "haus": "Jefferies; JPMorgan (Javier Garrido)",
+     "rating": "Buy bestätigt, Ziel 75 → 81 €, 14.12.; JPMorgan Overweight, Ziel 75,50 €",
+     "these": "Neues Argument seit unserem Eintrag vom 11.12.: Jefferies hebt das Ziel um 6 auf 81 Euro und liegt damit über dem JPMorgan-Ziel von 75,50 Euro. RWE hatte im November die Jahresprognose bestätigt und will bei mehreren Kennzahlen das obere Ende der Spannen erreichen; die ersten neun Monate liefen stark.",
+     "jetzt": "Vom Freitagskurs (58,18 Euro bei Lang & Schwarz) sind es rund 39 Prozent bis zum neuen Jefferies-Ziel. Die Aktie hat im Zins-Schock nachgegeben, obwohl regulierte und langfristig kontrahierte Erträge sie robuster machen als den Gesamtmarkt.",
+     "risiko": "Steigende Zinsen verteuern den Ausbau von Wind- und Solarparks und drücken die Bewertung von Versorgern; die EZB-Sitzung am 17.12. kann den Druck verstärken.",
+     "q": [
+      [
+       "Goldesel: RWE – Jefferies hebt Kursziel um 6 Euro auf 81 Euro, 14.12.2026",
+       "https://goldesel.de/aktien/news/rwe-aktie-jefferies-hebt-kursziel-um-6-euro-auf-81-euro-an"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-13",
    "titel": "Wochenrückblick: Roblox dreifach hochgestuft, AppLovin, Baker Hughes, Commerzbank und Ferrovial mit frischen Kaufvoten nach dem Zins-Schock",
@@ -1498,108 +1616,6 @@
       [
        "finanzen.net: E.ON SE Buy (Jefferies), 30.11.2026",
        "https://www.finanzen.net/analyse/eon_se_buy-jefferies__company_inc__1123570"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-11-30",
-   "titel": "Neue Woche, neue Anlässe: Kapitalmarkttage bei L'Oréal und MTU, Chip-Hochstufung für Texas Instruments",
-   "markt": "Nach dem nervösen Wochenstart erholten sich die Märkte kräftig: Der S&P 500 schloss die Woche bei 7.297,49 Punkten (plus 5,6 Prozent, beste Woche seit April 2025), der DAX bei 25.441 Punkten (plus 2,6 Prozent) und wieder über der 200-Tage-Linie. Der VIX fiel auf 23,8, die zehnjährige US-Rendite stieg auf 4,94 Prozent, und der Markt preist laut CME FedWatch zu 98 Prozent eine Zinserhöhung der Fed am 9. Dezember ein. Diese Woche bringen deutsche und europäische Inflationsdaten, das OPEC+-Treffen (Brent zuletzt um 95 Dollar) und am Freitag den US-Arbeitsmarktbericht.",
-   "picks": [
-    {
-     "n": "L'Oréal",
-     "y": "OR.PA",
-     "t": "FR0000120321 · Euronext Paris",
-     "kurs": 444.8,
-     "ziel": 520,
-     "cur": "€",
-     "haus": "Jefferies (David Hayes)",
-     "rating": "Buy (vorher Hold), 27.11.",
-     "these": "Jefferies hebt das Kursziel von 361 auf 520 € und erwartet, dass KI zum zentralen Wachstumsthema bis 2027 wird: Bei Produkten mit nachweisbarer Wirkung könne sie Absatzmengen und Produktmix spürbar verschieben.",
-     "jetzt": "Der KI-Kapitalmarkttag läuft heute und morgen (30.11. und 1.12.); Jefferies erwartet, dass er die Wachstumserwartungen anhebt. Der Abstand zum neuen Ziel liegt bei rund 17 Prozent, und die Anhebung des Ziels um 44 Prozent ist ungewöhnlich deutlich.",
-     "risiko": "Enttäuscht der Kapitalmarkttag, kann die Aktie schnell zurückfallen. Schwache Nachfrage in China, ein starker Euro und die hohe Bewertung bleiben Belastungen.",
-     "q": [
-      [
-       "finanznachrichten.de / dpa-AFX: Jefferies stuft L'Oréal auf Buy, 28.11.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-11/70250990-jefferies-stuft-loreal-auf-buy-322.htm"
-      ]
-     ]
-    },
-    {
-     "n": "Texas Instruments",
-     "y": "TXN",
-     "t": "US8825081040 · Nasdaq",
-     "kurs": 291.19,
-     "ziel": 340,
-     "cur": "$",
-     "haus": "Cantor Fitzgerald",
-     "rating": "Overweight (vorher Neutral), 23.11.",
-     "these": "Cantor stuft den Analogchip-Hersteller hoch und hebt das Ziel auf 340 Dollar. Während Analysten bei KI-Chips wie Micron (BNP Paribas senkt auf Neutral) und Nvidia die Ziele kürzen, gilt TI mit seiner breiten Kundschaft in Industrie und Auto als weniger abhängig von KI-Investitionen.",
-     "jetzt": "Die Aktie stieg vergangene Woche um 10,4 Prozent auf 291,19 Dollar, liegt aber noch gut 16 Prozent unter dem Ziel. Bei der Neubewertung des KI-Handels wandert Geld in Chipwerte mit breiterer Kundschaft, und am Dienstag und Donnerstag liefern die ISM-Daten neue Hinweise auf die Industrie.",
-     "risiko": "Höhere Zinsen bremsen die Industrie, und hohe Investitionen in neue Fabriken drücken auf den freien Cashflow. Rückschläge im Chipsektor ziehen auch TI mit.",
-     "q": [
-      [
-       "PreMarket Daily: Cantor Fitzgerald upgrades Texas Instruments, 29.11.2026",
-       "https://premarketdaily.com/2026/11/29/cantor-fitzgerald-upgrades-texas-instruments-as-analysts-reprice-the-ai-trade/"
-      ]
-     ]
-    },
-    {
-     "n": "MTU Aero Engines",
-     "y": "MTX.DE",
-     "t": "DE000A0D9PT0 · Xetra",
-     "kurs": 346.25,
-     "ziel": 465,
-     "cur": "€",
-     "haus": "JPMorgan, Bernstein, Deutsche Bank, Jefferies",
-     "rating": "Overweight / Outperform / Buy (Ziele 420 bis 465 €, 29./30.10.)",
-     "these": "Vier große Häuser sehen den Triebwerksbauer auf der Kaufseite, JPMorgan mit dem höchsten Ziel von 465 €. Der Auftragsbestand liegt bei 29,8 Mrd. €, der Umsatz wuchs in neun Monaten um 13 Prozent und der freie Cashflow um 67 Prozent; die Umsatzprognose 2026 wurde angehoben.",
-     "jetzt": "Heute um 10:30 Uhr stellt MTU auf dem Kapitalmarkttag neue Mittelfristziele für Umsatz, Ergebnis und Cashflow vor. Die Aktie notiert mit rund 346 € deutlich unter dem Konsensziel von gut 401 € und dem Jahreshoch von rund 404 €.",
-     "risiko": "Die Marge im Neugeschäft sank zuletzt auf 28,6 Prozent; bleiben die neuen Ziele hinter den Erwartungen, droht ein Kursrutsch. Dollar-Schwäche, Lieferketten und Zölle belasten, UBS rät mit Ziel 320 € zum Verkauf.",
-     "q": [
-      [
-       "aktiencheck.de: MTU-Aktie, heute ist Kapitalmarkttag, 30.11.2026",
-       "https://aktiencheck.de/artikel/mtu-aktie-heute-ist-kapitalmarkttag-liefert-der-triebwerksbauer-die-zahlen-auf"
-      ]
-     ]
-    },
-    {
-     "n": "AXA",
-     "y": "CS.PA",
-     "t": "FR0000120628 · Euronext Paris",
-     "kurs": 45.81,
-     "ziel": 56,
-     "cur": "€",
-     "haus": "JPMorgan (Farooq Hanif)",
-     "rating": "Overweight bestätigt, Ziel 52 auf 56 €, 26./27.11.",
-     "these": "JPMorgan warnt, dass viele Versicherer nach dem starken Jahr Rekordbewertungen haben, die steigende Gewinnschätzungen nicht decken, und dass die Preise im Sachgeschäft schwächeln. AXA bleibt trotzdem eine Kaufempfehlung, weil JPMorgan Lebensversicherer bevorzugt; das Ziel steigt um 4 €.",
-     "jetzt": "Im selben Branchenreport hat JPMorgan bei Allianz und Munich Re nur Neutral vergeben, AXA ist damit einer der wenigen Favoriten. Der Abstand zum Ziel liegt bei gut 22 Prozent, und steigende Zinsen stützen die Kapitalanlageerträge von Lebensversicherern.",
-     "risiko": "Fallende Preise im Sachgeschäft, Großschäden durch Naturkatastrophen und Turbulenzen am Anleihemarkt können die Gewinne drücken.",
-     "q": [
-      [
-       "finanznachrichten.de / dpa-AFX: JPMorgan stuft Axa auf Overweight, 27.11.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-11/70242712-jpmorgan-stuft-axa-auf-overweight-322.htm"
-      ]
-     ]
-    },
-    {
-     "n": "Ionos",
-     "y": "IOS.DE",
-     "t": "DE000A3E00M1 · Xetra",
-     "kurs": 34.86,
-     "ziel": 44,
-     "cur": "€",
-     "haus": "JPMorgan (Toby Ogg)",
-     "rating": "Overweight bestätigt, Ziel 37 auf 44 €, 27.11.",
-     "these": "JPMorgan sieht wachsenden Schwung im KI-Ökosystem des Webhosters und zusätzliches Potenzial durch agentische KI. Die Gewinnschätzungen wurden angehoben.",
-     "jetzt": "Das Ziel steigt um fast 19 Prozent und liegt rund 26 Prozent über dem Schlusskurs vom Freitag. Ionos bringt einen KI-Profiteur in die Liste, der nicht von Chipmargen abhängt, und die Ausgangslage der Aktie hält JPMorgan für attraktiv.",
-     "risiko": "Starker Wettbewerb mit großen Cloud-Anbietern, Abhängigkeit vom Großaktionär United Internet und geringere Handelsliquidität als bei DAX-Werten.",
-     "q": [
-      [
-       "finanznachrichten.de / dpa-AFX: JPMorgan stuft Ionos auf Overweight, 27.11.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-11/70249498-jpmorgan-stuft-ionos-auf-overweight-322.htm"
       ]
      ]
     }
