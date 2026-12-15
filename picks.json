@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-14T06:12:28.000Z",
+ "updated": "2026-12-15T06:10:24.000Z",
  "days": [
+  {
+   "d": "2026-12-15",
+   "titel": "BofA setzt auf optische Netze: Marvell und Coherent hochgestuft, Barclays dreht bei Knorr-Bremse und Porsche AG, JPMorgan sieht Einstieg bei Ormat",
+   "markt": "Nach der Zinserhöhung der Fed und Kevin Warshs Signal für zwei weitere Schritte 2027 hatte der Dax am Donnerstag 1,4 Prozent auf 25.605 Punkte verloren; Zins- und KI-Sorgen belasten vor allem Tech-Werte. Zum Wochenstart griffen Analysten bei zuvor stark gefallenen Aktien zu: Autowerte erholten sich nach Barclays' Sektor-Hochstufung, Chip-Werte gaben Vorbörsengewinne dagegen wieder ab. Die Stimmung bleibt nervös, der Jahresendspurt ist bisher ausgeblieben.",
+   "picks": [
+    {
+     "n": "Marvell Technology",
+     "t": "US5738741041 · Nasdaq",
+     "y": "MRVL",
+     "kurs": 148.86,
+     "ziel": 200,
+     "cur": "$",
+     "haus": "BofA (Vivek Arya)",
+     "rating": "Buy (vorher Neutral), 14.12.",
+     "these": "BofA-Chipexperte Vivek Arya sieht Marvell als KI-Infrastrukturwert mit mehreren Wachstumshebeln in der Rechenzentrums-Vernetzung (Custom-Chips, optische Verbindungen) und setzt das Kursziel auf 200 Dollar.",
+     "jetzt": "Vom Schlusskurs vor der Studie (148,86 Dollar am 11.12.) sind es rund 34 Prozent bis zum Ziel. Die Aktie hat die Vorbörsengewinne am Montag wieder abgegeben und schloss bei rund 147,50 Dollar, der Einstieg liegt also noch nahe am Niveau vor der Hochstufung.",
+     "risiko": "Hohe Bewertung und starke Abhängigkeit von wenigen Hyperscaler-Kunden; der Tech-Ausverkauf nach der Fed-Zinserhöhung kann Chipwerte weiter drücken.",
+     "q": [
+      [
+       "AI Stock Wire: BofA upgrades Marvell; Coherent, 14.12.2026",
+       "https://aistockwire.com/blog/marvell-mrvl-bofa-upgrade-lumentum-lite-deal-value-coherent-cohr-december-2026"
+      ],
+      [
+       "Everhint: Analyst Ratings 14.12.2026",
+       "https://www.everhint.com/analyst-ratings-december-14-2026-midday-update-last-24-hours-pacific-time/"
+      ]
+     ]
+    },
+    {
+     "n": "Coherent",
+     "t": "US19247G1076 · NYSE",
+     "y": "COHR",
+     "kurs": 252.08,
+     "ziel": 325,
+     "cur": "$",
+     "haus": "BofA (Vivek Arya)",
+     "rating": "Buy (vorher Neutral), 14.12.",
+     "these": "Arya nennt Coherent eine der stärksten Möglichkeiten, in den sich beschleunigenden Zyklus optischer Netzwerke zu investieren; Transceiver und Laser für KI-Rechenzentren sind der Wachstumstreiber. Kursziel 325 Dollar.",
+     "jetzt": "Die Aktie schloss am Montag trotz Hochstufung 1,5 Prozent tiefer bei 252,08 Dollar; bis zum Ziel sind es knapp 29 Prozent. Die Studie kommt nach dem Rücksetzer der KI-Werte, der Einstieg ist dadurch günstiger.",
+     "risiko": "Optik-Aktien schwanken stark mit den KI-Investitionsplänen; Preisdruck und Kapazitätsausbau der Konkurrenz könnten die Margen belasten.",
+     "q": [
+      [
+       "AI Stock Wire: BofA upgrades Marvell; Coherent, 14.12.2026",
+       "https://aistockwire.com/blog/marvell-mrvl-bofa-upgrade-lumentum-lite-deal-value-coherent-cohr-december-2026"
+      ],
+      [
+       "Everhint: Analyst Ratings 14.12.2026",
+       "https://www.everhint.com/analyst-ratings-december-14-2026-midday-update-last-24-hours-pacific-time/"
+      ]
+     ]
+    },
+    {
+     "n": "Knorr-Bremse",
+     "t": "DE000KBX1006 · Xetra",
+     "y": "KBX.DE",
+     "kurs": 98.75,
+     "ziel": 108,
+     "cur": "€",
+     "haus": "Barclays (Vlad Sergievskii)",
+     "rating": "Overweight (vorher Underweight), 14.12.",
+     "these": "Barclays springt gleich zwei Stufen von Underweight auf Overweight und hebt das Ziel von 94 auf 108 Euro. Sergievskii sieht Knorr-Bremse als defensiven Spätzykliker mit Wachstum, das weniger von der Branchenkonjunktur abhängt; nach neun Monaten stiegen Umsatz um 5 Prozent und operatives EBIT um 15,5 Prozent, der Auftragsbestand liegt bei 7,88 Mrd. Euro.",
+     "jetzt": "Eine Doppel-Hochstufung ist selten, und sie kommt, obwohl Barclays den Investitionsgütersektor insgesamt negativ sieht: Knorr-Bremse ist dort ein bevorzugter Qualitätswert. Bis zum Ziel sind es rund 9 Prozent.",
+     "risiko": "Begrenzter Abstand zum Kursziel; Schwäche im Lkw-Geschäft und eine flaue europäische Industriekonjunktur könnten bremsen.",
+     "q": [
+      [
+       "goldesel: Knorr-Bremse Aktie: Barclays stuft hoch und hebt Ziel auf 108 Euro, 14.12.2026",
+       "https://goldesel.de/aktien/news/knorr-bremse-aktie-barclays-stuft-hoch-und-hebt-ziel-auf-108-euro"
+      ]
+     ]
+    },
+    {
+     "n": "Ormat Technologies",
+     "t": "US6866881021 · NYSE",
+     "y": "ORA",
+     "kurs": null,
+     "ziel": 98,
+     "cur": "$",
+     "haus": "JPMorgan",
+     "rating": "Overweight (vorher Neutral), 14.12.",
+     "these": "JPMorgan stuft den Geothermie-Spezialisten hoch: Das Modell mit wiederkehrenden Cashflows aus Geothermie- und Solarkraftwerken sei von hoher Qualität und der wichtigste Treiber. Strom für Rechenzentren rund um die Uhr macht Geothermie zusätzlich gefragt. Kursziel 98 Dollar.",
+     "jetzt": "Die Aktie hat seit Anfang Juni rund 44 Prozent verloren; JPMorgan wertet den Rückgang ausdrücklich als attraktiven Einstiegspunkt. Einen Kurs zum Studienzeitpunkt nennt die Quelle nicht.",
+     "risiko": "Versorger-ähnliche Werte leiden unter steigenden Zinsen, und die Fed hat weitere Erhöhungen signalisiert; Projektverzögerungen und politische Förderänderungen sind weitere Risiken.",
+     "q": [
+      [
+       "MyAllies: J.P. Morgan Upgrades Ormat Technologies to Overweight, 14.12.2026",
+       "https://news.apps.myallies.com/article/654107/j-p-morgan-upgrades-ormat-technologies-to-overweight"
+      ]
+     ]
+    },
+    {
+     "n": "Porsche AG",
+     "t": "DE000PAG9113 · Xetra",
+     "y": "P911.DE",
+     "kurs": 46.85,
+     "ziel": 52.5,
+     "cur": "€",
+     "haus": "Barclays",
+     "rating": "Overweight, 14.12.",
+     "these": "Barclays hebt den Ausblick für die europäischen Autobauer 2027 von negativ auf neutral und stuft Porsche AG auf Overweight, Kursziel von 47,50 auf 52,50 Euro. Gründe: Währungseffekte, neue Modelle, EU-Schutzmaßnahmen und solide Bilanzen; der Sektor sei so günstig bewertet wie seit fünf Jahren nicht.",
+     "jetzt": "Die Aktie sprang am Montag um 4,3 Prozent auf 46,85 Euro (Xetra-Schluss), bis zum Ziel bleiben rund 12 Prozent. Die Sektorwende eines großen Hauses nach langem Abwärtstrend kann weitere Umschichtungen auslösen.",
+     "risiko": "Auslieferungen 2026 minus 16 Prozent (China minus 33 Prozent), rund 0,7 Mrd. Euro US-Zollkosten und Modelllücken; mit einem KGV 2027 von etwa 27 deutlich teurer als BMW und Mercedes. Spekulativster Wert der Liste.",
+     "q": [
+      [
+       "aktiencheck: Porsche AG: Barclays dreht auf Overweight, Aktie springt 4,3 Prozent, 14.12.2026",
+       "https://aktiencheck.de/artikel/porsche-ag-aktienanalyse-barclays-dreht-auf-overweight-aktie-springt-43-prozent"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-14",
    "titel": "Nach der Fed-Woche: frische Kaufvoten für Duolingo, Affirm und IBM, Fresenius und RWE mit Abstand zum Kursziel",
@@ -1506,116 +1616,6 @@
       [
        "diebewertung.de: Frankfurter Börse am 1. Dezember 2026",
        "https://www.diebewertung.de/frankfurter-boerse-am-1-dezember-2026-dax-startet-mit-gewinnen-in-den-dezember-windkraftaktien-ziehen-an/"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-01",
-   "titel": "Hochstufungen nach Kursrückgängen: Goldman Sachs, Akzo Nobel und Bayer, dazu Alphabet und E.ON mit klarem Kaufvotum",
-   "markt": "Der DAX beendete den November leicht im Minus bei rund 25.400 Punkten und verlor im Monat etwa 1,8 Prozent (Trading Economics). An den Märkten wird weiter eine Zinserhöhung der Fed am 9. Dezember erwartet, Brent notierte zuletzt um 95 Dollar. Diese Woche stehen Inflationsdaten aus Europa, das OPEC+-Treffen und am Freitag der US-Arbeitsmarktbericht an. Analysten nutzen die Kursrückgänge bei Banken, KI-Werten und Pharma für Hochstufungen.",
-   "picks": [
-    {
-     "n": "Goldman Sachs",
-     "y": "GS",
-     "t": "US38141G1040 · NYSE",
-     "kurs": 812.87,
-     "ziel": 1010,
-     "cur": "$",
-     "haus": "UBS (Erika Najarian)",
-     "rating": "Kaufen (vorher Neutral), 30.11.",
-     "these": "UBS stuft die Investmentbank hoch und hebt das Ziel von 1.000 auf 1.010 Dollar. Erwartet wird, dass das Kapitalmarktgeschäft (Börsengänge, Übernahmen, Handel) in den kommenden zwei Jahren deutlich anzieht.",
-     "jetzt": "Nach dem Rückgang der Bankaktien sieht UBS einen attraktiven Einstiegszeitpunkt. Vom Schlusskurs am 27.11. (812,87 Dollar) sind es rund 24 Prozent bis zum Ziel; am Montag stieg die Aktie im frühen Handel um etwa 2,5 Prozent.",
-     "risiko": "Eine Zinserhöhung der Fed und schwächere Märkte könnten das Emissions- und Übernahmegeschäft bremsen. Berichtet wird zudem über einen möglichen Vergleich im Kommunalanleihen-Fall; 15 von 26 Analysten raten weiter zum Halten.",
-     "q": [
-      [
-       "aktiencheck.de: UBS hebt Goldman Sachs auf Kaufen, 30.11.2026",
-       "https://aktiencheck.de/artikel/goldman-sachs-aktie-prognose-ubs-hebt-auf-kaufen-und-nennt-1010-dollar-reicht"
-      ],
-      [
-       "goldesel.de: UBS stuft Goldman Sachs auf Kaufen hoch, 30.11.2026",
-       "https://goldesel.de/aktien/news/goldman-sachs-aktie-ubs-stuft-auf-kaufen-hoch-und-setzt-1010-dollar-kursziel"
-      ]
-     ]
-    },
-    {
-     "n": "Alphabet A",
-     "y": "GOOGL",
-     "t": "US02079K3059 · Nasdaq",
-     "kurs": 274.96,
-     "ziel": 400,
-     "cur": "$",
-     "haus": "Jefferies (Brent Thill)",
-     "rating": "Buy (bestätigt), 27.11.",
-     "these": "Jefferies hält am Kaufvotum mit Ziel 400 Dollar fest. Die Sorge, KI-Assistenten könnten das Suchgeschäft aushöhlen, sei übertrieben: Alphabet kontert mit gestaffelter Werbung im AI Mode, und das Modell Gemini 4 Neon könne die technologische Führung zurückbringen.",
-     "jetzt": "Die Aktie liegt rund 34 Prozent unter dem Mai-Hoch, das Bewertungsmultiple hat sich fast halbiert. Zum Studienkurs von 274,96 Dollar beträgt der Abstand zum Ziel rund 45 Prozent.",
-     "risiko": "Verliert die Google-Suche tatsächlich Marktanteile an KI-Chatbots, bleibt der Abschlag berechtigt. Hinzu kommen Kartellverfahren und hohe KI-Investitionen.",
-     "q": [
-      [
-       "finanzen.net: Alphabet A Buy (Jefferies), 30.11.2026",
-       "https://www.finanzen.net/analyse/alphabet_a_ex_google_buy-jefferies_&_company_inc._1123552"
-      ]
-     ]
-    },
-    {
-     "n": "Akzo Nobel",
-     "y": "AKZA.AS",
-     "t": "NL0013267909 · Euronext Amsterdam",
-     "kurs": 64.16,
-     "ziel": 70,
-     "cur": "€",
-     "haus": "Deutsche Bank (Virginie Boucher-Ferte)",
-     "rating": "Buy (vorher Hold), 30.11.",
-     "these": "Die Deutsche Bank hebt den Farbenhersteller auf Buy und das Ziel von 60 auf 70 Euro. Die Kosteninflation scheine unter Kontrolle, schwache Mengen seien eingepreist; das Wertschöpfungspotenzial der Fusion mit Axalta werde zum wichtigsten Treiber.",
-     "jetzt": "Die Hochstufung ist ganz frisch, und mit Berenberg (70 Euro) und Barclays (69 Euro) sind weitere Häuser positiv. Das fusionierte Unternehmen soll den Bewertungsabstand zum US-Rivalen PPG verringern.",
-     "risiko": "Verzögerungen oder Auflagen bei der Axalta-Fusion und eine anhaltend schwache Baukonjunktur. Der Abstand zum Ziel ist mit rund 9 Prozent eher klein.",
-     "q": [
-      [
-       "finanznachrichten.de / dpa-AFX: Deutsche Bank hebt Akzo Nobel auf Buy, 30.11.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-11/70257508-analyse-flash-deutsche-bank-hebt-akzo-nobel-auf-buy-ziel-hoch-auf-70-euro-016.htm"
-      ],
-      [
-       "finanzen.net: Akzo Nobel Buy (Deutsche Bank), 30.11.2026",
-       "https://www.finanzen.net/analyse/akzo_nobel_buy-deutsche_bank_ag_1123554"
-      ]
-     ]
-    },
-    {
-     "n": "Bayer",
-     "y": "BAYN.DE",
-     "t": "DE000BAY0017 · Xetra",
-     "kurs": 52.18,
-     "ziel": 62,
-     "cur": "€",
-     "haus": "Berenberg (Sebastian Bray)",
-     "rating": "Buy (vorher Hold), 26.11.",
-     "these": "Berenberg stuft Bayer hoch, Ziel bleibt 62 Euro. Der Kursrückgang seit der US-Gerichtszustimmung zum Glyphosat-Vergleich gehe auf Gewinnmitnahmen zum Jahresende zurück, nicht auf die Fundamentaldaten.",
-     "jetzt": "Erlahmt das KI-Thema, dürften Anleger wieder in Gesundheitswerte umschichten, wie zuletzt bei Sanofi zu sehen. Der Abstand zum Ziel liegt bei rund 19 Prozent.",
-     "risiko": "Neue Glyphosat-Klagen außerhalb des Vergleichs, Rückschläge in der Pharma-Pipeline und die hohe Verschuldung.",
-     "q": [
-      [
-       "finanznachrichten.de / dpa-AFX: Berenberg hebt Bayer auf Buy, 26.11.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-11/70234377-analyse-flash-berenberg-hebt-bayer-auf-buy-ziel-bleibt-62-euro-016.htm"
-      ]
-     ]
-    },
-    {
-     "n": "E.ON",
-     "y": "EOAN.DE",
-     "t": "DE000ENAG999 · Xetra",
-     "kurs": 18.93,
-     "ziel": 22.7,
-     "cur": "€",
-     "haus": "Jefferies (Ahmed Farman)",
-     "rating": "Buy (bestätigt), 30.11.",
-     "these": "Nach einem Gespräch mit dem Finanzchef bestätigt Jefferies das Kaufvotum mit Ziel 22,70 Euro. E.ON vertraue der deutschen Netzregulierung mehr, sehe Spielraum für steigende Investitionen und setze auf organisches Wachstum statt großer Zukäufe; auch die Aussagen zur Dividende seien ermutigend.",
-     "jetzt": "Als defensiver Netzbetreiber ist E.ON eine Gegenposition zu den schwankenden KI- und Technologiewerten. Zum Studienkurs ergibt sich ein Abstand von knapp 20 Prozent zum Ziel.",
-     "risiko": "Höhere Zinsen machen Versorger als Dividendenwerte weniger attraktiv. Eine strengere Regulierung der Netzrenditen würde das Wachstum bremsen.",
-     "q": [
-      [
-       "finanzen.net: E.ON SE Buy (Jefferies), 30.11.2026",
-       "https://www.finanzen.net/analyse/eon_se_buy-jefferies__company_inc__1123570"
       ]
      ]
     }
