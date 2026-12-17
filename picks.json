@@ -1,6 +1,124 @@
 {
- "updated": "2026-12-16T06:11:06.000Z",
+ "updated": "2026-12-17T06:12:13.000Z",
  "days": [
+  {
+   "d": "2026-12-17",
+   "titel": "Hochstufungs-Welle an der Wall Street: HSBC dreht bei General Motors, Barclays bei Caterpillar, Piper Sandler bei P&G; JPMorgan bleibt bei DHL optimistisch, Barclays setzt auf Nordex",
+   "markt": "Die Wall Street erholte sich am Mittwoch deutlich: Der S&P 500 stieg um 1,2 % auf 6.974 Punkte, der Nasdaq Composite um 1,5 %, angeführt von Chipwerten (Philadelphia-Halbleiterindex +6 %). Gleichzeitig zogen die Renditen an, die zehnjährige US-Anleihe rentiert mit 4,90 %, und der Ölpreis stieg wieder; Europa und Asien schlossen überwiegend schwächer. Heute steht die EZB im Fokus, erwartet wird eine Zinserhöhung um 25 Basispunkte, nachdem die Fed vergangene Woche bereits angehoben hat. Die Stimmung bleibt vorsichtig, Analysten setzen verstärkt auf günstig bewertete Zykliker und Defensive.",
+   "picks": [
+    {
+     "n": "General Motors",
+     "t": "US37045V1008 · NYSE",
+     "y": "GM",
+     "kurs": 80.89,
+     "ziel": 105,
+     "cur": "$",
+     "haus": "HSBC",
+     "rating": "Buy (vorher Hold), 16.12.",
+     "these": "HSBC erwartet stabile Profitabilität und weiter steigende Gewinne je Aktie, gestützt durch Aktienrückkäufe. Für 2027 rechnet die Bank mit einem bereinigten Gewinn je Aktie von 15,57 Dollar, rund 13 % mehr als im Vorjahr, obwohl die Absatzmengen wegen des Modellwechsels bei den T1-Pickups leicht sinken dürften.",
+     "jetzt": "Frische Hochstufung mit einem um 40 % angehobenen Kursziel (von 75 auf 105 Dollar); vom Schlusskurs von 80,89 Dollar am 15.12. sind das knapp 30 % Abstand bei einer weiterhin niedrigen Bewertung.",
+     "risiko": "HSBC nennt steigende Kosten durch teurere Speicherchips; ein schwächerer US-Automarkt oder Zölle könnten die Margen belasten.",
+     "q": [
+      [
+       "Investing.com: HSBC upgrades General Motors stock rating to Buy, raises price target to $105, 16.12.2026",
+       "https://www.investing.com/news/analyst-ratings/hsbc-upgrades-general-motors-stock-rating-to-buy-raises-price-target-to-105-93CH-5089308"
+      ],
+      [
+       "Benzinga: Top 5 Upgrades For Wednesday, 16.12.2026",
+       "https://benzinga.com/analyst-stock-ratings/upgrades/26/12/64199664/this-adobe-analyst-is-no-longer-bearish-here-are-top-5-upgrades-for-wednesday"
+      ]
+     ]
+    },
+    {
+     "n": "Caterpillar",
+     "t": "US1491231015 · NYSE",
+     "y": "CAT",
+     "kurs": 528.5,
+     "ziel": 625,
+     "cur": "$",
+     "haus": "Barclays (Adam Seiden)",
+     "rating": "Overweight (vorher Equal Weight), 16.12.",
+     "these": "Barclays sieht die Fundamentaldaten wieder Tritt fassen: Ersatzbedarf, Infrastrukturausgaben, eine Erholung im Bergbau und das Energiegeschäft mit Turbinen und Motoren für KI-Rechenzentren sollen die Gewinne 2027 tragen. Dazu kommt ein Rekord-Auftragsbestand von 78 Milliarden Dollar.",
+     "jetzt": "Caterpillar wird mit etwa dem 16,5-Fachen der erwarteten Gewinne bewertet, Deere mit fast dem 30-Fachen; das relative KGV ist nahe einem 10-Jahres-Tief. Das neue Ziel liegt rund 18 % über dem Schlusskurs von 528,50 Dollar am 15.12.",
+     "risiko": "Barclays hat das Kursziel zugleich von 900 auf 625 Dollar gesenkt; die Einstufung ist vor allem ein relativer Bewertungsaufruf. Ein schwacher Einkaufsmanagerindex oder höhere Zinsen könnten die Erholung verzögern.",
+     "q": [
+      [
+       "Invezz: Caterpillar stock rises as Barclays upgrades shares, cuts price target to $625, 16.12.2026",
+       "https://invezz.com/news/2026/12/16/caterpillar-stock-rises-as-barclays-upgrades-shares-cuts-price-target-to-625/"
+      ],
+      [
+       "Benzinga: Top 5 Upgrades For Wednesday, 16.12.2026",
+       "https://benzinga.com/analyst-stock-ratings/upgrades/26/12/64199664/this-adobe-analyst-is-no-longer-bearish-here-are-top-5-upgrades-for-wednesday"
+      ]
+     ]
+    },
+    {
+     "n": "Procter & Gamble",
+     "t": "US7427181091 · NYSE",
+     "y": "PG",
+     "kurs": 171.84,
+     "ziel": 194,
+     "cur": "$",
+     "haus": "Piper Sandler (Michael Lavery)",
+     "rating": "Overweight (vorher Neutral), 16.12.",
+     "these": "Piper Sandler sieht P&G auf Kurs zum oberen Ende der Prognose für das organische Umsatzwachstum von 1 bis 3 % und hat mehr Zuversicht für das kommende Geschäftsjahr. Die Investitionen in Daten, Digitalisierung und KI zahlten sich aus; dazu plant P&G 10 Milliarden Dollar Produktivitätseinsparungen bis 2030.",
+     "jetzt": "In einem nervösen Markt mit steigenden Zinsen bietet der Konsumgüterriese Stabilität; Piper Sandler hebt als einziger Basiskonsumwert die Einstufung, während Hershey und PepsiCo gesenkt werden. Das Ziel liegt rund 13 % über dem Schlusskurs von 171,84 Dollar am 15.12.",
+     "risiko": "Höhere Rohstoff- und Energiekosten und ein schwächerer Konsum könnten die Margen drücken; als defensiver Wert hinkt die Aktie in starken Rallyes oft hinterher.",
+     "q": [
+      [
+       "Yahoo Finance: Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo, 16.12.2026",
+       "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-shakes-staples-coverage-130244338.html"
+      ],
+      [
+       "Benzinga: Top 5 Upgrades For Wednesday, 16.12.2026",
+       "https://benzinga.com/analyst-stock-ratings/upgrades/26/12/64199664/this-adobe-analyst-is-no-longer-bearish-here-are-top-5-upgrades-for-wednesday"
+      ]
+     ]
+    },
+    {
+     "n": "DHL Group",
+     "t": "DE0005552004 · Xetra",
+     "y": "DHL.DE",
+     "kurs": 55.42,
+     "ziel": 73.5,
+     "cur": "€",
+     "haus": "JPMorgan (Alexia Dogani); Deutsche Bank Research (Jaime Rowbotham)",
+     "rating": "Overweight bestätigt, 16.12.; Buy (Ziel 66 €), 02.12.",
+     "these": "JPMorgan erwartet ein starkes viertes Quartal und ist für 2027 positiv; die Express-Sendungsmengen dürften zum Jahresende im hohen einstelligen Prozentbereich gestiegen sein. Die Deutsche Bank verweist auf knappe Kapazitäten und hohe Luftfrachtraten, die DHL einen starken Jahresabschluss bescheren sollten.",
+     "jetzt": "Zwei große Häuser sehen deutliches Potenzial, die Aktie fiel am Mittwoch dennoch um 1,2 % auf 55,42 Euro. Bis zum JPMorgan-Ziel sind es gut 30 %; die Quartalszahlen im Frühjahr sind der nächste Prüfstein.",
+     "risiko": "Eine Abkühlung des Welthandels, Zölle oder sinkende Frachtraten würden das Express- und Frachtgeschäft treffen.",
+     "q": [
+      [
+       "finanznachrichten.de (dpa-AFX): JPMorgan stuft DHL Group auf 'Overweight', 16.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70407064-jpmorgan-stuft-dhl-group-auf-overweight-322.htm"
+      ],
+      [
+       "finanznachrichten.de (dpa-AFX): Deutsche Bank hebt Ziel für DHL Group auf 66 Euro - 'Buy', 02.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70284369-analyse-flash-deutsche-bank-hebt-ziel-fuer-dhl-group-auf-66-euro-buy-016.htm"
+      ]
+     ]
+    },
+    {
+     "n": "Nordex",
+     "t": "DE000A0D6554 · Xetra",
+     "y": "NDX1.DE",
+     "kurs": 39.38,
+     "ziel": 48,
+     "cur": "€",
+     "haus": "Barclays (Vlad Sergievskii)",
+     "rating": "Overweight (vorher Equal Weight), 14.12.",
+     "these": "Barclays erwartet, dass Nordex mittelfristig Marktanteile in den USA gewinnt und von einer recht günstigen Reform des Erneuerbare-Energien-Gesetzes profitiert. Während die Bank den europäischen Investitionsgütersektor wegen Überinvestitionen negativ sieht, nimmt sie Nordex ausdrücklich aus.",
+     "jetzt": "Frische Hochstufung mit einem Kursziel-Sprung von 38 auf 48 Euro; die Aktie reagierte mit einem Plus von 2,5 % auf 39,38 Euro am 15.12., bis zum Ziel bleiben rund 22 %. Die EEG-Reform ist der konkrete Anlass.",
+     "risiko": "Windturbinenbauer sind anfällig für Projektverzögerungen, Preisdruck und höhere Zinsen; ein ungünstigerer EEG-Kompromiss würde die These schwächen.",
+     "q": [
+      [
+       "finanznachrichten.de (dpa-AFX): Barclays hebt Nordex auf 'Overweight' - Ziel hoch auf 48 Euro, 14.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70384341-analyse-flash-barclays-hebt-nordex-auf-overweight-ziel-hoch-auf-48-euro-016.htm"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-16",
    "titel": "JPMorgan dreht bei Comcast, Barclays hebt Equinix, Deutsche Bank sieht Deutz und Saint-Gobain vorn, Ferrari bestätigt Ziele",
@@ -1502,120 +1620,6 @@
       [
        "boerse.de / dpa-AFX: RBC: Safran 'buy', 03.12.2026",
        "https://www.boerse.de/nachrichten/RBC-Safran-buy/38752685"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-03",
-   "titel": "Raffinerie, Biotech und Versicherer: frische Hochstufungen trotz Ölpreisschub",
-   "markt": "Der DAX stieg am Mittwoch um 0,95 Prozent auf 25.801 Punkte und erholt sich weiter vom Ausverkauf im November; Airbus und Daimler Truck führten. In den USA legte der Dow um 0,63 Prozent auf 51.257 Punkte zu, während Tech-Werte nach der Kongressanhörung von Nvidia-Chef Huang nachgaben. Brent verteuerte sich nach Tankerangriffen in der Straße von Hormus auf rund 96 Dollar, die US-Renditen liegen um 5 Prozent. Heute stehen der ISM-Dienstleistungsindex und am Freitag der US-Arbeitsmarktbericht an, die Fed tagt am 8. und 9. Dezember.",
-   "picks": [
-    {
-     "n": "Phillips 66",
-     "y": "PSX",
-     "t": "US7185461040 · NYSE",
-     "kurs": 254.09,
-     "ziel": 305,
-     "cur": "$",
-     "haus": "Goldman Sachs (Neil Mehta)",
-     "rating": "Buy (vorher Neutral), Ziel 297 auf 305 $, 02.12.",
-     "these": "Goldman stuft den Raffinerie- und Midstream-Konzern hoch: Die Raffinerien im Mid-Continent laufen nach einem Besuch in Wood River besser, die Schulden sinken schneller, und 50 Prozent des bereinigten operativen Cashflows sollen an die Aktionäre gehen. Im Midstream-Geschäft plant das Management rund 5 Prozent EBITDA-Wachstum pro Jahr bis Ende des Jahrzehnts.",
-     "jetzt": "Die Hochstufung ist vom 2. Dezember, und beim genannten Kurs von 254,09 Dollar liegt das Ziel rund 20 Prozent höher. Hohe Ölpreise und knappe Raffineriekapazität stützen die Margen gerade jetzt.",
-     "risiko": "Fallende Raffineriemargen bei einer Entspannung am Golf oder einer schwächeren Konjunktur; Störungen in den Anlagen.",
-     "q": [
-      [
-       "GuruFocus: Goldman Sachs Upgrades Phillips 66 (PSX) to Buy With $305 Target, 02.12.2026",
-       "https://www.gurufocus.com/news/9235878/goldman-sachs-upgrades-phillips-66-psx-to-buy-with-305-target"
-      ],
-      [
-       "ad-hoc-news: Phillips 66 stock: Goldman Sachs upgrades rating, sets 305-dollar target, 02.12.2026",
-       "https://www.ad-hoc-news.de/boerse/news/corporate-news/phillips-66-stock-goldman-sachs-upgrades-rating-sets-305-dollar-target/70580989"
-      ]
-     ]
-    },
-    {
-     "n": "Amgen",
-     "y": "AMGN",
-     "t": "US0311621009 · Nasdaq",
-     "kurs": null,
-     "ziel": 550,
-     "cur": "$",
-     "haus": "Wells Fargo",
-     "rating": "Overweight (Hochstufung), Ziel 550 $, 02.12.",
-     "these": "Wells Fargo stuft den Biotech-Konzern hoch und begründet das mit stärkeren Wachstumsaussichten als bisher erwartet. Die Aktie ist 2026 bereits gestiegen, die Bank sieht trotzdem weiteres Potenzial.",
-     "jetzt": "Die Hochstufung ist frisch vom 2. Dezember und gehört zu den meistbeachteten Analystenstimmen des Tages. Der Gesundheitssektor lag zuletzt hinter dem Markt, das macht den Einstieg nach der Rotation interessant.",
-     "risiko": "Studienergebnisse und Preisdruck bei Medikamenten in den USA; den genauen Kurs zum Studienzeitpunkt nennt die Quelle nicht.",
-     "q": [
-      [
-       "CNBC: This biotech stock has rallied in 2026. Wells Fargo says it has more room to run, 02.12.2026",
-       "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html"
-      ],
-      [
-       "News Minimalist: Wednesday's Top Analyst Calls (Amgen, Phillips 66, Alphabet), 02.12.2026",
-       "https://www.newsminimalist.com/articles/wednesdays-top-analyst-calls-spacex-nvidia-broadcom-amgen-phillips-66-alphabet-7f0d9ac2"
-      ]
-     ]
-    },
-    {
-     "n": "Argenx",
-     "y": "ARGX",
-     "t": "NL0010832176 · Euronext Brüssel / Nasdaq (ARGX)",
-     "kurs": null,
-     "ziel": 1257,
-     "cur": "$",
-     "haus": "Jefferies (Akash Tewari)",
-     "rating": "Buy (bestätigt), Ziel 1200 auf 1257 $, 02.12.",
-     "these": "Argenx hat hervorragende Phase-3-Daten mit einem Mittel gegen die Nervenerkrankung MMN vorgelegt. Der Vorteil gegenüber der Standardtherapie mit intravenösen Immunglobulinen übertraf sogar die optimistischste Prognose des Jefferies-Analysten.",
-     "jetzt": "Die Studiendaten sind brandneu und eröffnen eine weitere Indikation; Jefferies hob das Ziel sofort an. Der Kurs in Euro lag am 2. Dezember bei rund 1.050 Euro, das Ziel ist in Dollar angegeben.",
-     "risiko": "Zulassungsrisiko, Konkurrenz im Immunologie-Markt und eine hohe Bewertung nach dem Kursanstieg.",
-     "q": [
-      [
-       "boerse.de (dpa-AFX): JEFFERIES: Argenx 'buy', 02.12.2026",
-       "https://www.boerse.de/nachrichten/JEFFERIES-Argenx-buy/38750897"
-      ]
-     ]
-    },
-    {
-     "n": "Allianz",
-     "y": "ALV.DE",
-     "t": "DE0008404005 · Xetra",
-     "kurs": 470.1,
-     "ziel": 503,
-     "cur": "€",
-     "haus": "Goldman Sachs (Andrew Baker)",
-     "rating": "Buy (bestätigt), Ziel 465 auf 503 €, 02.12.",
-     "these": "Goldman bevorzugt Komposit-Versicherer wie Allianz wegen ihres höheren und robusteren Gewinnwachstums. Rückversicherer sehen die Strategen dagegen negativ, weil die Preise dort unter Druck geraten.",
-     "jetzt": "Die Zielanhebung ist vom 2. Dezember. Während Munich Re und Hannover Re nach der Studie fielen, ist Allianz der Favorit im Sektor; beim angezeigten Kurs von 470,10 Euro liegt das Ziel rund 7 Prozent höher.",
-     "risiko": "Der Abstand zum Ziel ist eher klein; sinkende Preise in der Schaden- und Unfallversicherung und Kapitalmarktschwankungen.",
-     "q": [
-      [
-       "boerse.de (dpa-AFX): GOLDMAN SACHS: Allianz 'buy', 02.12.2026",
-       "https://www.boerse.de/nachrichten/GOLDMAN-SACHS-Allianz-buy/38750809"
-      ]
-     ]
-    },
-    {
-     "n": "DHL Group",
-     "y": "DHL.DE",
-     "t": "DE0005552004 · Xetra",
-     "kurs": 59.54,
-     "ziel": 66,
-     "cur": "€",
-     "haus": "Deutsche Bank (Jaime Rowbotham)",
-     "rating": "Buy (bestätigt), Ziel 64 auf 66 €, 02.12.",
-     "these": "Die Deutsche Bank erwartet einen starken Jahresabschluss und einen guten Start ins neue Jahr. Knappe Kapazitäten und hohe Nachfrage in der Luftfracht haben die Frachtraten im vierten Quartal weiter steigen lassen.",
-     "jetzt": "Die Zielanhebung ist vom 2. Dezember, und das Weihnachtsgeschäft fällt in die Zeit steigender Frachtraten. Beim angezeigten Kurs von 59,54 Euro liegt das Ziel rund 11 Prozent höher.",
-     "risiko": "Eine schwächere Weltkonjunktur, Zölle und höhere Treibstoffkosten durch den Ölpreis.",
-     "q": [
-      [
-       "boerse.de (dpa-AFX): Deutsche Bank hebt Ziel für DHL Group auf 66 Euro - Buy, 02.12.2026",
-       "https://www.boerse.de/nachrichten/ANALYSE-FLASH-Deutsche-Bank-hebt-Ziel-fuer-DHL-Group-auf-66-Euro-Buy/38750698"
-      ],
-      [
-       "finanzen.net: DHL Group Buy (Deutsche Bank AG), 02.12.2026",
-       "https://www.finanzen.net/analyse/dhl_group_ex_deutsche_post_buy-deutsche_bank_ag_1123941"
       ]
      ]
     }
