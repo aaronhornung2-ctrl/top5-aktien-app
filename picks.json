@@ -1,6 +1,124 @@
 {
- "updated": "2026-12-17T06:12:13.000Z",
+ "updated": "2026-12-18T06:11:31.000Z",
  "days": [
+  {
+   "d": "2026-12-18",
+   "titel": "JPMorgan dreht bei Wells Fargo, Citi macht Dollar General zur Top-Idee 2027; Siemens, Heidelberg Materials und Sanofi mit großem Abstand zum Kursziel",
+   "markt": "Der DAX erholte sich am Donnerstag nach der dritten EZB-Zinserhöhung des Jahres um 1,4 % auf 25.176 Punkte und liegt wieder über der 200-Tage-Linie; Lagarde hält sich alle Optionen offen. An der Wall Street führte der Nasdaq 100 die Erholung an, der Dow legte fast 2 % zu. Die Fed hat zuletzt die Zinsen erhöht, der Ölpreis zog zuletzt auf gut 89 Dollar an; die Stimmung bleibt wegen Zins- und KI-Sorgen wacklig.",
+   "picks": [
+    {
+     "n": "Wells Fargo",
+     "t": "US9497461015 · NYSE",
+     "y": "WFC",
+     "kurs": 74.24,
+     "ziel": 92,
+     "cur": "$",
+     "haus": "JPMorgan (Vivek Juneja)",
+     "rating": "Overweight (vorher Neutral), 17.12.",
+     "these": "JPMorgan hält Großbanken nach dem Ausverkauf im Sektor für übermäßig abgestraft. Wells Fargo wird auf Basis der Gewinnschätzungen für 2028 niedriger bewertet als BNY Mellon und State Street; Aufwärtspotenzial sieht Juneja durch eine bessere Kosteneffizienz und eine sich stabilisierende Zinsmarge.",
+     "jetzt": "Die Aktie hat seit Jahresanfang mehr als 20 % verloren. Die frische Hochstufung mit Ziel 92 Dollar bedeutet rund 24 % Abstand zum Kurs von 74,24 Dollar; der MarketBeat-Konsens liegt mit 96,65 Dollar sogar noch höher.",
+     "risiko": "Eine flachere Zinskurve, strengere Kapitalvorgaben und Cyberrisiken nennt auch der Analyst als Gegenwind; weitere Zinserhöhungen könnten Kreditausfälle erhöhen.",
+     "q": [
+      [
+       "MarketBeat: Wells Fargo upgraded by JPMorgan, 17.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-wells-fargo-company-nyse-wfc-stock-rating-upgraded-by-jpmorgan-chase-co-2026-12-17/"
+      ],
+      [
+       "MyAllies: JPMorgan Upgrades Wells Fargo to Overweight Amid Attractive Valuation, 17.12.2026",
+       "https://news.apps.myallies.com/article/660376/jpmorgan-upgrades-wells-fargo-to-overweight-amid-attractive-valuation"
+      ],
+      [
+       "Benzinga: Top 5 Upgrades For Thursday, 17.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64241188/this-wells-fargo-analyst-turns-bullish-here-are-top-5-upgrades-for-thursday-2"
+      ]
+     ]
+    },
+    {
+     "n": "Dollar General",
+     "t": "US2566771059 · NYSE",
+     "y": "DG",
+     "kurs": 137.27,
+     "ziel": 165,
+     "cur": "$",
+     "haus": "Citi (Paul Lejuez)",
+     "rating": "Buy (vorher Neutral), 17.12.",
+     "these": "Citi nennt Dollar General ihre am besten umsetzbare Handelsidee für 2027: Der kurze Ergänzungseinkauf beim Discounter erweise sich als dauerhaft, es gebe mehrere Hebel für steigende Margen, und der anstehende CEO-Wechsel dürfte weniger störend verlaufen als der letzte.",
+     "jetzt": "Citi erwartet eine weiche Landung, rund 50 Basispunkte Zinssenkungen und Entlastung für Kunden mit kleinen Einkommen durch billigeren Sprit. Das Kursziel steigt von 133 auf 165 Dollar, rund 20 % über dem Schlusskurs von 137,27 Dollar.",
+     "risiko": "Ein schwächerer Arbeitsmarkt oder wieder steigende Benzinpreise treffen die Kernkundschaft direkt; der CEO-Wechsel bleibt ein Unsicherheitsfaktor.",
+     "q": [
+      [
+       "Benzinga: Top 5 Upgrades For Thursday, 17.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64241188/this-wells-fargo-analyst-turns-bullish-here-are-top-5-upgrades-for-thursday-2"
+      ],
+      [
+       "Tradingpedia: Citi Upgrades DG to Buy, Cuts WOOF to Sell for 2027, 17.12.2026",
+       "https://www.tradingpedia.com/2026/12/17/citi-upgrades-dg-to-buy-cuts-woof-to-sell-for-2027/"
+      ],
+      [
+       "Newsquawk: US Broker Moves, 17.12.2026",
+       "https://www.newsquawk.com/headlines/us-broker-moves-mu-downgraded-at-wells-fargo-dg-upgraded-at-citi"
+      ]
+     ]
+    },
+    {
+     "n": "Siemens",
+     "t": "DE0007236101 · Xetra",
+     "y": "SIE.DE",
+     "kurs": 253.9,
+     "ziel": 345,
+     "cur": "€",
+     "haus": "JPMorgan (Phil Buller)",
+     "rating": "Overweight (bestätigt), 17.12.",
+     "these": "JPMorgan erwartet einen starken Start ins neue Geschäftsjahr und rundum gute Ergebnisse. Siemens profitiert als Automatisierungs- und Digitalisierungskonzern von Investitionen in Fabriken, Netze und Rechenzentren.",
+     "jetzt": "Vor den Zahlen zum ersten Quartal am 11.02.2027 sieht Buller ein Kursziel von 345 Euro, das sind rund 36 % über dem Kurs von 253,90 Euro bei Studienveröffentlichung. Die Aktie zog am 17.12. bereits um gut 3 % an.",
+     "risiko": "Eine schwache Industriekonjunktur in China und Europa oder ein stärkerer Euro könnten das Wachstum im Automatisierungsgeschäft bremsen.",
+     "q": [
+      [
+       "finanzen.net: Siemens-Aktie: Overweight-Bewertung durch JP Morgan, 17.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/siemens-aktie-overweight-bewertung-durch-jp-morgan-chase-co-16122901"
+      ]
+     ]
+    },
+    {
+     "n": "Heidelberg Materials",
+     "t": "DE0006047004 · Xetra",
+     "y": "HEI.DE",
+     "kurs": 163.95,
+     "ziel": 230,
+     "cur": "€",
+     "haus": "UBS (Julian Radlinger)",
+     "rating": "Buy (bestätigt), 16.12.",
+     "these": "UBS erwartet für 2027 eine Wachstumsbeschleunigung und hält die Prognosen für das neue Jahr für risikoarm. Die Umsatzschätzung für das vierte Quartal liegt leicht über dem Konsens.",
+     "jetzt": "Mit 230 Euro liegt das Ziel rund 40 % über dem Kurs von 163,95 Euro bei Studienveröffentlichung; der Rückgang am 17.12. macht den Einstieg vor den Q4-Zahlen am 25.02. günstiger.",
+     "risiko": "UBS liegt beim bereinigten Ebitda für das vierte Quartal 3 % unter dem Konsens; eine schwache Baukonjunktur und hohe Zinsen belasten die Nachfrage.",
+     "q": [
+      [
+       "finanzen.net: UBS AG bewertet die Heidelberg Materials-Aktie mit Buy, 17.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/ubs-ag-buy-fuer-heidelberg-materials-aktie-16122634"
+      ]
+     ]
+    },
+    {
+     "n": "Sanofi",
+     "t": "FR0000120578 · Euronext Paris",
+     "y": "SAN.PA",
+     "kurs": 95.94,
+     "ziel": 115,
+     "cur": "€",
+     "haus": "Deutsche Bank Research (Emmanuel Papadakis)",
+     "rating": "Buy (bestätigt), 17.12.",
+     "these": "Nach dem Strategie-Update des Pharmakonzerns bleibt die Deutsche Bank bei Buy: Die neue Ausrichtung sei vielversprechend, und das Zielmolekül STAT6 könne in der künftigen Behandlung eine wichtige Rolle spielen.",
+     "jetzt": "Das Strategie-Update ist ein frischer Anlass; das Kursziel von 115 Euro liegt rund 20 % über dem Kurs von 95,94 Euro bei Studienveröffentlichung. Als defensiver Pharmawert ergänzt Sanofi die zyklischeren Titel des Tages.",
+     "risiko": "Die Umsetzung muss sich erst zeigen: Entscheidend sind konkrete Ergebnisse neuer Medikamente in den kommenden Jahren; Studienrückschläge würden die Aktie belasten.",
+     "q": [
+      [
+       "finanzen.at: Sanofi Buy von Deutsche Bank AG am 17.12.26",
+       "https://www.finanzen.at/analyse/sanofi-buy-1125550"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-17",
    "titel": "Hochstufungs-Welle an der Wall Street: HSBC dreht bei General Motors, Barclays bei Caterpillar, Piper Sandler bei P&G; JPMorgan bleibt bei DHL optimistisch, Barclays setzt auf Nordex",
@@ -1514,112 +1632,6 @@
       [
        "boerse.de (dpa-AFX): GOLDMAN SACHS: Allianz 'buy', 02.12.2026",
        "https://www.boerse.de/nachrichten/GOLDMAN-SACHS-Allianz-buy/38750809"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-04",
-   "titel": "Vor dem US-Arbeitsmarktbericht: Goldman stuft Micron hoch, frische Kursziele für SAP, L'Oréal, Lufthansa und Safran",
-   "markt": "Der Dax trat am Donnerstag nach seiner Erholung auf der Stelle und schloss 0,04 Prozent höher bei 25.812,68 Punkten; MDax und Euro Stoxx 50 legten leicht zu. An der Wall Street gab der Dow nach, während der Nasdaq 100 rund 1,2 Prozent zulegte, angeführt von Chipwerten wie Micron. Anleger bleiben vor dem US-Arbeitsmarktbericht am Freitag und dem Fed-Zinsentscheid in der kommenden Woche vorsichtig; Sorgen um KI-gestützte Cyberrisiken belasteten Banken- und Börsenwerte. Der Ölpreis (Brent) bleibt nach den Spannungen in der Straße von Hormus erhöht, der Euro notiert nahe 1,08 bis 1,09 Dollar auf dem tiefsten Stand seit April 2025.",
-   "picks": [
-    {
-     "n": "Micron Technology",
-     "y": "MU",
-     "t": "US5951121038 · Nasdaq",
-     "kurs": 719.51,
-     "ziel": 1100,
-     "cur": "$",
-     "haus": "Goldman Sachs (James Schneider)",
-     "rating": "Buy (vorher Neutral), Ziel 1250 auf 1100 $, 03.12.",
-     "these": "Goldman sieht die Aktie von den Gewinnaussichten abgekoppelt: Die starke Nachfrage nach KI-Servern hält DRAM-Speicher bis 2027 knapp, und Goldman erwartet für 2028 einen noch stärkeren Ausbau von KI-Rechenzentren (57 Gigawatt nach 35 Gigawatt 2027). Trotz leicht gesenktem Kursziel stuft die Bank die Aktie hoch.",
-     "jetzt": "Nach einem Rückgang von rund 35 Prozent seit den Oktober-Hochs nennt Schneider den Kurs einen überzeugenden taktischen Einstiegspunkt; vom Schlusskurs am 2. Dezember (719,51 Dollar) sind es gut 50 Prozent bis zum Ziel. Am 17. Dezember legt Micron Quartalszahlen vor, das Unternehmen hat rund 61,5 Milliarden Dollar Umsatz in Aussicht gestellt.",
-     "risiko": "Neue Kapazitäten, auch chinesischer Hersteller, könnten ab 2028 auf die Preise drücken; die Aktie ist sehr schwankungsanfällig, und die Zahlen am 17.12. können in beide Richtungen ausschlagen.",
-     "q": [
-      [
-       "ByteWire: Goldman Sachs Upgrades Micron to Buy While Cutting Price Target to $1,100, 03.12.2026",
-       "https://bytewire.news/goldman-sachs-upgrades-micron-to-buy-while-cutting-price-target-to-1100/"
-      ],
-      [
-       "everhint: Analyst Hints & Ratings, 03.12.2026",
-       "https://www.everhint.com/analyst-hints-ratings-december-03-2026-after-hours-last-24-hours-pacific-time/"
-      ]
-     ]
-    },
-    {
-     "n": "SAP",
-     "y": "SAP.DE",
-     "t": "DE0007164600 · Xetra",
-     "kurs": 185.92,
-     "ziel": 260,
-     "cur": "€",
-     "haus": "Jefferies (Charles Brennan)",
-     "rating": "Buy, Ziel 250 auf 260 €, 02.12.",
-     "these": "Rückmeldungen aus dem Vertrieb deuten laut Jefferies darauf hin, dass 2027 ein positiver Wendepunkt für SAP wird: Wachstumstreiber verschieben sich von der reinen Cloud-Migration hin zu Zusatznutzen durch KI-Agenten. Das soll die Kapitalrendite verbessern und das Wachstum länger tragen.",
-     "jetzt": "Die Aktie notiert nach dem Software-Ausverkauf im November bei rund 186 Euro (03.12. morgens), das neue Ziel liegt rund 40 Prozent darüber. Jefferies erhöht das Ziel trotz der Schwäche, das spricht für ein frisches Argument statt Kursnachlauf.",
-     "risiko": "Die Sorge, dass KI-Werkzeuge klassische Unternehmenssoftware ersetzen, kann die Bewertung weiter drücken; ein schwacher Ausblick im Januar wäre ein Rückschlag.",
-     "q": [
-      [
-       "boerse.de / dpa-AFX: Jefferies hebt Ziel für SAP auf 260 Euro - 'Buy', 03.12.2026",
-       "https://www.boerse.de/nachrichten/Jefferies-hebt-Ziel-fuer-SAP-auf-260-Euro-Buy/38751045"
-      ]
-     ]
-    },
-    {
-     "n": "Lufthansa",
-     "y": "LHA.DE",
-     "t": "DE0008232125 · Xetra",
-     "kurs": 8.77,
-     "ziel": 11.5,
-     "cur": "€",
-     "haus": "UBS (Jarrod Castle)",
-     "rating": "Buy, Ziel 10 auf 11,50 €, 02.12.",
-     "these": "UBS erwartet für europäische Airlines ein insgesamt positives Jahr 2027: Die Bewertungen sind günstig, die Branchenkapazität bleibt knapp und die Ticketpreise dürften weiter steigen. Bei Lufthansa sieht Castle Sparpotenzial auf der Langstrecke als Margentreiber und lobt die solide Bilanz.",
-     "jetzt": "Mit dem Sektorausblick für 2027 erhöht UBS das Ziel deutlich; beim Kurs von 8,77 Euro zum Studienzeitpunkt sind es rund 31 Prozent Luft. Sinkende Ölpreise haben die Ergebnisse zuletzt stabilisiert.",
-     "risiko": "Ein erneuter Ölpreisanstieg durch die Lage am Golf, Streiks oder eine schwächere Reisenachfrage würden die Margen treffen.",
-     "q": [
-      [
-       "finanzen.net / dpa-AFX: Lufthansa Buy (UBS AG), 03.12.2026",
-       "https://www.finanzen.net/analyse/lufthansa_buy-ubs_ag_1124265"
-      ]
-     ]
-    },
-    {
-     "n": "L'Oréal",
-     "y": "OR.PA",
-     "t": "FR0000120321 · Euronext Paris",
-     "kurs": 455.75,
-     "ziel": 500,
-     "cur": "€",
-     "haus": "Goldman Sachs (Olivier Nicolai)",
-     "rating": "Buy, Ziel 450 auf 500 €, 02.12.",
-     "these": "Goldman sieht Haarpflege als mittelfristigen Wachstumstreiber und hebt die Schätzungen für das organische Wachstum von L'Oréal bis 2028 um bis zu 6,7 Prozent an.",
-     "jetzt": "Die Zielerhöhung ist vom 2. Dezember; beim Kurs von rund 456 Euro (03.12.) bleiben gut 10 Prozent bis zum Ziel. Als defensiver Qualitätswert bringt die Aktie Ausgleich in ein Depot, das sonst stark von Technologie und Zyklikern abhängt.",
-     "risiko": "Schwächere Nachfrage in China und im Reiseeinzelhandel; die hohe Bewertung lässt wenig Raum für Enttäuschungen; der Abstand zum Ziel ist kleiner als bei den anderen Werten.",
-     "q": [
-      [
-       "boerse.de / dpa-AFX: GOLDMAN SACHS: L'Oréal 'buy', 03.12.2026",
-       "https://www.boerse.de/nachrichten/GOLDMAN-SACHS-L-Oreal-buy/38752456"
-      ]
-     ]
-    },
-    {
-     "n": "Safran",
-     "y": "SAF.PA",
-     "t": "FR0000073272 · Euronext Paris",
-     "kurs": 315.4,
-     "ziel": 375,
-     "cur": "€",
-     "haus": "RBC (Ken Herbert)",
-     "rating": "Outperform bestätigt, Ziel 375 €, 03.12.",
-     "these": "Safran übernimmt die Mehrheit am griechischen Nachtsichtgeräte-Hersteller Theon. RBC sieht vielversprechende Synergien und hält den Kauf für stimmig mit der Strategie, das Verteidigungsgeschäft neben dem Triebwerks- und Luftfahrtzuliefergeschäft auszubauen.",
-     "jetzt": "Die Aktie stieg am 3. Dezember um 2,8 Prozent auf 315,40 Euro, das RBC-Ziel liegt noch rund 19 Prozent darüber. Der Zukauf ist ein konkreter, frischer Anlass, und höhere Verteidigungsbudgets in Europa stützen die Nachfrage.",
-     "risiko": "Lieferkettenprobleme bei Triebwerken, Integrationsrisiken beim Zukauf und ein schwächerer Dollar belasten die Margen.",
-     "q": [
-      [
-       "boerse.de / dpa-AFX: RBC: Safran 'buy', 03.12.2026",
-       "https://www.boerse.de/nachrichten/RBC-Safran-buy/38752685"
       ]
      ]
     }
