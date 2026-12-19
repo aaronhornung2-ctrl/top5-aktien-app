@@ -1,6 +1,144 @@
 {
- "updated": "2026-12-18T06:11:31.000Z",
+ "updated": "2026-12-19T06:11:53.000Z",
  "days": [
+  {
+   "d": "2026-12-19",
+   "titel": "Wochenrückblick: Wells Fargo und Ormat in einer Woche doppelt hochgestuft, Accenture und CarMax nach Zahlen mit zwei Kaufvoten, Siemens mit dem größten Abstand zum Kursziel",
+   "markt": "Eine Woche mit versöhnlichem Ende: Der Dax schloss am Freitag, dem großen Verfallstag, 1,15 Prozent höher bei 25.464,88 Punkten und gewann auf Wochensicht 0,6 Prozent, nachdem er am Mittwoch noch nahe an sein November-Zwischentief gefallen war; der MDax stieg um 0,95 Prozent auf 30.217 Punkte. Rückenwind kam von der Wall Street, wo Anleger auch vor dem Wochenende weiter zugriffen. Die EZB hat am Donnerstag zum dritten Mal in diesem Jahr die Zinsen erhöht, nachdem die Fed eine Woche zuvor angehoben hatte; der Ölpreis liegt bei rund 90 Dollar. Zins- und KI-Sorgen bleiben, Analysten setzen verstärkt auf günstig bewertete Banken, Dienstleister und Versorger.",
+   "picks": [
+    {
+     "n": "Wells Fargo",
+     "t": "US9497461015 · NYSE",
+     "y": "WFC",
+     "kurs": 78.16,
+     "ziel": 105,
+     "cur": "$",
+     "haus": "Oppenheimer (Chris Kotowski); JPMorgan (Vivek Juneja)",
+     "rating": "Outperform (vorher Perform), 18.12.; JPMorgan Overweight (vorher Neutral), Ziel 92 $, 17.12.",
+     "these": "Zwei Hochstufungen an zwei Tagen: Nach JPMorgan am Donnerstag dreht am Freitag auch Oppenheimer auf Kaufen. Kotowski und sein Kollege John Coffey halten Geschäftsbanken nach dem Ausverkauf für wieder günstig, verweisen auf stabile Fundamentaldaten und stufen neben Wells Fargo auch Citigroup hoch. JPMorgan sieht Spielraum durch bessere Kosteneffizienz und eine sich stabilisierende Zinsmarge.",
+     "jetzt": "Neues Argument seit unserem Eintrag vom 18.12.: Das Oppenheimer-Ziel von 105 Dollar liegt rund 34 Prozent über dem Kurs von 78,16 Dollar bei Veröffentlichung. Die Aktie hat seit Jahresanfang deutlich verloren und wird nur mit rund dem 10-Fachen des erwarteten Gewinns bewertet; wenn sich zwei Häuser binnen zwei Tagen umentscheiden, deutet das auf eine Sektorwende hin.",
+     "risiko": "Eine flachere Zinskurve, strengere Kapitalvorgaben und höhere Kreditausfälle bei weiter steigenden Zinsen; nach dem Kursanstieg seit Donnerstag ist ein Teil der Erholung schon gelaufen.",
+     "q": [
+      [
+       "GuruFocus: WFC Upgraded to Outperform by Oppenheimer, PT $105, 18.12.2026",
+       "https://www.gurufocus.com/news/9264300/wfc-upgraded-to-outperform-by-oppenheimer-pt-105"
+      ],
+      [
+       "SquawkNews: Most bank stock valuations make them cheap again, Oppenheimer says, 18.12.2026",
+       "https://squawknews.com/news/1107283-most-bank-stock-valuations-make-them-cheap-again-oppenheimer-says-market-talk"
+      ],
+      [
+       "MarketBeat: Wells Fargo upgraded by JPMorgan, 17.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-wells-fargo-company-nyse-wfc-stock-rating-upgraded-by-jpmorgan-chase-co-2026-12-17/"
+      ]
+     ]
+    },
+    {
+     "n": "Accenture",
+     "t": "IE00B4BNMY34 · NYSE",
+     "y": "ACN",
+     "kurs": 213.98,
+     "ziel": 260,
+     "cur": "$",
+     "haus": "Jefferies (Surinder Thind); William Blair",
+     "rating": "Buy (vorher Hold), Ziel 240 → 260 $, 18.12.; William Blair Overweight (vorher Equal Weight), 18.12.",
+     "these": "Nach soliden Zahlen zum ersten Geschäftsquartal (Umsatz 19,4 Mrd. Dollar, bereinigter Gewinn je Aktie 4,06 Dollar, beides über den Erwartungen; starke Auftragseingänge, operative Marge 17,2 Prozent) stufen gleich zwei Häuser hoch. Jefferies erwartet einen anhaltenden Investitionszyklus bei Unternehmen, weil KI, Modernisierung der IT und Cyberbedrohungen kaum noch zu ignorieren seien; William Blair sieht die Sorgen hinter seiner Abstufung im Juni weitgehend ausgeräumt.",
+     "jetzt": "Die Bewertung gibt laut William Blair der besseren Umsetzung kaum Kredit, die KI-Angst hat die Aktie stark gedrückt. Vom Schlusskurs am Donnerstag (213,98 Dollar) sind es rund 22 Prozent bis zum Jefferies-Ziel; die Aktie stieg am Freitag um knapp 4 Prozent.",
+     "risiko": "Jefferies erwartet kurzfristig weiter gedämpfte Nachfrage, das organische Wachstum hat noch nicht gedreht, und der Gewinnausblick wurde wegen des Dollars um rund 0,28 Dollar je Aktie gesenkt; Mizuho und Morgan Stanley haben ihre Ziele deshalb reduziert.",
+     "q": [
+      [
+       "Investing.com: Jefferies upgrades Accenture stock rating to Buy, raises price target to $260, 18.12.2026",
+       "https://www.investing.com/news/analyst-ratings/jefferies-upgrades-accenture-stock-rating-to-buy-raises-price-target-to-260-93CH-5094555"
+      ],
+      [
+       "Investing.com: Accenture stock rating upgraded by William Blair on bookings recovery, AI demand, 18.12.2026",
+       "https://www.investing.com/news/analyst-ratings/accenture-stock-rating-upgraded-by-william-blair-on-bookings-recovery-ai-demand-93CH-5094642"
+      ],
+      [
+       "Benzinga: Top 5 Upgrades For Friday, 18.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64286301/this-wayfair-analyst-turns-bullish-here-are-top-5-upgrades-for-friday"
+      ]
+     ]
+    },
+    {
+     "n": "CarMax",
+     "t": "US1431301027 · NYSE",
+     "y": "KMX",
+     "kurs": 56.29,
+     "ziel": 71,
+     "cur": "$",
+     "haus": "UBS (Joseph Spak); JPMorgan (Rajat Gupta)",
+     "rating": "Buy (vorher Neutral), Ziel 71 $, 18.12.; JPMorgan Overweight (vorher Neutral), Ziel 65 → 70 $, 18.12.",
+     "these": "Der größte US-Gebrauchtwagenhändler hat im dritten Quartal klar überzeugt: bereinigter Gewinn je Aktie 0,76 Dollar statt erwarteter 0,44 Dollar, Umsatz plus 15 Prozent auf 6,68 Mrd. Dollar. Dazu hob CarMax den Margenausblick für Garantieverlängerungen von 35 auf rund 60 Dollar je Fahrzeug an und erwartet einen geringeren Rückgang der Händlermarge. JPMorgan und UBS stufen daraufhin am selben Tag hoch.",
+     "jetzt": "Effizienzprogramm, niedrigere Kosten und klügere Preise zeigen Wirkung, während die Kundschaft laut Konzernchef robust bleibt. Vom Schlusskurs am Donnerstag (56,29 Dollar) sind es rund 26 Prozent bis zum UBS-Ziel; auch BofA, RBC, Truist, Mizuho und Morgan Stanley haben ihre Ziele angehoben.",
+     "risiko": "Die Aktie sprang am Freitag bereits um fast 8 Prozent auf rund 60,70 Dollar. Needham warnt vor schwierigeren Vergleichswerten und nachlassendem Rückenwind; hohe Kreditzinsen und Ausfälle in der Autofinanzierung bleiben Risiken.",
+     "q": [
+      [
+       "Benzinga: CarMax Stock Surges Again Friday: What's Going On?, 18.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64307909/carmax-stock-surges-again-friday-whats-going-on"
+      ],
+      [
+       "Benzinga: Top 5 Upgrades For Friday, 18.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64286301/this-wayfair-analyst-turns-bullish-here-are-top-5-upgrades-for-friday"
+      ],
+      [
+       "MarketBeat: CarMax upgraded by UBS Group, 18.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-carmax-nyse-kmx-stock-rating-upgraded-by-ubs-group-2026-12-18/"
+      ]
+     ]
+    },
+    {
+     "n": "Ormat Technologies",
+     "t": "US6866881021 · NYSE",
+     "y": "ORA",
+     "kurs": 88.27,
+     "ziel": 101,
+     "cur": "$",
+     "haus": "Jefferies; JPMorgan",
+     "rating": "Buy (vorher Hold), Ziel 101 $, 18.12.; JPMorgan Overweight (vorher Neutral), Ziel 98 $, 14.12.",
+     "these": "Der Geothermie-Spezialist wird innerhalb einer Woche zum zweiten Mal hochgestuft. Jefferies sieht die Bilanz nach der Kapitalerhöhung über 600 Mio. Dollar vom 10.12. entlastet und das Wachstum bei Geothermie und Energiespeichern finanziert; JPMorgan lobt die wiederkehrenden Cashflows und die Nachfrage nach Grundlaststrom rund um die Uhr für Rechenzentren.",
+     "jetzt": "Neues Argument seit unserem Eintrag vom 15.12.: Der Markt hat laut Finexus auf die Verwässerung durch die Kapitalerhöhung (zu 84,30 Dollar) überreagiert, jetzt gilt der Ausbau als durchfinanziert. Zur Eröffnung am Freitag bei 88,27 Dollar lag das Jefferies-Ziel rund 14 Prozent höher, der Konsens laut MarketBeat bei knapp 121 Dollar; vom 52-Wochen-Hoch bei 146 Dollar ist die Aktie weit entfernt.",
+     "risiko": "Versorger-ähnliche Werte leiden unter weiter steigenden Zinsen; Projektverzögerungen, Änderungen bei der Förderung und weitere Kapitalmaßnahmen sind Risiken. Der Abstand zum Jefferies-Ziel ist der kleinste in dieser Liste.",
+     "q": [
+      [
+       "MarketBeat: Ormat Technologies upgraded at Jefferies, 18.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-ormat-technologies-nyse-ora-upgraded-at-jefferies-financial-group-2026-12-18/"
+      ],
+      [
+       "Finexus: Analyst Upgrades and Funding Clarity Spark Pre-Market Surge for Ormat, 18.12.2026",
+       "https://api.finexus.net/api/news/earnings/139576/html"
+      ],
+      [
+       "MyAllies: J.P. Morgan Upgrades Ormat Technologies to Overweight, 14.12.2026",
+       "https://news.apps.myallies.com/article/654107/j-p-morgan-upgrades-ormat-technologies-to-overweight"
+      ]
+     ]
+    },
+    {
+     "n": "Siemens",
+     "t": "DE0007236101 · Xetra",
+     "y": "SIE.DE",
+     "kurs": 253.9,
+     "ziel": 345,
+     "cur": "€",
+     "haus": "JPMorgan (Phil Buller)",
+     "rating": "Overweight (bestätigt), 17.12.",
+     "these": "JPMorgan erwartet einen starken Start ins neue Geschäftsjahr und rundum gute Ergebnisse. Siemens profitiert als Automatisierungs- und Digitalisierungskonzern von Investitionen in Fabriken, Stromnetze und Rechenzentren; Warburg-Chefvolkswirt Carsten Klude sieht Deutschland genau über Infrastruktur, Netze, Automatisierung und Software als Profiteur des KI-Investitionszyklus.",
+     "jetzt": "Unter den Empfehlungen der Woche bietet Siemens den größten Abstand zum Ziel: 345 Euro liegen rund 36 Prozent über dem Kurs von 253,90 Euro bei Studienveröffentlichung. Mit der Dax-Erholung zum Wochenschluss und den Zahlen zum ersten Quartal am 11.02.2027 als nächstem Anlass ist die Aktie der deutsche Kernwert der Liste.",
+     "risiko": "Eine schwache Industriekonjunktur in China und Europa oder ein stärkerer Euro könnten das Automatisierungsgeschäft bremsen; steigende Zinsen dämpfen Investitionen der Kunden.",
+     "q": [
+      [
+       "finanzen.net: Siemens-Aktie: Overweight-Bewertung durch JP Morgan, 17.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/siemens-aktie-overweight-bewertung-durch-jp-morgan-chase-co-16122901"
+      ],
+      [
+       "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss: Dax knüpft an Vortagserholung an - Wochenplus, 18.12.2026",
+       "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-1036847899"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-18",
    "titel": "JPMorgan dreht bei Wells Fargo, Citi macht Dollar General zur Top-Idee 2027; Siemens, Heidelberg Materials und Sanofi mit großem Abstand zum Kursziel",
@@ -1526,112 +1664,6 @@
       [
        "cash.ch / dpa-AFX: Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen, Zinsängste schwinden, 04.12.2026",
        "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-05",
-   "titel": "Wochenrückblick: Hochstufungen für Micron, Phillips 66 und Bayer, dazu SAP und Allianz mit höheren Zielen",
-   "markt": "Der Dax schloss am Freitag 0,40 Prozent höher bei 25.917,05 Punkten und gewann auf Wochensicht fast 2 Prozent, die zweite Gewinnwoche in Folge. Überraschend schwache US-Arbeitsmarktdaten (minus 6.000 Stellen im November statt erwarteter plus 86.000) dämpften die Sorge vor weiteren Zinserhöhungen im kommenden Jahr, eine Anhebung der Fed am 9. Dezember gilt aber weiter als wahrscheinlich. Ein Bericht des Wall Street Journal über Umsatzprobleme bei OpenAI drückte den Nasdaq 100 um rund 2 Prozent. Heute ist Samstag: Die Liste fasst die am besten begründeten Empfehlungen der Woche zusammen, Kurse sind die Studienkurse vom 26. November bis 3. Dezember.",
-   "picks": [
-    {
-     "n": "Micron Technology",
-     "y": "MU",
-     "t": "US5951121038 · Nasdaq",
-     "kurs": 719.51,
-     "ziel": 1100,
-     "cur": "$",
-     "haus": "Goldman Sachs (James Schneider)",
-     "rating": "Buy (vorher Neutral), Ziel 1250 auf 1100 $, 03.12.",
-     "these": "Goldman erwartet, dass die Nachfrage nach KI-Servern DRAM-Speicher bis 2027 knapp hält, und rechnet für 2028 mit einem noch stärkeren Ausbau von KI-Rechenzentren (57 Gigawatt nach 35 Gigawatt 2027). Die Aktie sei von den Gewinnaussichten abgekoppelt.",
-     "jetzt": "Die wichtigste Hochstufung der Woche: Nach rund 35 Prozent Rückgang seit den Oktober-Hochs nennt Schneider den Kurs einen überzeugenden taktischen Einstieg, vom Studienkurs (719,51 Dollar) sind es gut 50 Prozent bis zum Ziel. Der KI-Rücksetzer am Freitag nach dem OpenAI-Bericht ändert an der Speicherknappheit nichts; am 17. Dezember folgen die Quartalszahlen.",
-     "risiko": "Zweifel an der Finanzierung von KI-Projekten (OpenAI) können Chipwerte weiter belasten; neue Kapazitäten könnten ab 2028 auf die Preise drücken, und die Zahlen am 17.12. können stark in beide Richtungen ausschlagen.",
-     "q": [
-      [
-       "ByteWire: Goldman Sachs Upgrades Micron to Buy While Cutting Price Target to $1,100, 03.12.2026",
-       "https://bytewire.news/goldman-sachs-upgrades-micron-to-buy-while-cutting-price-target-to-1100/"
-      ],
-      [
-       "finanznachrichten.de / dpa-AFX: Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Weniger Zinsangst, 04.12.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-12/70309903-wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-weniger-zinsangst-016.htm"
-      ]
-     ]
-    },
-    {
-     "n": "Phillips 66",
-     "y": "PSX",
-     "t": "US7185461040 · NYSE",
-     "kurs": 254.09,
-     "ziel": 305,
-     "cur": "$",
-     "haus": "Goldman Sachs (Neil Mehta)",
-     "rating": "Buy (vorher Neutral), Ziel 297 auf 305 $, 02.12.",
-     "these": "Die Raffinerien im Mid-Continent laufen besser, die Schulden sinken schneller, und 50 Prozent des bereinigten operativen Cashflows sollen an die Aktionäre gehen. Im Midstream-Geschäft plant das Management rund 5 Prozent EBITDA-Wachstum pro Jahr bis Ende des Jahrzehnts.",
-     "jetzt": "Ein Gegengewicht zum schwankenden KI-Sektor: Hohe Ölpreise nach den Spannungen in der Straße von Hormus und knappe Raffineriekapazität stützen die Margen gerade jetzt. Vom Studienkurs liegt das Ziel rund 20 Prozent höher.",
-     "risiko": "Eine Entspannung am Golf oder eine schwächere US-Konjunktur (der Arbeitsmarktbericht war schwach) könnten die Raffineriemargen drücken; dazu Anlagenstörungen.",
-     "q": [
-      [
-       "GuruFocus: Goldman Sachs Upgrades Phillips 66 (PSX) to Buy With $305 Target, 02.12.2026",
-       "https://www.gurufocus.com/news/9235878/goldman-sachs-upgrades-phillips-66-psx-to-buy-with-305-target"
-      ]
-     ]
-    },
-    {
-     "n": "SAP",
-     "y": "SAP.DE",
-     "t": "DE0007164600 · Xetra",
-     "kurs": 185.92,
-     "ziel": 260,
-     "cur": "€",
-     "haus": "Jefferies (Charles Brennan)",
-     "rating": "Buy, Ziel 250 auf 260 €, 02.12.",
-     "these": "Rückmeldungen aus dem Vertrieb deuten laut Jefferies darauf hin, dass 2027 ein positiver Wendepunkt wird: Das Wachstum verschiebt sich von der reinen Cloud-Migration hin zu Zusatznutzen durch KI-Agenten, was die Kapitalrendite verbessern soll.",
-     "jetzt": "Jefferies erhöht das Ziel mitten in der Software-Schwäche, das ist ein frisches Argument statt Kursnachlauf. Beim Studienkurs von rund 186 Euro liegt das Ziel etwa 40 Prozent höher, so groß ist der Abstand bei keinem anderen Dax-Wert dieser Liste.",
-     "risiko": "Die Sorge, dass KI-Werkzeuge klassische Unternehmenssoftware ersetzen, kann die Bewertung weiter drücken; ein schwacher Ausblick im Januar wäre ein Rückschlag.",
-     "q": [
-      [
-       "boerse.de / dpa-AFX: Jefferies hebt Ziel für SAP auf 260 Euro - 'Buy', 03.12.2026",
-       "https://www.boerse.de/nachrichten/Jefferies-hebt-Ziel-fuer-SAP-auf-260-Euro-Buy/38751045"
-      ]
-     ]
-    },
-    {
-     "n": "Bayer",
-     "y": "BAYN.DE",
-     "t": "DE000BAY0017 · Xetra",
-     "kurs": 52.18,
-     "ziel": 62,
-     "cur": "€",
-     "haus": "Berenberg (Sebastian Bray)",
-     "rating": "Buy (vorher Hold), 26.11.",
-     "these": "Berenberg sieht den Kursrückgang seit der US-Gerichtszustimmung zum Glyphosat-Vergleich als Gewinnmitnahme zum Jahresende, nicht als Folge schwächerer Fundamentaldaten. Das Ziel bleibt 62 Euro.",
-     "jetzt": "Wenn das KI-Thema wie am Freitag ins Stocken gerät, schichten Anleger gern in Gesundheitswerte um. Die Hochstufung kam nach dem Rücksetzer, der Abstand zum Ziel beträgt rund 19 Prozent.",
-     "risiko": "Neue Glyphosat-Klagen außerhalb des Vergleichs, Rückschläge in der Pharma-Pipeline und die hohe Verschuldung.",
-     "q": [
-      [
-       "finanznachrichten.de / dpa-AFX: Berenberg hebt Bayer auf Buy, 26.11.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-11/70234377-analyse-flash-berenberg-hebt-bayer-auf-buy-ziel-bleibt-62-euro-016.htm"
-      ]
-     ]
-    },
-    {
-     "n": "Allianz",
-     "y": "ALV.DE",
-     "t": "DE0008404005 · Xetra",
-     "kurs": 470.1,
-     "ziel": 503,
-     "cur": "€",
-     "haus": "Goldman Sachs (Andrew Baker)",
-     "rating": "Buy (bestätigt), Ziel 465 auf 503 €, 02.12.",
-     "these": "Goldman bevorzugt Komposit-Versicherer wie Allianz wegen ihres höheren und robusteren Gewinnwachstums, Rückversicherer sehen die Strategen dagegen wegen sinkender Preise negativ.",
-     "jetzt": "Als defensiver Dax-Wert mit klarer Sektorpräferenz einer großen Bank passt Allianz in eine Woche voller KI-Zweifel. Das Ziel liegt rund 7 Prozent über dem Studienkurs.",
-     "risiko": "Der Abstand zum Ziel ist eher klein; sinkende Preise in der Schaden- und Unfallversicherung und Kapitalmarktschwankungen.",
-     "q": [
-      [
-       "boerse.de (dpa-AFX): GOLDMAN SACHS: Allianz 'buy', 02.12.2026",
-       "https://www.boerse.de/nachrichten/GOLDMAN-SACHS-Allianz-buy/38750809"
       ]
      ]
     }
