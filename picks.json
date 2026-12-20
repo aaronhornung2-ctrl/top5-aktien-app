@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-19T06:11:53.000Z",
+ "updated": "2026-12-20T06:12:33.000Z",
  "days": [
+  {
+   "d": "2026-12-20",
+   "titel": "Wochenrückblick am Sonntag: Oppenheimer sieht 43 Prozent Luft bei Citigroup, Citi und KeyBanc drehen bei PPG und Wayfair, Bayer mit frischem Kaufvotum, Gerresheimer kehrt am Montag in den SDax zurück",
+   "markt": "Der Dax beendete die Woche am Freitag, dem großen Verfallstag, 1,15 Prozent höher bei 25.464,88 Punkten und legte auf Wochensicht 0,6 Prozent zu, nachdem er zur Wochenmitte noch nahe an sein November-Zwischentief gefallen war. Fed und EZB haben die Zinsen binnen einer Woche erhöht, der Ölpreis liegt bei rund 90 Dollar. US-Banken erlebten zuvor einen Rekord-Ausverkauf, nun setzen Analysten verstärkt auf günstig bewertete Banken, Zykliker vor einer erwarteten Erholung 2027 und Sondersituationen in Europa.",
+   "picks": [
+    {
+     "n": "Citigroup",
+     "t": "US1729674242 · NYSE",
+     "y": "C",
+     "kurs": 108.8,
+     "ziel": 156,
+     "cur": "$",
+     "haus": "Oppenheimer (Chris Kotowski)",
+     "rating": "Outperform (vorher Perform), 18.12.",
+     "these": "Oppenheimer hält Geschäftsbanken nach dem Ausverkauf, zu dem eine Rekordserie von zwölf Verlusttagen in einem wichtigen Banken-ETF gehörte, wieder für günstig und stuft neben Wells Fargo auch Citigroup hoch. Die Aktie wird nur knapp unter ihrem Buchwert gehandelt (0,957-fach), die Quartalsdividende steigt von 0,60 auf 0,67 Dollar und beansprucht nur rund ein Viertel des Gewinns.",
+     "jetzt": "Das Kursziel von 156 Dollar liegt rund 43 Prozent über dem Kurs von 108,80 Dollar bei Veröffentlichung, nach einem Minus von gut 9 Prozent in einem Monat. Unter den Hochstufungen der Woche ist das der größte Abstand zum Ziel bei einem sehr liquiden US-Wert.",
+     "risiko": "Steigende Zinsen können Kreditausfälle und Kapitalvorgaben verschärfen; nach der Finanzkrise zahlte Citi von 2011 bis 2014 nur einen Cent Dividende je Quartal, Ausschüttungen sind also nicht sicher.",
+     "q": [
+      [
+       "24/7 Wall St.: Friday's Biggest Dividend Stock Calls From Wall Street, 18.12.2026",
+       "https://247wallst.com/investing/2026/12/18/fridays-biggest-dividend-stock-calls-from-wall-street-citigroup-dt-midstream-southern-copper-wells-fargo-and-more/"
+      ],
+      [
+       "SquawkNews: Most bank stock valuations make them cheap again, Oppenheimer says, 18.12.2026",
+       "https://squawknews.com/news/1107283-most-bank-stock-valuations-make-them-cheap-again-oppenheimer-says-market-talk"
+      ]
+     ]
+    },
+    {
+     "n": "PPG Industries",
+     "t": "US6935061076 · NYSE",
+     "y": "PPG",
+     "kurs": 113.99,
+     "ziel": 140,
+     "cur": "$",
+     "haus": "Citigroup (Patrick Cunningham)",
+     "rating": "Buy (vorher Neutral), Ziel 130 → 140 $, 18.12.",
+     "these": "Der Lack- und Beschichtungskonzern hat sich 2026 durch Marktanteilsgewinne und einen günstigen Geschäftsmix behauptet. Citi hält das Gewinn-Setup für 2027 für attraktiver, als der Markt einpreist: starke, differenzierte Geschäfte, bessere Preis-Kosten-Umsetzung, erste Stabilisierung zyklischer Endmärkte und Rückenwind aus der Restrukturierung.",
+     "jetzt": "Citi macht den Schritt vor der erwarteten Erholung 2027 und hebt das Ziel auf 140 Dollar, rund 23 Prozent über dem Schlusskurs vom Donnerstag (113,99 Dollar). Die Aktie stieg am Freitag nur um gut 1 Prozent, der Großteil des Abstands ist also noch offen.",
+     "risiko": "Schwache Autoproduktion und Industrie: Die EBITDA-Marge im Industriebeschichtungsgeschäft ist um 260 Basispunkte gesunken; Insider haben im vergangenen Jahr deutlich mehr verkauft als gekauft, und die Restrukturierungseffekte sind nicht garantiert.",
+     "q": [
+      [
+       "Benzinga: Top 5 Upgrades For Friday, 18.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64286301/this-wayfair-analyst-turns-bullish-here-are-top-5-upgrades-for-friday"
+      ],
+      [
+       "GuruFocus: PPG Upgraded to Buy by Citi on Improved 2027 Outlook, 18.12.2026",
+       "https://www.gurufocus.com/news/9264723/ppg-upgraded-to-buy-by-citi-on-improved-2027-outlook"
+      ],
+      [
+       "24/7 Wall St.: Friday's Biggest Dividend Stock Calls From Wall Street, 18.12.2026",
+       "https://247wallst.com/investing/2026/12/18/fridays-biggest-dividend-stock-calls-from-wall-street-citigroup-dt-midstream-southern-copper-wells-fargo-and-more/"
+      ]
+     ]
+    },
+    {
+     "n": "Wayfair",
+     "t": "US94419L1017 · NYSE",
+     "y": "W",
+     "kurs": 94.51,
+     "ziel": 130,
+     "cur": "$",
+     "haus": "KeyBanc (Bradley Thomas)",
+     "rating": "Overweight (vorher Sector Weight), 18.12.",
+     "these": "KeyBanc sieht die Möbelbranche am Boden und wieder vor Wachstum, während Wayfair dank KI-Werkzeugen und veränderter Einkaufsgewohnheiten weiter Marktanteile gewinnt. Im dritten Quartal stieg der Umsatz um 9,7 Prozent auf 3,42 Mrd. Dollar, das bereinigte EBITDA lag bei 236 Mio. Dollar; für das vierte Quartal erwartet das Management ein hohes einstelliges Umsatzplus.",
+     "jetzt": "Das Ziel von 130 Dollar liegt rund 38 Prozent über dem Schlusskurs vom Donnerstag (94,51 Dollar). KeyBanc hält schon bei schwierigem Häusermarkt das 25-Fache des Gewinns für gerechtfertigt, bei nachlassendem Gegenwind das 30-Fache.",
+     "risiko": "Ein länger schwacher Häusermarkt, hohe Werbeausgaben im Weihnachtsquartal und eine langfristig schwache Profitabilität; die Aktie ist volatil und stieg am Freitag bereits um rund 3,5 Prozent.",
+     "q": [
+      [
+       "Benzinga: Top 5 Upgrades For Friday, 18.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64286301/this-wayfair-analyst-turns-bullish-here-are-top-5-upgrades-for-friday"
+      ],
+      [
+       "GuruFocus: Wayfair Stocks Rise 3.50% as KeyBanc Upgrades to Overweight, 18.12.2026",
+       "https://www.gurufocus.com/news/9264442/wayfair-stocks-rise-350-as-keybanc-upgrades-to-overweight"
+      ],
+      [
+       "TipRanks/The Fly: KeyBanc upgrades Wayfair on bottoming furnishings industry, 18.12.2026",
+       "https://www.tipranks.com/news/the-fly/keybanc-upgrades-wayfair-on-bottoming-furnishings-industry-thefly-news"
+      ]
+     ]
+    },
+    {
+     "n": "Bayer",
+     "t": "DE000BAY0017 · Xetra",
+     "y": "BAYN.DE",
+     "kurs": 55.06,
+     "ziel": 66,
+     "cur": "€",
+     "haus": "Deutsche Bank (Virginie Boucher-Ferte); JPMorgan (Richard Vosser)",
+     "rating": "Buy, Ziel 65 → 66 €, 18.12.; JPMorgan Overweight, Ziel 61 → 70 €, Anfang Dezember",
+     "these": "Ein US-Richter in Missouri hat den Sammelvergleich zu den Glyphosat-Klagen endgültig genehmigt, die Zahlungen sind auf 7,25 Mrd. Dollar gedeckelt; UBS sieht damit aktuelle und künftige Lymphom-Klagen weitgehend erledigt. Die Deutsche Bank bekräftigt am Freitag ihr Kaufvotum und erwartet ein EBITDA im vierten Quartal 2 Prozent über dem Konsens; auch JPMorgan, Berenberg und UBS raten zum Kauf.",
+     "jetzt": "Mit dem Wegfall des größten Rechtsrisikos rückt das operative Geschäft in den Vordergrund. Bis zum Deutsche-Bank-Ziel sind es rund 20 Prozent vom Kurs am Freitagmorgen (55,06 Euro), bis zum JPMorgan-Ziel von 70 Euro gut 27 Prozent.",
+     "risiko": "Die Aktie hat 2026 schon fast 50 Prozent zugelegt, Gewinnmitnahmen sind möglich; einzelne Klagen außerhalb des Vergleichs bleiben, Jefferies sieht nur 48,50 Euro, und die Deutsche Bank erwartet im vierten Quartal einen Umsatzrückgang.",
+     "q": [
+      [
+       "finanzen.net: Deutsche Bank AG bescheinigt Buy für Bayer-Aktie, 18.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/deutsche-bank-ag-bescheinigt-buy-fuer-bayer-aktie-16124328"
+      ],
+      [
+       "aktiencheck.de: Bayer Aktie: Plus 49 Prozent, Glyphosat-Vergleich genehmigt, JPMorgan erhöht auf 70 Euro, Dezember 2026",
+       "https://aktiencheck.de/artikel/bayer-aktie-plus-49-prozent-glyphosat-vergleich-jpmorgan-70-euro"
+      ]
+     ]
+    },
+    {
+     "n": "Gerresheimer",
+     "t": "DE000A0LD6E6 · Xetra",
+     "y": "GXI.DE",
+     "kurs": 36.18,
+     "ziel": 47,
+     "cur": "€",
+     "haus": "Berenberg (Christian Ehmann)",
+     "rating": "Buy (vorher Hold), Ziel 24 → 47 €, 14.12.",
+     "these": "Der Spezialverpackungshersteller hat das Centor-Geschäft und die Kunststoff-Primärverpackungen an Apax Partners verkauft und netto rund 1,4 Mrd. Euro eingenommen. Laut Berenberg ist damit die jahrelange Schuldenlast weg; mit dem neuen Chef Michael Quirmbach ab 1. Januar 2027 erwartet das Haus eine klarere Strategie. Auch JPMorgan bleibt bei Overweight.",
+     "jetzt": "Am Montag, 21. Dezember, kehrt Gerresheimer in den SDax zurück, was Indexfonds zu Käufen zwingen kann. Das fast verdoppelte Berenberg-Ziel von 47 Euro liegt rund 30 Prozent über dem Kurs nach der Hochstufung (36,18 Euro).",
+     "risiko": "Die Aktie sprang nach der Hochstufung bereits um 7 Prozent auf ein 52-Wochen-Hoch; der Führungswechsel und der Umbau zum kleineren Konzern bergen Umsetzungsrisiken, und Nebenwerte schwanken stark.",
+     "q": [
+      [
+       "aktien.news: Gerresheimer-Aktie springt 7,2 Prozent: Berenberg stuft auf Kaufen hoch, 14.12.2026",
+       "https://www.aktien.news/gerresheimer-aktie-springt-72-prozent-berenberg-stuft-auf-kaufen-hoch"
+      ],
+      [
+       "finanzen.net: Gerresheimer Buy (Berenberg), 14.12.2026",
+       "https://www.finanzen.net/analyse/gerresheimer_buy-joh_berenberg_gossler__co_kg_berenberg_bank__1125328"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-19",
    "titel": "Wochenrückblick: Wells Fargo und Ormat in einer Woche doppelt hochgestuft, Accenture und CarMax nach Zahlen mit zwei Kaufvoten, Siemens mit dem größten Abstand zum Kursziel",
@@ -1542,128 +1672,6 @@
       [
        "aktiencheck.de: Ford-Aktie S&P-500-Gewinner des Tages, 04.12.2026",
        "https://aktiencheck.de/artikel/ford-aktie-sp-500-gewinner-des-tages-2026-12-04"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-06",
-   "titel": "Wochenrückblick zum Sonntag: Fortinet und Thyssenkrupp hochgestuft, JPMorgan setzt auf Eventim und Auto1, Amgen als defensiver Wert",
-   "markt": "Die Woche endete gespalten: Der Dax gewann am Freitag 0,40 Prozent auf 25.917,05 Punkte und fast 2 Prozent auf Wochensicht, während an der Wall Street KI-Werte nach einem Bericht über OpenAIs Umsatzpläne einbrachen (Nasdaq Composite minus 2,4 Prozent, S&P 500 minus 1,5 Prozent auf 7.297 Punkte). Die US-Wirtschaft verlor im November netto 6.000 Stellen, die Rendite zehnjähriger US-Anleihen fiel auf 5,01 Prozent, Brent-Öl auf 91,63 Dollar. Eine Zinserhöhung der Fed in der kommenden Woche gilt weiter als wahrscheinlich, eine besonders große aber kaum noch. Heute ist Sonntag: Die Liste sammelt die frischesten, gut begründeten Empfehlungen vom 2. bis 4. Dezember, Kurse sind die Kurse zum Studienzeitpunkt.",
-   "picks": [
-    {
-     "n": "Fortinet",
-     "y": "FTNT",
-     "t": "US34959E1091 · Nasdaq",
-     "kurs": 173.89,
-     "ziel": 240,
-     "cur": "$",
-     "haus": "Scotiabank (Patrick Colville)",
-     "rating": "Sector Outperform (vorher Sector Perform), Ziel 140 auf 240 $, 04.12.",
-     "these": "Der Netzwerk- und Cybersecurity-Spezialist bekommt die steilste Kurszielerhöhung der Woche: Scotiabank hebt das Ziel um über 70 Prozent an und stuft auf Kaufen hoch; BTIG bestätigt Kaufen mit 199 Dollar.",
-     "jetzt": "Die Hochstufung kam am Freitag, während Chip- und KI-Werte fielen, und die Aktie stieg trotzdem um rund 6 Prozent. Sie liegt noch knapp 12 Prozent unter dem 52-Wochen-Hoch von 197 Dollar, bis zum Scotiabank-Ziel sind es vom Kurs am Freitagmorgen (173,89 Dollar) rund 38 Prozent.",
-     "risiko": "Die Mehrheit der Analysten ist skeptischer (Median-Kursziel 160 Dollar, unter dem Kurs), die Aktie hat sich 2026 bereits mehr als verdoppelt, und Wells Fargo und Cantor hatten ihre Ziele erst im Herbst gesenkt.",
-     "q": [
-      [
-       "Unusual Whales: Fortinet upgraded at Scotiabank, BTIG target, 04.12.2026",
-       "https://unusualwhales.com/news/fortinet-upgraded-scotiabank-btig-target-2026-12-04"
-      ],
-      [
-       "goldesel.de: Fortinet Aktie: Scotiabank hebt Rating auf Outperform und Kursziel auf 240 Dollar",
-       "https://goldesel.de/aktien/news/fortinet-aktie-scotiabank-hebt-rating-auf-outperform-und-kursziel-auf-240-dollar"
-      ]
-     ]
-    },
-    {
-     "n": "Amgen",
-     "y": "AMGN",
-     "t": "US0311621009 · Nasdaq",
-     "kurs": 481.8,
-     "ziel": 550,
-     "cur": "$",
-     "haus": "Wells Fargo (Mohit Bansal)",
-     "rating": "Overweight (vorher Equal Weight), Ziel 460 auf 550 $, 02.12.",
-     "these": "Wells Fargo hält die Erwartungen für realistisch, weil Biosimilar-Druck auf Prolia/Xgeva und Wettbewerb bei Otezla bereits eingerechnet sind, und sieht unterschätzte Treiber: Uplizna bei Myasthenia gravis, Repatha, Tezspire, Evenity und Imdelltra.",
-     "jetzt": "Neu gegenüber Donnerstag ist der Blick auf den Freitag: Während KI-Werte die Nasdaq um 2,4 Prozent drückten, ist Amgen als Biotech mit stetigem Basisgeschäft eine defensive US-Alternative. Vom Studienkurs (481,80 Dollar, Rekordhoch) sind es rund 14 Prozent bis zum Ziel.",
-     "risiko": "Die Aktie notiert am Rekordhoch, das Kurspotenzial ist kleiner als bei den anderen Werten; Preisdruck auf Medikamente in den USA und Studienrückschläge bleiben Risiken.",
-     "q": [
-      [
-       "Unusual Whales: Amgen upgraded at Wells Fargo, target raised, 02.12.2026",
-       "https://unusualwhales.com/news/amgen-upgraded-wells-fargo-target-raised-2026-12-02"
-      ],
-      [
-       "goldesel.de: Amgen Aktie: Wells Fargo stuft auf Overweight hoch und hebt Kursziel auf 550 Dollar",
-       "https://goldesel.de/aktien/news/amgen-aktie-wells-fargo-stuft-auf-overweight-hoch-und-hebt-kursziel-auf-550-dollar"
-      ]
-     ]
-    },
-    {
-     "n": "Thyssenkrupp",
-     "y": "TKA.DE",
-     "t": "DE0007500001 · Xetra",
-     "kurs": 11.335,
-     "ziel": 18,
-     "cur": "€",
-     "haus": "JPMorgan (Dominic O'Kane)",
-     "rating": "Overweight (vorher Neutral), Ziel 15,50 auf 18 €, 02./03.12.",
-     "these": "JPMorgan hält europäische Bergbau- und Stahlwerte erstmals seit Beginn des Irankriegs wieder für attraktiv bewertet: Schutzmaßnahmen in Europa und den USA stärken die Preissetzungsmacht. Bei Thyssenkrupp seien das Stahl-Ebitda-Ziel von 1,2 Milliarden Euro und eine mögliche Abspaltung des Stahlgeschäfts glaubwürdige Werttreiber.",
-     "jetzt": "Die Hochstufung ist Teil des JPMorgan-Ausblicks für 2027 und kommt nach langer Schwächephase der Branche. Vom Studienkurs (11,34 Euro) sind es rund 59 Prozent bis zum Ziel, der größte Abstand in dieser Liste.",
-     "risiko": "Stahl ist stark konjunkturabhängig; Zölle, Energiepreise und eine stockende Abspaltung können den Plan verzögern, und höhere Preise müssen sich erst in den Ergebnissen zeigen.",
-     "q": [
-      [
-       "dpa-AFX via Deutsche Börse: JPMorgan hebt Thyssenkrupp auf Overweight und Ziel auf 18 Euro, 03.12.2026",
-       "https://live.deutsche-boerse.com/nachrichten/ANALYSE-FLASH-JPMorgan-hebt-Thyssenkrupp-auf-Overweight-und-Ziel-auf-18-Euro-efe3cde0-efe2-4b39-9915-32ac0c9d8a3f"
-      ],
-      [
-       "goldesel.de: thyssenkrupp Aktie: Analyst hebt Rating auf Overweight und Kursziel auf 18 Euro, 03.12.2026",
-       "https://goldesel.de/aktien/news/thyssenkrupp-aktie-analyst-hebt-rating-auf-overweight-und-kursziel-auf-18-euro"
-      ]
-     ]
-    },
-    {
-     "n": "CTS Eventim",
-     "y": "EVD.DE",
-     "t": "DE0005470306 · Xetra",
-     "kurs": 65.45,
-     "ziel": 105,
-     "cur": "€",
-     "haus": "JPMorgan (Marcus Diebel)",
-     "rating": "Overweight bestätigt, Ziel 95 auf 105 €, 04.12.",
-     "these": "JPMorgan zählt den Ticketing- und Live-Entertainment-Konzern zu seinen Favoriten im europäischen Internetsektor für 2027 und hebt das Kursziel an.",
-     "jetzt": "Die Aktie war am Freitag einer der MDax-Gewinner; vom Kurs am Freitagvormittag (65,45 Euro) sind es rund 60 Prozent bis zum neuen Ziel. Als Favoriten-Liste für das neue Jahr dürfte die Studie in den kommenden Wochen Beachtung finden.",
-     "risiko": "Die Studie liefert öffentlich kaum Details; schwächere Konsumlaune, Regulierung im Ticketing und Integrationskosten von Zukäufen können belasten.",
-     "q": [
-      [
-       "goldesel.de: CTS Eventim Aktie: JPMorgan hebt Kursziel auf 105 Euro und sieht Favoriten für 2027, 04.12.2026",
-       "https://goldesel.de/aktien/news/cts-eventim-aktie-jpmorgan-hebt-kursziel-auf-105-euro-und-sieht-favoriten-fur-2027"
-      ],
-      [
-       "cash.ch / dpa-AFX: Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen, Zinsängste schwinden, 04.12.2026",
-       "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
-      ]
-     ]
-    },
-    {
-     "n": "Auto1 Group",
-     "y": "AG1.DE",
-     "t": "DE000A2LQ884 · Xetra",
-     "kurs": 14.8,
-     "ziel": 33,
-     "cur": "€",
-     "haus": "JPMorgan (Marcus Diebel)",
-     "rating": "Favorit 2027, Ziel 33 €, 04.12.",
-     "these": "Diebel sieht den Online-Gebrauchtwagenhändler als Gewinner von Marktanteilen gegenüber lokalen Händlern und nimmt ihn in seine Favoritenliste für 2027 auf.",
-     "jetzt": "Nach rund 46 Prozent Kursverlust seit Jahresbeginn und vier Verlusttagen in Folge drehte die Aktie am Freitag mit fast 5 Prozent Plus. Vom Kurs (14,80 Euro) bis zum Ziel von 33 Euro ist es mehr als eine Verdopplung, das ist der spekulativste Wert der Liste.",
-     "risiko": "Hohe Schwankung; schwache Konsumnachfrage, hohe Zinsen für Autokredite und fallende Gebrauchtwagenpreise können das Wachstum bremsen.",
-     "q": [
-      [
-       "goldesel.de: AUTO1 Aktie: JPMorgan macht AUTO1 zum Favoriten für 2027 und nennt 33 Euro Ziel, 04.12.2026",
-       "https://goldesel.de/aktien/news/auto1-group-se-inh-on-aktie-jpmorgan-macht-auto1-zum-favoriten-fur-2027-und-nennt-33-euro-ziel"
-      ],
-      [
-       "cash.ch / dpa-AFX: Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen, Zinsängste schwinden, 04.12.2026",
-       "https://www.cash.ch/news/aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-zinsangste-schwinden-990583"
       ]
      ]
     }
