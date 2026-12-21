@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-20T06:12:33.000Z",
+ "updated": "2026-12-21T06:13:02.000Z",
  "days": [
+  {
+   "d": "2026-12-21",
+   "titel": "Kurze Weihnachtswoche: Analysten raten, Rücksetzer bei KI- und Industrie-Qualitätswerten zu kaufen",
+   "markt": "Der DAX ging nach dem Hexensabbat am Freitag 1,15 Prozent höher bei 25.464,88 Punkten aus dem Handel, bleibt aber weit unter dem Rekord von gut 27.000 Punkten aus dem November. An der Wall Street legten Dow Jones (49.575, +1,2 Prozent) und Nasdaq 100 (27.827, +1,5 Prozent) zu. Fed und EZB haben die Zinsen zuletzt erneut angehoben, Öl kostet rund 90,6 Dollar. In dieser Woche gibt es nur drei volle Handelstage; am Mittwoch kommt der US-PCE-Preisindex, und dünne Umsätze können Kursausschläge verstärken.",
+   "picks": [
+    {
+     "n": "Micron Technology",
+     "t": "US5951121038 · Nasdaq",
+     "y": "MU",
+     "kurs": 806.37,
+     "ziel": 1100,
+     "cur": "$",
+     "haus": "BofA Global Research",
+     "rating": "Buy (bestätigt), Ziel 1.100 statt 950 $, 18.12.",
+     "these": "Micron hat im ersten Geschäftsquartal einen Gewinn je Aktie von 39,93 Dollar erzielt (erwartet 38,44) und 63,61 Mrd. Dollar umgesetzt; das HBM-Angebot für 2027 ist bereits ausverkauft. BofA nennt Micron einen Top-Pick für 2027, das Kurs-Gewinn-Verhältnis auf Sicht liegt laut Bank unter 5 und preist das Zyklusrisiko schon ein.",
+     "jetzt": "Die Aktie fiel nach den Zahlen am Freitag um 6,2 Prozent auf 806,37 Dollar, weil die Bruttomarge nur stabil bei rund 87 Prozent gesehen wird. BofA wertet die Schwankung ausdrücklich als Kaufgelegenheit, Wolfe Research sieht 1.500 Dollar; zum BofA-Ziel sind es gut 36 Prozent.",
+     "risiko": "Anleger fürchten, dass die Speicherpreise ihren Höhepunkt erreicht haben; Citi erwartet sinkende NAND-Preise im Februar-Quartal. Die Aktie liegt rund 40 Prozent unter dem Juni-Hoch und schwankt stark.",
+     "q": [
+      [
+       "Crypto Briefing: BofA raises Micron price target to $1,100 from $950, 18.12.2026",
+       "https://cryptobriefing.com/bofa-raises-micron-price-target-1100/"
+      ],
+      [
+       "The Motley Fool: Micron's Record Quarter Wasn't Enough, 18.12.2026",
+       "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/"
+      ],
+      [
+       "Stocktwits: MU faces Wall Street split after Q1 beat, 18.12.2026",
+       "https://stocktwits.com/news-articles/markets/equity/mu-stock-faces-wall-street-split-after-q1-beat-wolfe-sees-long-term-memory-deals-with-real-teeth-supporting-cash-flow/cNddFykRa5d"
+      ]
+     ]
+    },
+    {
+     "n": "Microsoft",
+     "t": "US5949181045 · Nasdaq",
+     "y": "MSFT",
+     "kurs": 423.86,
+     "ziel": 625,
+     "cur": "$",
+     "haus": "JPMorgan (Samik Chatterjee)",
+     "rating": "Overweight, neu auf der Analyst Focus List, 15.12.",
+     "these": "JPMorgan hält die Sorge, ein langsamer wachsendes KI-Labor könne das Azure-Wachstum bremsen, für übertrieben und verweist auf Microsoft 365 Cloud, Copilot-Nutzung und die Umsetzung bei Azure. Morgan Stanley hat Microsoft am 17.12. erneut zum Top-Softwarewert für 2027 erklärt (Overweight, Ziel 650 Dollar).",
+     "jetzt": "Das Kurs-Gewinn-Verhältnis auf Sicht ist von 27 auf 21 gefallen, die Aktie lag beim Studienzeitpunkt 23 Prozent unter dem November-Hoch. JPMorgan nennt den Rückgang einen attraktiven Einstieg; zum Ziel von 625 Dollar sind es vom Kurs am 15.12. knapp 48 Prozent.",
+     "risiko": "Bleibt das Azure-Wachstum hinter den Erwartungen zurück oder schwächt sich die KI-Nachfrage ab, kann die niedrigere Bewertung bleiben. Seit dem 15.12. hat die Aktie bereits deutlich zugelegt (am 17.12. rund 440 Dollar).",
+     "q": [
+      [
+       "FourWeekMBA: JPMorgan puts Microsoft on Focus List, $625 target, 15.12.2026",
+       "https://fourweekmba.com/ai-jpmorgan-puts-microsoft-on-focus-list-625-target-is-46-up/"
+      ],
+      [
+       "investingLive: Microsoft is Morgan Stanley's top software pick for 2027, 17.12.2026",
+       "https://investinglive.com/stocks/microsoft-is-morgan-stanley-s-top-software-pick-for-2027-it-was-for-2026-too/"
+      ],
+      [
+       "Yahoo Finance: 5 big analyst AI moves, 20.12.2026",
+       "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html"
+      ]
+     ]
+    },
+    {
+     "n": "TKMS (thyssenkrupp Marine Systems)",
+     "t": "DE000TKMS001 · Xetra",
+     "y": "TKMS.DE",
+     "kurs": 81.7,
+     "ziel": 108,
+     "cur": "€",
+     "haus": "MPCM (Dario Dickmann)",
+     "rating": "Buy (vorher Hold), 18.12.",
+     "these": "MPCM erwartet, dass der U-Boot- und Marineschiffbauer seinen Auftragsbestand von 24,6 Mrd. Euro schneller abarbeitet als bisher angenommen, und hebt die Umsatz- und Ergebnisschätzungen für 2027/28 deutlich über den Konsens. Im Geschäftsjahr 2025/26 stiegen Umsatz um 24 Prozent auf 2,7 Mrd. Euro und bereinigtes EBIT um 35 Prozent.",
+     "jetzt": "Die Hochstufung ist die frischeste unter den Kaufempfehlungen der Woche und steht bei finanzen.net auf Platz 1. Das Kursziel liegt rund 32 Prozent über dem Kurs von 81,70 Euro zum Studienzeitpunkt; die Aktie stieg am Freitag um 4,7 Prozent.",
+     "risiko": "Citigroup hat TKMS am Mittwoch wegen der erreichten Bewertung auf Neutral abgestuft (Ziel 100 Euro). Für 2026/27 erwartet das Unternehmen nur 2 bis 5 Prozent Umsatzwachstum; Verzögerungen bei Großprojekten würden die These treffen.",
+     "q": [
+      [
+       "finanzen.net: TKMS Buy (MPCM), 18.12.2026",
+       "https://www.finanzen.net/analyse/tkms_thyssenkrupp_marine_systems_buy-mpcm_1125593"
+      ],
+      [
+       "aktiencheck.de: TKMS-Aktie, MPCM hebt auf Kaufen, 18.12.2026",
+       "https://aktiencheck.de/artikel/tkms-aktie-mpcm-hebt-auf-kaufen"
+      ],
+      [
+       "finanzen.net: Kaufempfehlungen KW 51, 18.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/kaufempfehlungen-kw-51-favoriten-der-finanzprofis-diese-aktien-empfehlen-experten-zu-kaufen-16122377"
+      ]
+     ]
+    },
+    {
+     "n": "GE Vernova",
+     "t": "US36828A1016 · NYSE",
+     "y": "GEV",
+     "kurs": 684.93,
+     "ziel": 988,
+     "cur": "$",
+     "haus": "Citi (Andrew Kaplowitz)",
+     "rating": "Buy (vorher Neutral), 14.12.",
+     "these": "Der Kraftwerks- und Netzausrüster hatte Ende September einen Auftragsbestand von 197 Mrd. Dollar, der Konzernchef erwartet 2027 mehr als 250 Mrd. Dollar. Citi meint, die Aktie preise bereits deutlich langsameres Wachstum ein; das Ziel von 988 Dollar entspricht etwa dem 26-Fachen des Gewinns 2028 und braucht keine höhere Bewertung.",
+     "jetzt": "Die Aktie liegt rund 42 Prozent unter ihrem Juni-Hoch; vom Kurs von 684,93 Dollar am 11.12. sind es gut 44 Prozent bis zum Ziel. Der Strombedarf von Rechenzentren bleibt der Haupttreiber der Aufträge.",
+     "risiko": "JPMorgan sieht den Höhepunkt der Aufträge erreicht und erwartet einen Rückgang des freien Cashflows von 16,8 auf 8,3 Mrd. Dollar im Jahr 2027; Caterpillar baut Gasturbinen-Kapazität stark aus. Ende Januar folgen die Quartalszahlen.",
+     "q": [
+      [
+       "TIKR: GE Vernova has slid since June, why Citi upgraded it, 14.12.2026",
+       "https://www.tikr.com/blog/ge-vernova-has-slid-since-june-why-citi-just-upgraded-it-and-sees-44-upside"
+      ],
+      [
+       "24/7 Wall St.: GE Vernova Stock Has 40% Upside, Citi Says, 15.12.2026",
+       "https://247wallst.com/investing/2026/12/15/ge-vernova-stock-has-40-upside-citi-says/"
+      ]
+     ]
+    },
+    {
+     "n": "Knorr-Bremse",
+     "t": "DE000KBX1006 · Xetra",
+     "y": "KBX.DE",
+     "kurs": 98.75,
+     "ziel": 108,
+     "cur": "€",
+     "haus": "Barclays (Vlad Sergievskii)",
+     "rating": "Overweight (vorher Underweight), 14.12.",
+     "these": "Barclays stuft den europäischen Investitionsgütersektor für 2027 negativ ein, macht Knorr-Bremse aber in einem Sprung von Underweight zu Overweight: Der Bremsenhersteller hänge an Zug- und Lkw-Zyklen statt am Rechenzentrumsausbau und sei ein defensiver Spätzykliker. Nach neun Monaten stieg das operative EBIT um 15,5 Prozent, die Marge auf 14,1 Prozent.",
+     "jetzt": "Eine Hochstufung um zwei Stufen ist selten; sie kommt, während Anleger in der Branche Wachstum außerhalb des KI-Themas suchen. Die Jahresprognose (Umsatz 8,1 bis 8,3 Mrd. Euro, EBIT-Marge 14,0 bis 14,5 Prozent) wurde bestätigt. Vom Kurs von 98,75 Euro am 14.12. sind es rund 9 Prozent bis zum Ziel.",
+     "risiko": "Der Abstand zum Kursziel ist kleiner als bei den anderen Werten. Im Schienengeschäft sind die Aufträge zuletzt moderat gesunken, und ein schwächerer Lkw-Zyklus würde das Ergebnis belasten.",
+     "q": [
+      [
+       "goldesel.de: Knorr-Bremse, Barclays stuft auf Overweight hoch, Ziel 108 Euro, 14.12.2026",
+       "https://goldesel.de/aktien/news/knorr-bremse-aktie-barclays-stuft-auf-overweight-hoch-ziel-108-euro"
+      ],
+      [
+       "aktiencheck.de: Kursziel-Radar KW 51, 20.12.2026",
+       "https://aktiencheck.de/artikel/kursziel-radar-hochstufungen-herabstufungen"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-20",
    "titel": "Wochenrückblick am Sonntag: Oppenheimer sieht 43 Prozent Luft bei Citigroup, Citi und KeyBanc drehen bei PPG und Wayfair, Bayer mit frischem Kaufvotum, Gerresheimer kehrt am Montag in den SDax zurück",
@@ -1554,124 +1688,6 @@
       [
        "MarketBeat: Edwards Lifesciences upgraded at Canaccord Genuity, 07.12.2026",
        "https://www.marketbeat.com/instant-alerts/analyst-edwards-lifesciences-nyse-ew-upgraded-at-canaccord-genuity-group-2026-12-07/"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-07",
-   "titel": "Fed-Woche: Frische Kaufvoten für Netztechnik, Zement, Werbung, Daten-Cloud und Ford",
-   "markt": "Der Dax startet knapp unter 26.000 Punkten in die Woche und hat sich vom Juli-Tief Ende November etwas erholt, das Rekordhoch über 27.000 bleibt aber entfernt. Am Mittwoch gilt eine Zinserhöhung der Fed um 0,25 Prozentpunkte als so gut wie sicher, am Donnerstag folgen die US-Verbraucherpreise; die EZB dürfte rund eine Woche später nachziehen. Nach schwachen US-Jobdaten und Unruhe im KI-Sektor ist die Stimmung vorsichtig, Bitcoin fiel zeitweise auf rund 40.800 Dollar.",
-   "picks": [
-    {
-     "n": "Siemens Energy",
-     "y": "ENR.DE",
-     "t": "DE000ENER6Y0 · Xetra",
-     "kurs": 129.04,
-     "ziel": 165,
-     "cur": "€",
-     "haus": "Rothschild Redburn (Simon Toyne); BofA (Alexander Jones)",
-     "rating": "Buy (vorher Neutral), 04.12.; BofA Buy, Ziel 250 €, Top Pick 2027, 02.12.",
-     "these": "Redburn sieht deutlich mehr Potenzial bei Hochspannungs-Netztechnik als bisher modelliert und hält die Margenrisiken bei Gasturbinen für eingepreist. Die Bank of America setzt die Aktie auf ihre Favoritenliste für 2027 und hebt das Ziel auf 250 Euro: Der Markt unterschätze die Nachfrage nach Turbinen und Netztechnik auch ohne KI-Boom.",
-     "jetzt": "Zwei große Häuser stellen sich innerhalb von drei Tagen hinter die Aktie, während sie nach der Tech-Schwäche deutlich unter ihren Hochs notiert. Zum Studienzeitpunkt (129,04 Euro) liegt das Redburn-Ziel rund 28 Prozent höher, das BofA-Ziel fast doppelt so hoch.",
-     "risiko": "Redburn erwartet Überkapazitäten bei Gasturbinen bis in die 2030er-Jahre und hat das Kursziel trotz Hochstufung von 190 auf 165 Euro gesenkt. Die These hängt an Netzinvestitionen und der Abarbeitung des Auftragsbestands.",
-     "q": [
-      [
-       "goldesel.de: Siemens Energy Aktie: Redburn stuft auf Kaufen hoch, senkt Kursziel auf 165 Euro, 04.12.2026",
-       "https://goldesel.de/aktien/news/siemens-energy-aktie-redburn-stuft-auf-kaufen-hoch-senkt-kursziel-auf-165-euro"
-      ],
-      [
-       "stock3: Diese Aktie ist laut Citi und der BofA ein Toppick für 2027, 02.12.2026",
-       "https://stock3.com/news/diese-aktie-ist-laut-citi-und-der-bofa-ein-toppick-fuer-2027-17425049"
-      ]
-     ]
-    },
-    {
-     "n": "Heidelberg Materials",
-     "y": "HEI.DE",
-     "t": "DE0006047004 · Xetra",
-     "kurs": 182.8,
-     "ziel": 230,
-     "cur": "€",
-     "haus": "JPMorgan (Elodie Rall)",
-     "rating": "Overweight (bestätigt), Top-Favorit, 03.12.",
-     "these": "JPMorgan erwartet für Europas Baustoffbranche 2027 ein leichtes Absatzplus und sieht im Zement das beste Verhältnis von Preisen zu Kosten. Heidelberg Materials ist der Top-Favorit der Analystin und steht mit Holcim auf der Analyst Focus List der Bank.",
-     "jetzt": "Mit dem Branchenausblick für 2027 rückt der Zementkonzern ganz nach vorn in die Präferenzliste von JPMorgan; Infrastrukturprogramme und Preisdisziplin stützen die Margen. Vom Kurs zum Studienzeitpunkt (182,80 Euro) sind es gut 25 Prozent bis zum Ziel.",
-     "risiko": "Die Analystin nennt selbst Geopolitik und Inflation als Beobachtungspunkte. Steigende Zinsen (Fed und EZB erhöhen voraussichtlich im Dezember) können Bau und Immobilien bremsen.",
-     "q": [
-      [
-       "finanzen.ch: Heidelberg Materials Overweight von JP Morgan Chase & Co., 04.12.2026",
-       "https://www.finanzen.ch/analyse/heidelberg-materials-overweight-1124543"
-      ]
-     ]
-    },
-    {
-     "n": "Meta Platforms",
-     "y": "META",
-     "t": "US30303M1027 · Nasdaq",
-     "kurs": 647.97,
-     "ziel": 750,
-     "cur": "$",
-     "haus": "Scotiabank (Nat Schindler)",
-     "rating": "Sector Outperform (vorher Sector Perform), Ziel 650 auf 750 $, 01.12.",
-     "these": "Scotiabank hält Metas Werbegeschäft für das am schnellsten wachsende unter den großen Internetkonzernen (Werbeumsatz im dritten Quartal plus 26 Prozent) und meint, der Kurs preise die KI-Kosten ein, ohne die möglichen Erträge zu würdigen. Das Ziel entspricht etwa dem 18-Fachen des Gewinns 2028, unter dem Fünfjahresschnitt von 21.",
-     "jetzt": "Die Aktie liegt nach dem Tech-Ausverkauf deutlich unter dem Schnitt der Analystenziele (843 Dollar, rund 30 Prozent über dem Kurs vom 01.12.). Kurz nach der Hochstufung berichtete Bloomberg über einen möglichen Deal zur Anmietung von KI-Chips, der den Kapitalbedarf senken könnte.",
-     "risiko": "Die Investitionen bleiben riesig (135 bis 145 Mrd. Dollar 2026, im dritten Quartal negativer freier Cashflow). Der Investitionsplan für 2027 kommt erst Ende Januar, JPMorgan hatte sein Ziel im November gesenkt.",
-     "q": [
-      [
-       "TIKR: Scotiabank Just Upgraded Meta and Raised Its Target to $750, 02.12.2026",
-       "https://www.tikr.com/blog/scotiabank-just-upgraded-meta-and-raised-its-target-to-750-heres-what-changed"
-      ],
-      [
-       "Unusual Whales: Upgrades top downgrades 56 to 52 as Scotiabank lifts Meta, 04.12.2026",
-       "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-meta-dexcom-fortinet-2026-12-04"
-      ]
-     ]
-    },
-    {
-     "n": "Snowflake",
-     "y": "SNOW",
-     "t": "US8334451098 · NYSE",
-     "kurs": 294.03,
-     "ziel": 500,
-     "cur": "$",
-     "haus": "Citi (Tyler Radke)",
-     "rating": "Buy (bestätigt), Ziel 470 auf 500 $, 03.12.",
-     "these": "Der Daten-Cloud-Anbieter beschleunigt sein Wachstum: Produktumsatz plus 45 Prozent nach 37 Prozent im Vorquartal, und Citi sieht ein wachsendes KI-Schwungrad. Die meisten Häuser hoben nach den Zahlen ihre Ziele an; der Konsens liegt bei Moderate Buy (36 Kaufen, 4 Halten, 1 Verkaufen) mit Durchschnittsziel 423 Dollar.",
-     "jetzt": "Die Aktie fiel nach den Zahlen zunächst wegen der schwächeren Marge und erholte sich am Freitag um 3,7 Prozent auf 294 Dollar. Bis zum Konsensziel sind es rund 44 Prozent, bis zum Citi-Ziel rund 70 Prozent.",
-     "risiko": "Der Gewinn je Aktie verfehlte die Erwartungen (0,57 statt 0,60 Dollar), die Bruttomarge sinkt, Morgan Stanley und Stifel senkten ihre Ziele. Hoch bewertete Softwarewerte reagieren empfindlich auf steigende Zinsen.",
-     "q": [
-      [
-       "Stocktwits: SNOW Stock Gets 'Outstanding' Verdict From Mizuho After Q3, Citi Says AI 'Flywheel Is Expanding', 03.12.2026",
-       "https://stocktwits.com/news-articles/markets/equity/snow-stock-gets-outstanding-verdict-from-mizuho-after-q3-citi-says-ai-flywheel-is-expanding/cN55tvOR9A4"
-      ],
-      [
-       "MarketBeat: Snowflake Shares Up 3.7% Following Analyst Upgrade, 04.12.2026",
-       "https://www.marketbeat.com/instant-alerts/price-snowflake-nyse-snow-shares-up-37-following-analyst-upgrade-2026-12-04/"
-      ]
-     ]
-    },
-    {
-     "n": "Ford Motor",
-     "y": "F",
-     "t": "US3453708600 · NYSE",
-     "kurs": 11.98,
-     "ziel": 15,
-     "cur": "$",
-     "haus": "Morgan Stanley (Andrew Percoco)",
-     "rating": "Overweight (vorher Equal Weight), Ziel 13 auf 15 $, 04.12.",
-     "these": "Morgan Stanley sieht einen unterschätzten Wert in Fords Batteriespeichersparte Ford Energy und bewertet sie mit dem 15-Fachen des Gewinns wie Clean-Tech-Konkurrenten. Für über 80 Prozent der geplanten Speicherkapazität 2028 gibt es bereits Verträge oder fortgeschrittene Verhandlungen; günstigere Rohstoffe und Modellmix könnten das Autogeschäft stützen.",
-     "jetzt": "Die Aktie hat in sechs Monaten rund 28 Prozent verloren und fiel am Vortag nach einem Rückruf zeitweise um 7 Prozent; die Hochstufung trifft also auf einen gedrückten Kurs. Am Freitag schloss sie mit plus 5,8 Prozent bei 11,98 Dollar, bis zum Ziel sind es rund 25 Prozent.",
-     "risiko": "Morgan Stanley erwartet für 2027 kaum Absatzwachstum in den USA und Margendruck durch Rohstoffe; die Speicherfabrik in Kentucky soll erst Ende 2027 produzieren. Rückrufe belasten wiederholt.",
-     "q": [
-      [
-       "Stocktwits: Morgan Stanley Upgrades Ford To 'Overweight', Cites Underappreciated Ford Energy Upside, 04.12.2026",
-       "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-upgrades-ford-to-overweight-cites-underappreciated-ford-energy-upside/cN5ITIqR9sf"
-      ],
-      [
-       "aktiencheck.de: Ford-Aktie S&P-500-Gewinner des Tages, 04.12.2026",
-       "https://aktiencheck.de/artikel/ford-aktie-sp-500-gewinner-des-tages-2026-12-04"
       ]
      ]
     }
