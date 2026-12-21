@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T06:13:02.000Z",
+ "updated": "2026-12-21T06:13:32.000Z",
  "days": [
   {
    "d": "2026-12-21",
-   "titel": "Kurze Weihnachtswoche: Analysten raten, Rücksetzer bei KI- und Industrie-Qualitätswerten zu kaufen",
+   "titel": "Kurze Weihnachtswoche: Analysten raten, Rücksetzer bei Micron, Microsoft, GE Vernova und Nike zu kaufen, TKMS frisch hochgestuft",
    "markt": "Der DAX ging nach dem Hexensabbat am Freitag 1,15 Prozent höher bei 25.464,88 Punkten aus dem Handel, bleibt aber weit unter dem Rekord von gut 27.000 Punkten aus dem November. An der Wall Street legten Dow Jones (49.575, +1,2 Prozent) und Nasdaq 100 (27.827, +1,5 Prozent) zu. Fed und EZB haben die Zinsen zuletzt erneut angehoben, Öl kostet rund 90,6 Dollar. In dieser Woche gibt es nur drei volle Handelstage; am Mittwoch kommt der US-PCE-Preisindex, und dünne Umsätze können Kursausschläge verstärken.",
    "picks": [
     {
@@ -111,25 +111,25 @@
      ]
     },
     {
-     "n": "Knorr-Bremse",
-     "t": "DE000KBX1006 · Xetra",
-     "y": "KBX.DE",
-     "kurs": 98.75,
-     "ziel": 108,
-     "cur": "€",
-     "haus": "Barclays (Vlad Sergievskii)",
-     "rating": "Overweight (vorher Underweight), 14.12.",
-     "these": "Barclays stuft den europäischen Investitionsgütersektor für 2027 negativ ein, macht Knorr-Bremse aber in einem Sprung von Underweight zu Overweight: Der Bremsenhersteller hänge an Zug- und Lkw-Zyklen statt am Rechenzentrumsausbau und sei ein defensiver Spätzykliker. Nach neun Monaten stieg das operative EBIT um 15,5 Prozent, die Marge auf 14,1 Prozent.",
-     "jetzt": "Eine Hochstufung um zwei Stufen ist selten; sie kommt, während Anleger in der Branche Wachstum außerhalb des KI-Themas suchen. Die Jahresprognose (Umsatz 8,1 bis 8,3 Mrd. Euro, EBIT-Marge 14,0 bis 14,5 Prozent) wurde bestätigt. Vom Kurs von 98,75 Euro am 14.12. sind es rund 9 Prozent bis zum Ziel.",
-     "risiko": "Der Abstand zum Kursziel ist kleiner als bei den anderen Werten. Im Schienengeschäft sind die Aufträge zuletzt moderat gesunken, und ein schwächerer Lkw-Zyklus würde das Ergebnis belasten.",
+     "n": "Nike",
+     "t": "US6541061031 · NYSE",
+     "y": "NKE",
+     "kurs": 34.01,
+     "ziel": 60,
+     "cur": "$",
+     "haus": "Jefferies (Randal J. Konik)",
+     "rating": "Buy (bestätigt), 18.12.",
+     "these": "Nach den Zahlen zum zweiten Geschäftsquartal (Umsatz minus 11 Prozent auf 11,02 Mrd. Dollar, China minus 29 Prozent) bleibt Jefferies bei Buy mit Ziel 60 Dollar: Der Umbau dauere bis ins Geschäftsjahr 2028, langfristig bleibt der Analyst optimistisch. Morningstar bestätigt einen fairen Wert von 52,50 Dollar und nennt den Plan aus Produktneuheiten, schnellerer Lieferkette und 2,5 Mrd. Dollar Kostensenkungen solide.",
+     "jetzt": "Die Aktie steuert mit rund 46 Prozent Minus seit Jahresbeginn auf ihr schlechtestes Jahr überhaupt zu; laut Morningstar preist der Markt schwächeres Wachstum und Margen unter 10 Prozent ein. Vom Kurs von 34,01 Dollar zum Studienzeitpunkt sind es rund 76 Prozent bis zum Jefferies-Ziel. Dies ist der spekulativste Wert der Liste.",
+     "risiko": "Die Schwäche in China, Zölle und Lieferverzögerungen können den Umbau weiter verzögern; Jefferies erwartet selbst kurzfristig anhaltende Störungen, und eine Wende ist in den Zahlen noch nicht zu sehen.",
      "q": [
       [
-       "goldesel.de: Knorr-Bremse, Barclays stuft auf Overweight hoch, Ziel 108 Euro, 14.12.2026",
-       "https://goldesel.de/aktien/news/knorr-bremse-aktie-barclays-stuft-auf-overweight-hoch-ziel-108-euro"
+       "finanzen.net: Nike Buy (Jefferies & Company Inc.), 18.12.2026",
+       "https://www.finanzen.net/analyse/nike_buy-jefferies__company_inc__1125584"
       ],
       [
-       "aktiencheck.de: Kursziel-Radar KW 51, 20.12.2026",
-       "https://aktiencheck.de/artikel/kursziel-radar-hochstufungen-herabstufungen"
+       "Stocktwits: NKE heads for worst year ever, but Morningstar sees sound turnaround plan, 18.12.2026",
+       "https://stocktwits.com/news-articles/markets/equity/nke-stock-nike-q2-earnings-greater-china-sales-morningstar-turnaround/cNddiufRaP8"
       ]
      ]
     }
