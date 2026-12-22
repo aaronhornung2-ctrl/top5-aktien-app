@@ -1,6 +1,148 @@
 {
- "updated": "2026-12-21T06:13:32.000Z",
+ "updated": "2026-12-22T06:12:00.025Z",
  "days": [
+  {
+   "d": "2026-12-22",
+   "titel": "Weihnachtsrally läuft: Jefferies sieht 60 Prozent Luft bei Siemens Energy (Omterra), JPMorgan dreht bei Scotts Miracle-Gro, neue US-Abgasregeln stützen Daimler Truck",
+   "markt": "Der Dax startete am Montag mit plus 1,26 Prozent auf 25.786,97 Punkte in die verkürzte Weihnachtswoche, gefragt waren vor allem Auto- und Industriewerte. An der Wall Street stieg der S&P 500 um 0,66 Prozent auf 7.349 Punkte und damit den vierten Handelstag in Folge, der Nasdaq Composite gewann 0,5 Prozent. Belastend bleiben die Zinsen: Zehnjährige US-Anleihen rentieren wieder über 5 Prozent, Brent-Öl kostet rund 90,6 Dollar. Heute um 16 Uhr kommt das US-Verbrauchervertrauen, am Mittwoch der PCE-Preisindex; bei dünnen Umsätzen können Kurse stärker ausschlagen.",
+   "picks": [
+    {
+     "n": "Siemens Energy (Marke: Omterra)",
+     "t": "DE000ENER6Y0 · Xetra",
+     "y": "ENR.DE",
+     "kurs": 131.44,
+     "ziel": 210,
+     "cur": "€",
+     "haus": "Jefferies (Lucas Ferhani)",
+     "rating": "Buy (bestätigt), 21.12.",
+     "these": "Nach einem Gespräch mit dem Management sieht Jefferies im ersten Geschäftsquartal eine starke Auftragslage in mehreren Sparten. Die Deutsche Bank (Buy, Ziel 210 Euro) erwartet, dass der Auftragsbestand im laufenden Geschäftsjahr auf mindestens 192 Mrd. Euro wächst; JPMorgan nennt 250 Euro als Ziel. Der Konzern tritt seit 1. Dezember als Omterra auf, die Aktie läuft weiter unter dem Kürzel ENR.",
+     "jetzt": "Frisches Signal zum laufenden Quartal, während die Aktie nach dem Rückschlag wegen der KI-Zweifel noch weit unter den Zielen steht: Vom Kurs bei Studienveröffentlichung (131,44 Euro) sind es knapp 60 Prozent bis zum Jefferies-Ziel. JPMorgan hielt die Kursschwäche im Dezember für übertrieben.",
+     "risiko": "Der Kurs hängt stark an der Stimmung zu KI-Rechenzentren; Bernstein hat das Ziel deshalb im Dezember von 210 auf 180 Euro gesenkt. Citi sieht trotz Kaufvotum nur 162 Euro.",
+     "q": [
+      [
+       "finanzen.net: Siemens Energy Buy (Jefferies), 21.12.2026",
+       "https://www.finanzen.net/analyse/siemens_energy_buy-jefferies__company_inc__1125639"
+      ],
+      [
+       "4investors: Siemens Energy, Auftragsbestand vor dem Sprung auf 192 Milliarden?, 11.12.2026",
+       "https://www.4investors.de/nachrichten/boerse.php?sektion=stock&ID=193943"
+      ],
+      [
+       "Der Aktionär: Von Siemens Energy zu Omterra, 02.12.2026",
+       "https://www.deraktionaer.de/artikel/aktien/von-siemens-energy-zu-omterra-neues-kapitel-grosse-kursziele-gelingt-jetzt-der-ausbruch-20458368.html"
+      ]
+     ]
+    },
+    {
+     "n": "Scotts Miracle-Gro",
+     "t": "US8101861065 · NYSE",
+     "y": "SMG",
+     "kurs": 51.36,
+     "ziel": 67,
+     "cur": "$",
+     "haus": "JPMorgan (Jeffrey Zekauskas)",
+     "rating": "Overweight (vorher Neutral), 21.12.",
+     "these": "JPMorgan hält den Marktführer für Rasen- und Gartenprodukte für günstig bewertet, lobt die Dividendenrendite von rund 5 Prozent und nennt ihn eine erstklassige Konsummarke. Preiserhöhungen von durchschnittlich 4 Prozent sollen rund 100 Mio. Dollar höhere Rohstoffkosten ausgleichen.",
+     "jetzt": "Die Hochstufung kommt nahe am Jahrestief (47,90 Dollar) und vor der wichtigen Frühjahrssaison. Bis zum Ziel sind es rund 30 Prozent; Wells Fargo (69 Dollar) und UBS (77 Dollar) sehen noch mehr.",
+     "risiko": "Hohe Verschuldung, steigende Dünger- und Frachtkosten und starke Abhängigkeit von Home Depot und Lowe's. Der Umsatz fiel im letzten Quartal um 10,9 Prozent, und die Dividende ist durch den Gewinn der letzten zwölf Monate nicht gedeckt.",
+     "q": [
+      [
+       "Benzinga: Top 5 Upgrades For Monday, 21.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64340229/this-dollar-general-analyst-turns-bullish-here-are-top-5-upgrades-for-monday-2"
+      ],
+      [
+       "MyAllies: JPMorgan Upgrades Scotts Miracle-Gro to Overweight, 21.12.2026",
+       "https://news.apps.myallies.com/article/665799/jpmorgan-upgrades-scotts-miracle-gro-to-overweight-with-67-price-target"
+      ],
+      [
+       "GuruFocus: SMG Upgraded by JP Morgan, 21.12.2026",
+       "https://www.gurufocus.com/news/9265800/smg-upgraded-by-jp-morgan-pt-maintained-at-67"
+      ]
+     ]
+    },
+    {
+     "n": "Daimler Truck",
+     "t": "DE000DTR0CK8 · Xetra",
+     "y": "DTG.DE",
+     "kurs": 43.9,
+     "ziel": 54,
+     "cur": "€",
+     "haus": "Jefferies (Michael Aspinall)",
+     "rating": "Buy (bestätigt), 21.12.",
+     "these": "Neues Argument seit unserem Eintrag vom 08.12.: Die US-Umweltbehörde EPA hat die Strafen für Lkw mit zu hohem Stickoxidausstoß auf bis zu 7.722 Dollar je Fahrzeug festgelegt, rund 900 Dollar mehr als im Entwurf. Jefferies sieht Daimler Truck als größten Gewinner, weil der Konzern 2027 nur Motoren anbietet, die die Vorgaben erfüllen; das stützt Preise und Margen.",
+     "jetzt": "Viele Anleger hatten niedrigere Strafen befürchtet, die Aktie sprang am Montag um 5,3 Prozent auf 46,37 Euro. Vom Kurs bei Studienveröffentlichung (43,90 Euro) waren es 23 Prozent bis zum Ziel, vom Schlusskurs bleiben noch gut 16 Prozent. 2028 könnten die Strafen weiter steigen.",
+     "risiko": "Ein Teil der guten Nachricht ist schon eingepreist. Die Nachfrage bleibt schwach: Ein von Jefferies befragter Großkunde erwartet für Dezember wieder schwache Bestellungen; rüsten Wettbewerber schnell um, schrumpft der Vorteil.",
+     "q": [
+      [
+       "finanzen.net: Daimler Truck Buy (Jefferies), 21.12.2026",
+       "https://www.finanzen.net/analyse/daimler_truck_buy-jefferies__company_inc__1125612"
+      ],
+      [
+       "wallstreet-online: Daimler Truck springt an, US-Behörde bittet die Konkurrenz zur Kasse, 21.12.2026",
+       "https://www.wallstreet-online.de/nachricht/21870177-teure-abgase-starke-aktie-daimler-truck-springt-an-us-behoerde-bittet-konkurrenz-kasse"
+      ],
+      [
+       "finanzen.at: Jefferies bleibt bei Kaufvotum für Daimler Truck, 21.12.2026",
+       "https://finanzen.at/nachrichten/aktien/jefferies-hebt-kursziel-fuer-daimler-truck-aktie-nach-epa-entscheid-nicht-an-bleibt-aber-bei-kaufvotum-titel-gewinne-1036848530"
+      ]
+     ]
+    },
+    {
+     "n": "Dollar General",
+     "t": "US2566771059 · NYSE",
+     "y": "DG",
+     "kurs": 141.2,
+     "ziel": 170,
+     "cur": "$",
+     "haus": "Stifel (Michael Montani); Citi (Paul Lejuez)",
+     "rating": "Buy (vorher Hold), Ziel 145 → 170 $, 21.12.; Citi Buy (vorher Neutral), Ziel 165 $, 17.12.",
+     "these": "Neues Argument seit unserem Eintrag vom 18.12.: Nach Citi stuft auch Stifel den Discounter hoch. Dollar General gewinne Kunden mit höherem Einkommen; die Ausgaben von Haushalten ab 125.000 Dollar Jahreseinkommen stiegen in den 13 Wochen bis November um 6 bis 7 Prozent. Stifel erwartet für 2027 und 2028 ein flächenbereinigtes Umsatzplus von 3,0 und 3,1 Prozent, mehr als der Konsens (2,6 und 2,5 Prozent).",
+     "jetzt": "Zwei Hochstufungen binnen drei Handelstagen, dazu startet am 1. Januar der neue Chef Jerry Fleeman, der zuvor das US-Geschäft von Ahold Delhaize führte. Bis zum Stifel-Ziel sind es rund 20 Prozent; günstigeres Benzin würde der Stammkundschaft mehr Spielraum geben.",
+     "risiko": "Die US-Handelsaufsicht FTC und 20 Bundesstaaten haben Dollar General im Oktober wegen angeblich irreführender Preise verklagt. Konkurrent Dollar Tree wuchs zuletzt schneller (6,9 gegenüber 4,5 Prozent).",
+     "q": [
+      [
+       "Benzinga: Wall Street Just Upgraded This Recession-Resistant Stock, 21.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64346984/wall-street-just-upgraded-this-recession-resistant-stock-and-a-new-ceo-is-on-the-way"
+      ],
+      [
+       "GuruFocus: DG Upgraded to Buy by Stifel, Target Raised to $170, 21.12.2026",
+       "https://www.gurufocus.com/news/9266275/dg-upgraded-to-buy-by-stifel-target-raised-to-170"
+      ],
+      [
+       "Benzinga: Top 5 Upgrades For Monday, 21.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64340229/this-dollar-general-analyst-turns-bullish-here-are-top-5-upgrades-for-monday-2"
+      ]
+     ]
+    },
+    {
+     "n": "Thermo Fisher Scientific",
+     "t": "US8835561023 · NYSE",
+     "y": "TMO",
+     "kurs": 712.39,
+     "ziel": 825,
+     "cur": "$",
+     "haus": "Truist Securities",
+     "rating": "Buy (Erstbewertung), 21.12.",
+     "these": "Truist nimmt den Laborausrüster mit Buy auf: Pharma- und Biotechfirmen geben wieder mehr aus, die Forschungsnachfrage erholt sich, und die Produktivität steigt. Bisher profitierten vor allem klinische Entwicklung, Auftragsfertigung und Laborhandel; als Nächstes erwartet Truist die margenstärkeren Forschungsprodukte.",
+     "jetzt": "Im letzten Quartal lag der Gewinn je Aktie mit 6,68 Dollar über den erwarteten 6,40 Dollar, der Umsatz wuchs um 9,1 Prozent. Das Ziel liegt rund 16 Prozent über dem Kurs; als Gesundheitswert ergänzt die Aktie die zyklischeren Titel des Tages.",
+     "risiko": "Die Aktie ist in sechs Monaten schon rund 54 Prozent gestiegen und mit gut dem 25-Fachen des erwarteten Gewinns nicht billig. Das Truist-Ziel liegt deutlich über dem Durchschnittsziel von rund 723 Dollar.",
+     "q": [
+      [
+       "Investing.com: Truist initiates Thermo Fisher stock with Buy rating, $825 target, 21.12.2026",
+       "https://au.investing.com/news/stock-market-news/truist-initiates-thermo-fisher-stock-with-buy-rating-825-target-93CH-4846778"
+      ],
+      [
+       "GuruFocus: TMO Coverage Initiated by Truist Securities at Buy, 21.12.2026",
+       "https://www.gurufocus.com/news/9265796/tmo-coverage-initiated-by-truist-securities-at-buy-pt-825"
+      ],
+      [
+       "MarketBeat: Thermo Fisher Now Covered by Truist, 21.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-thermo-fisher-scientific-nyse-tmo-now-covered-by-analysts-at-truist-financial-2026-12-21/"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-21",
    "titel": "Kurze Weihnachtswoche: Analysten raten, Rücksetzer bei Micron, Microsoft, GE Vernova und Nike zu kaufen, TKMS frisch hochgestuft",
@@ -1562,132 +1704,6 @@
       [
        "finanzen.net: RENK Buy (Deutsche Bank AG) mit Favoritenliste, 08.12.2026",
        "https://www.finanzen.net/analyse/renk_buy-deutsche_bank_ag_1125034"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-08",
-   "titel": "Vor dem Fed-Zinsentscheid: Frische Kaufvoten für Lkw, Öl, Gaming, Netztechnik und Herzklappen",
-   "markt": "Der DAX schloss am Montag 0,45 % tiefer bei 25.799 Punkten, nachdem er am Freitag an der Marke von 26.000 gescheitert war; Chipwerte wie Infineon litten unter neuen Zweifeln am KI-Boom. In New York fielen Dow (-0,67 % auf 50.421), S&P 500 (-1,02 % auf 7.223) und Nasdaq (-1,49 % auf 23.826), belastet von Tesla und Halbleitern. Am Mittwoch entscheidet die Fed; Händler rechnen laut Kalshi zu 97 % mit einer Zinserhöhung um einen Viertelpunkt. Die Stimmung ist vorsichtig, Analysten setzen verstärkt auf Werte mit klarem Einzelanlass statt auf KI-Wetten.",
-   "picks": [
-    {
-     "n": "Daimler Truck",
-     "t": "DE000DTR0CK8 · Xetra",
-     "y": "DTG.DE",
-     "kurs": 45.92,
-     "ziel": 58,
-     "cur": "€",
-     "haus": "Deutsche Bank Research (Nicolai Kempf)",
-     "rating": "Buy (bestätigt, Ziel 50 → 58), 07.12.",
-     "these": "Kempf hält die Sorgen um strengere US-Abgasnormen und um Daimler Trucks US-Marktanteil für übertrieben. Der Rekord-Auftragseingang für schwere Lkw in Nordamerika im November erzählt aus seiner Sicht eine andere Geschichte. Auch Citi (Klas Bergelind) führt den Wert mit Ziel 51 Euro unter seinen Favoriten für 2027.",
-     "jetzt": "Trotz Zielanhebung schloss die Aktie am Montag 1,1 % tiefer bei 45,48 Euro (Gewinnmitnahmen nach rund 29 % Plus seit Jahresbeginn). Bis zum neuen Ziel von 58 Euro bleiben gut 26 % Luft, und die US-Bestelldaten deuten auf eine Wende im Lkw-Zyklus.",
-     "risiko": "Ein Teil der US-Bestellungen könnten Vorzieheffekte vor neuen Emissionsregeln sein; werden die Regeln gelockert oder verschoben, kann die Nachfrage 2027 abflachen. Schwache deutsche Industrieaufträge belasten Zykliker.",
-     "q": [
-      [
-       "finanzen.net: Daimler Truck Buy (Deutsche Bank AG), 07.12.2026",
-       "https://www.finanzen.net/analyse/daimler_truck_buy-deutsche_bank_ag_1124821"
-      ],
-      [
-       "aktiencheck.de: Daimler Truck DAX-Verlierer, Kursziel rauf, 07.12.2026",
-       "https://aktiencheck.de/artikel/daimler-truck-aktie-dax-verlierer-des-tages-kursziel-rauf-kurs-runter-verpufft"
-      ],
-      [
-       "Börse Frankfurt/dpa-AFX: Daimler Truck ein Citi-Favorit für 2027, 02.12.2026",
-       "https://live.deutsche-boerse.com/nachrichten/AKTIE-IM-FOKUS-Daimler-Truck-nun-Dax-Spitze---Ein-Citi-Favorit-fuer-2027-75aec362-4db6-4202-915e-246826c649b8"
-      ]
-     ]
-    },
-    {
-     "n": "OMV",
-     "t": "AT0000743059 · Wiener Börse",
-     "y": "OMV.VI",
-     "kurs": 70.25,
-     "ziel": 78,
-     "cur": "€",
-     "haus": "JPMorgan",
-     "rating": "Overweight (vorher Underweight), 07.12.",
-     "these": "Seltenes Doppel-Upgrade: JPMorgan springt in seinem Ölsektor-Ausblick 2027 von Underweight direkt auf Overweight und hebt das Ziel von 63 auf 78 Euro. Gründe sind der hohe Diesel- und Kerosinanteil der Raffinerien, das Gasprojekt Neptun Deep in Rumänien (Förderstart geplant im ersten Halbjahr 2027) und starke Cashflows.",
-     "jetzt": "Die Bewertung ist niedrig (unter 8-faches erwartetes Ergebnis, rund 13 % Free-Cashflow-Rendite, erwartete Dividendenrendite 7,1 %), und mit Neptun Deep steht ein konkreter Wachstumsanlass kurz bevor.",
-     "risiko": "Die Aktie hat 2026 schon rund 48 % zugelegt. JPMorgan warnt selbst, dass eine Normalisierung der Raffineriemargen und fallende Rohstoffpreise den Sektor belasten könnten.",
-     "q": [
-      [
-       "goldesel.de: OMV, JPMorgan stuft auf Overweight hoch, Kursziel 78 Euro, 07.12.2026",
-       "https://goldesel.de/aktien/news/omv-aktie-jpmorgan-stuft-auf-overweight-hoch-und-hebt-kursziel-auf-78-euro"
-      ],
-      [
-       "GazeWire: OMV rallies on JPMorgan double upgrade, 07.12.2026",
-       "https://gazewire.com/economy/capital-markets/omv-jumps-2-2-after-jpmorgan-double-upgrade-to-overweight"
-      ]
-     ]
-    },
-    {
-     "n": "Roblox",
-     "t": "US7710491033 · NYSE",
-     "y": "RBLX",
-     "kurs": 64.56,
-     "ziel": 80,
-     "cur": "$",
-     "haus": "BofA Securities (Omar Dessouky)",
-     "rating": "Buy (vorher Neutral), 07.12.",
-     "these": "BofA sieht die KI-Programmierwerkzeuge von Roblox als Wendepunkt: Sie senken Kosten und Zeit für die Spieleentwicklung drastisch und dürften einen Angebotsboom an Inhalten auslösen. Die vertikal integrierte 3D-Plattform baut damit ihren Vorsprung aus; das Ziel steigt von 48 auf 80 Dollar.",
-     "jetzt": "Die Aktie lag vor dem Upgrade rund 20 % im Jahresminus und gut 35 % unter dem 52-Wochen-Hoch von 99,98 Dollar. Nach dem Kurssprung auf 64,56 Dollar bleiben bis zum Ziel noch rund 24 %.",
-     "risiko": "Hohe Schwankungen: Die Aktie stieg am Montag bereits um 8 %. Konkurrenz durch große Spielestarts und Fragen zur Plattformsicherheit für Kinder können die Nutzerzahlen belasten.",
-     "q": [
-      [
-       "Unusual Whales: Roblox jumps as BofA upgrades to Buy, target $80, 07.12.2026",
-       "https://unusualwhales.com/news/roblox-stock-bofa-upgrade-buy-ai-game-tools-2026-12-07"
-      ],
-      [
-       "dailytradealert: Analyst Upgrades and Downgrades for Monday, 12/7",
-       "https://dailytradealert.com/2026/12/07/analyst-upgrades-and-downgrades-for-monday-12-7/"
-      ]
-     ]
-    },
-    {
-     "n": "Hubbell",
-     "t": "US4435106079 · NYSE",
-     "y": "HUBB",
-     "kurs": 442.72,
-     "ziel": 542,
-     "cur": "$",
-     "haus": "JPMorgan",
-     "rating": "Overweight (vorher Neutral), 07.12.",
-     "these": "Der Elektro- und Netztechnikspezialist profitiert vom Ausbau der Stromnetze. Im dritten Quartal stieg der Umsatz um 24,6 % auf 1,87 Mrd. Dollar, Gewinn je Aktie (5,91 Dollar) und Umsatz lagen über den Erwartungen. JPMorgan hebt das Ziel von 470 auf 542 Dollar.",
-     "jetzt": "Die Aktie notiert unter ihrem 200-Tage-Durchschnitt (480,58 Dollar) und deutlich unter dem 52-Wochen-Hoch von 565,50 Dollar. Das Upgrade kehrt JPMorgans frühere Vorsicht um; bis zum Ziel sind es rund 22 %.",
-     "risiko": "Die Meinungen sind geteilt: Morgan Stanley senkte am 2.12. sein Ziel auf 545 Dollar (Equal Weight). Eine Abkühlung bei Versorger-Investitionen oder steigende Zinsen nach der Fed würden belasten.",
-     "q": [
-      [
-       "MarketBeat: Hubbell raised to Overweight at JPMorgan, 07.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-hubbell-nyse-hubb-raised-to-overweight-at-jpmorgan-chase-co-2026-12-07/"
-      ],
-      [
-       "GuruFocus: HUBB upgraded by JP Morgan to Overweight, target $542, 07.12.2026",
-       "https://www.gurufocus.com/news/9242098/hubb-upgraded-by-jp-morgan-to-overweight-target-raised-to-542"
-      ]
-     ]
-    },
-    {
-     "n": "Edwards Lifesciences",
-     "t": "US28176E1082 · NYSE",
-     "y": "EW",
-     "kurs": 107.51,
-     "ziel": 125,
-     "cur": "$",
-     "haus": "Canaccord Genuity (William Plovanic)",
-     "rating": "Buy (vorher Hold), 07.12.",
-     "these": "Nach dem Investorentag nennt Canaccord die Prognosen des Herzklappen-Spezialisten konservativ und erreichbar, was eine Serie von übertroffenen und angehobenen Quartalen erwarten lässt. Der Umsatz dürfte währungsbereinigt zweistellig wachsen, der Gewinn dank steigender Margen noch schneller. Das Ziel steigt von 97 auf 125 Dollar.",
-     "jetzt": "Die frische Hochstufung folgt direkt auf den Investorentag, dessen Prognosen Canaccord als erreichbar einstuft. Auch Piper Sandler (Overweight, 120 Dollar) und TD Cowen (Buy, 121 Dollar) sind positiv. Als defensiver Medizintechnikwert passt die Aktie in einen nervösen Markt vor der Fed.",
-     "risiko": "Wettbewerb bei Transkatheter-Herzklappen und Erstattungsfragen können das Wachstum bremsen; ein Verfehlen der Ziele würde die These schnell untergraben.",
-     "q": [
-      [
-       "TipRanks/TheFly: Edwards Lifesciences upgraded to Buy from Hold at Canaccord, 07.12.2026",
-       "https://www.tipranks.com/news/the-fly/edwards-lifesciences-upgraded-to-buy-from-hold-at-canaccord-thefly-news"
-      ],
-      [
-       "MarketBeat: Edwards Lifesciences upgraded at Canaccord Genuity, 07.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-edwards-lifesciences-nyse-ew-upgraded-at-canaccord-genuity-group-2026-12-07/"
       ]
      ]
     }
