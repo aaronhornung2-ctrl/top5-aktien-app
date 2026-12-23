@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-22T06:12:00.025Z",
+ "updated": "2026-12-23T06:10:47.000Z",
  "days": [
+  {
+   "d": "2026-12-23",
+   "titel": "Dax-Rally hält, Chipwerte fallen: Vistra mit Amazon-Atomstromvertrag, Hartford frisch hochgestuft, Piper Sandler hebt Biogen-Ziel auf 383 Dollar, Schneider Electric und AB InBev mit rund 40 Prozent Luft",
+   "markt": "Der Dax stieg am Dienstag um 0,59 Prozent auf 25.939,93 Punkte und damit den vierten Handelstag in Folge, der MDax gewann 0,75 Prozent. An der Wall Street riss die Gewinnserie: Der S&P 500 verlor 0,42 Prozent auf 7.318 Punkte, der Nasdaq Composite 1,08 Prozent. Der Halbleiterindex fiel um 4,6 Prozent, nachdem das US-Repräsentantenhaus schärfere Chip-Exportregeln beschlossen und S&P Global das Rating von Nvidia gesenkt hatte. Zehnjährige US-Anleihen rentieren bei rund 5,01 Prozent, Brent kostet nach Tankerangriffen 93,90 Dollar; heute kommt der PCE-Preisindex (erwartet 3,7 Prozent).",
+   "picks": [
+    {
+     "n": "Vistra",
+     "t": "US92840M1027 · NYSE",
+     "y": "VST",
+     "kurs": 148.9,
+     "ziel": 201,
+     "cur": "$",
+     "haus": "BMO Capital Markets",
+     "rating": "Outperform (bestätigt), Ziel 190 → 201 $, 22.12.",
+     "these": "Amazon hat mit dem US-Stromerzeuger einen 20-jährigen Abnahmevertrag über rund 1,9 Gigawatt aus dem Atomkraftwerk Beaver Valley geschlossen. BMO erwartet daraus bis 2029 rund 264 Mio. Dollar zusätzliches EBITDA pro Jahr; BofA hebt das Ziel von 206 auf 215 Dollar. Im dritten Quartal lag der Gewinn je Aktie mit 3,23 Dollar über den erwarteten 2,98 Dollar, der Umsatz stieg um 27,7 Prozent.",
+     "jetzt": "Der Vertrag ist ein frischer, konkreter Anlass, die Aktie gab am Dienstag trotzdem leicht nach. Vom Schlusskurs am Montag (148,90 Dollar) sind es rund 35 Prozent bis zum BMO-Ziel, das Durchschnittsziel laut MarketBeat liegt bei knapp 205 Dollar. Dazu läuft ein Aktienrückkauf über 1,5 Mrd. Dollar.",
+     "risiko": "Hohe Verschuldung, schwächere Strompreise und neue Regeln für Rechenzentren in Texas. Die zusätzlich geplanten kleinen Reaktoren mit X-energy werden bisher nur geprüft; Jefferies nennt nur 166 Dollar als Ziel.",
+     "q": [
+      [
+       "Investing.com: Vistra stock price target raised to $201 by BMO Capital on nuclear deal, 22.12.2026",
+       "https://www.investing.com/news/analyst-ratings/vistra-stock-price-target-raised-to-201-by-bmo-capital-on-nuclear-deal-93CH-5100389"
+      ],
+      [
+       "MarketBeat: Vistra Keeps Outperform Rating at BMO, 22.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-vistra-nyse-vst-stock-keeps-outperform-rating-at-bmo-capital-markets-2026-12-22/"
+      ]
+     ]
+    },
+    {
+     "n": "The Hartford Insurance Group",
+     "t": "US4165151048 · NYSE",
+     "y": "HIG",
+     "kurs": 125.42,
+     "ziel": 150,
+     "cur": "$",
+     "haus": "Raymond James (C. Gregory Peters)",
+     "rating": "Strong Buy (vorher Outperform), 22.12.",
+     "these": "Raymond James meint, dass der Kurs die steigende Schadenhäufigkeit in der Arbeitsunfallversicherung bereits widerspiegelt. Das Geschäft mit kleinen und mittleren Firmen sei vom Preisdruck bei Großkunden wenig betroffen, der Markt unterschätze daher die Stabilität. Im letzten Quartal verdiente der Versicherer 3,50 Dollar je Aktie (erwartet 3,17).",
+     "jetzt": "Die frische Hochstufung trifft auf einen Kurs nahe dem 52-Wochen-Tief (120,42 Dollar) und ein Kurs-Gewinn-Verhältnis von nur rund 7,7, im Fünfjahresmittel waren es 11. Bis zum Ziel sind es knapp 20 Prozent. Als defensiver Wert ist die Aktie vom Chip-Ausverkauf kaum betroffen.",
+     "risiko": "Raymond James ist deutlich optimistischer als die Mehrheit: 13 von 16 Analysten raten laut MarketBeat nur zum Halten. Der Umsatz lag zuletzt unter den Erwartungen, und mehr Arbeitsunfallschäden würden den Gewinn direkt treffen.",
+     "q": [
+      [
+       "GuruFocus: HIG Rises 2% After Raymond James Upgrades to Strong Buy, 22.12.2026",
+       "https://www.gurufocus.com/news/9267806/hig-rises-2-after-raymond-james-upgrades-to-strong-buy"
+      ],
+      [
+       "MarketBeat: The Hartford Upgraded at Raymond James, 22.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-the-hartford-insurance-group-nyse-hig-upgraded-at-raymond-james-financial-2026-12-22/"
+      ]
+     ]
+    },
+    {
+     "n": "Biogen",
+     "t": "US09062X1037 · Nasdaq",
+     "y": "BIIB",
+     "kurs": 297.38,
+     "ziel": 383,
+     "cur": "$",
+     "haus": "Piper Sandler; BMO Capital",
+     "rating": "Overweight (bestätigt), Ziel 305 → 383 $, 22.12.; BMO Outperform, Ziel 350 $, 17.12.",
+     "these": "Piper Sandler nimmt das Mittel Litifilimab gegen Hautlupus ins Modell auf und traut ihm in den USA Spitzenumsätze von mindestens 3 Mrd. Dollar im Jahr zu; das wären rund 29 Prozent des heutigen Konzernumsatzes. Die Phase-3-Studie bei Hautlupus erreichte ihr Hauptziel. Im dritten Quartal wuchs der Umsatz um 11 Prozent, das Alzheimer-Mittel Leqembi legte um 67 Prozent zu.",
+     "jetzt": "BMO hat vergangene Woche hochgestuft, nun folgt die kräftige Zielanhebung von Piper. Vom Schlusskurs am Montag (297,38 Dollar) sind es rund 29 Prozent bis zum Ziel. Nächste Anlässe sind die Zulassungsgespräche und die Zahlen Anfang Februar.",
+     "risiko": "Litifilimab ist noch nirgends zugelassen und hat bei systemischem Lupus in zwei Phase-3-Studien das Hauptziel verfehlt. Die Aktie steht nahe dem Jahreshoch (310,84 Dollar), BofA (310 Dollar) und RBC (284 Dollar) sind neutral.",
+     "q": [
+      [
+       "aktiencheck.de: Biogen Aktie, Piper Sandler hebt Kursziel auf 383 Dollar, 22.12.2026",
+       "https://aktiencheck.de/artikel/biogen-aktie-piper-sandler-kursziel-383-dollar-litifilimab-22-12-2026"
+      ],
+      [
+       "Investing.com: Piper Sandler raises Biogen stock price target to $383, 22.12.2026",
+       "https://www.investing.com/news/analyst-ratings/piper-sandler-raises-biogen-stock-price-target-to-383-on-litifilimab-potential-93CH-5100441"
+      ]
+     ]
+    },
+    {
+     "n": "Schneider Electric",
+     "t": "FR0000121972 · Euronext Paris",
+     "y": "SU.PA",
+     "kurs": 232.65,
+     "ziel": 329,
+     "cur": "€",
+     "haus": "Jefferies (Lucas Ferhani)",
+     "rating": "Buy (bestätigt), 22.12.",
+     "these": "Jefferies sieht im Kauf des US-Softwarehauses Aras durch Renesas einen Beleg dafür, wie wertvoll Industriesoftware für Hardwarehersteller ist. Genau darauf setzt Schneider mit der im Oktober vereinbarten Übernahme von PTC. Das Kerngeschäft läuft: Der Umsatz stieg im dritten Quartal um 17,9 Prozent auf 11,5 Mrd. Euro, die Prognose für das organische Wachstum wurde auf 12 bis 14 Prozent angehoben.",
+     "jetzt": "Die Aktie war am Tag der PTC-Ankündigung um rund 10 Prozent gefallen, der neue Branchendeal stützt nun die Logik des Kaufs. Vom Kurs bei Studienveröffentlichung (232,65 Euro) sind es gut 41 Prozent bis zum Ziel, der größte Abstand in dieser Liste. Strom und Kühlung für Rechenzentren bleiben der Wachstumstreiber.",
+     "risiko": "Der PTC-Kauf ist mit 22,6 Mrd. Dollar teuer, muss von den Behörden genehmigt und dann integriert werden. JPMorgan (Neutral) und Barclays (Equal Weight) sind zurückhaltender; bremsen Rechenzentrumsbetreiber ihre Ausgaben, trifft das Schneider direkt.",
+     "q": [
+      [
+       "finanzen.net: Schneider Electric Buy (Jefferies), 22.12.2026",
+       "https://www.finanzen.net/analyse/schneider_electric_buy-jefferies__company_inc__1125662"
+      ],
+      [
+       "aktiencheck.de: Schneider Electric, 22,6 Milliarden Dollar für PTC, 02.12.2026",
+       "https://aktiencheck.de/artikel/schneider-electric-aktie-analyse-ptc-uebernahme-2026-12-02"
+      ]
+     ]
+    },
+    {
+     "n": "AB InBev",
+     "t": "BE0974293251 · Euronext Brüssel",
+     "y": "ABI.BR",
+     "kurs": 70.68,
+     "ziel": 97,
+     "cur": "€",
+     "haus": "Bernstein (Trevor Stirling)",
+     "rating": "Outperform (bestätigt), 21.12.",
+     "these": "Bernstein erwartet für 2027 höhere Kosten der Brauer, vor allem bei Aluminium für Dosen, hält den Druck aber für verkraftbar. Der weltgrößte Bierkonzern steigerte den Umsatz im dritten Quartal organisch um 4,9 Prozent und den währungsbereinigten Gewinn je Aktie um 13,9 Prozent; die Jahresprognose (EBITDA plus 4 bis 8 Prozent) wurde bestätigt.",
+     "jetzt": "Die Studie zum Ausblick 2027 nimmt einer wichtigen Kostensorge die Schärfe. Vom Kurs bei Studienveröffentlichung (70,68 Euro) sind es rund 37 Prozent bis zum Ziel. Ein laufendes Rückkaufprogramm über 6 Mrd. Dollar und eine höhere Zwischendividende stützen; als Konsumwert gleicht die Aktie die Technikwerte aus.",
+     "risiko": "China war im dritten Quartal sehr schwach (Absatz minus 16,8 Prozent), auch in den USA sank der Umsatz leicht. Steigende Aluminiumpreise und ein sinkender Alkoholkonsum können die Margen stärker drücken als erwartet.",
+     "q": [
+      [
+       "finanznachrichten.de (dpa-AFX): Bernstein stuft AB Inbev auf 'Outperform', 22.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70446433-bernstein-research-stuft-ab-inbev-auf-outperform-322.htm"
+      ],
+      [
+       "finanzen.net: AB InBev Outperform (Bernstein), 22.12.2026",
+       "https://www.finanzen.net/analyse/ab_inbev_sa-nv_anheuser-busch_inbev_outperform-bernstein_research_1125644"
+      ],
+      [
+       "Yahoo Finance: AB InBev Reports Third Quarter 2026 Results, 29.10.2026",
+       "https://finance.yahoo.com/markets/stocks/articles/ab-inbev-reports-third-quarter-060100482.html"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-22",
    "titel": "Weihnachtsrally läuft: Jefferies sieht 60 Prozent Luft bei Siemens Energy (Omterra), JPMorgan dreht bei Scotts Miracle-Gro, neue US-Abgasregeln stützen Daimler Truck",
@@ -1578,132 +1704,6 @@
       [
        "QuantisNow: Citi buys Cooper, Zimmer Biomet, sells larger GE HealthCare, 09.12.2026",
        "https://www.quantisnow.com/articles/citi-buys-cooper-zimmer-biomet-sells-larger-ge-healthcare-dec-9"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-09",
-   "titel": "Fed-Tag: Kaufvoten für Messtechnik, Abnehm-Pharma, Lkw-Fracht, Rüstungsgetriebe und Flugzeugbau",
-   "markt": "Der Dax schloss am Dienstag 0,16 % tiefer bei 25.759 Punkten und scheiterte erneut an der 26.000er-Marke; der MDax verlor 0,86 %. Belastet haben ein überraschend starker Rückgang der deutschen Industrieproduktion im Oktober (-2,8 %) und Prognosesenkungen bei Thyssenkrupp und Dürr. Heute Abend um 20 Uhr entscheidet die Fed: Eine Zinserhöhung um 0,25 Prozentpunkte auf 4,00 bis 4,25 % gilt als eingepreist, entscheidend sind der Ausblick für 2027 und der Ton von Fed-Chef Warsh. Der S&P 500 lag zuletzt rund 7 % unter seinem Rekord, der VIX über 20.",
-   "picks": [
-    {
-     "n": "Keysight Technologies",
-     "t": "US49338L1035 · NYSE",
-     "y": "KEYS",
-     "kurs": 290.36,
-     "ziel": 350,
-     "cur": "$",
-     "haus": "Truist Securities",
-     "rating": "Buy (vorher Hold), 08.12.",
-     "these": "Truist sieht einen verbesserten Wachstumsausblick für den Messtechnik-Spezialisten, der von KI-Rechenzentren, 5G-Advanced und Halbleitertests profitiert. Im letzten Quartal stieg der Umsatz um 40,5 % auf 1,99 Mrd. Dollar, der Gewinn je Aktie (3,61 $) lag klar über den Erwartungen. Von 12 Analysten raten laut MarketBeat 10 zum Kauf, das mittlere Kursziel liegt bei rund 379 Dollar.",
-     "jetzt": "Die Aktie notiert mit gut 290 Dollar rund 25 % unter ihrem 52-Wochen-Hoch von 390 Dollar und unter ihren 50- und 200-Tage-Linien (ca. 320 $), obwohl die Zahlen stark waren. Die frische Hochstufung trifft also auf eine Korrektur im Zuge der KI-Skepsis; bis zum Truist-Ziel sind es gut 20 %.",
-     "risiko": "Fällt der KI-Ausbau schwächer aus oder kürzen Chip- und Netzwerkkunden Budgets, leidet die Nachfrage nach Testgeräten. Höhere US-Zinsen drücken die Bewertung von Tech-Werten.",
-     "q": [
-      [
-       "MarketBeat: Keysight Technologies upgraded at Truist Financial, 08.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-keysight-technologies-nyse-keys-upgraded-at-truist-financial-2026-12-08/"
-      ],
-      [
-       "Investing.com: Truist Securities upgrades Keysight to Buy on growth outlook, 08.12.2026",
-       "https://www.investing.com/news/analyst-ratings/truist-securities-upgrades-keysight-technologies-stock-to-buy-on-growth-outlook-93CH-5072838"
-      ]
-     ]
-    },
-    {
-     "n": "Eli Lilly",
-     "t": "US5324571083 · NYSE",
-     "y": "LLY",
-     "kurs": 1424.07,
-     "ziel": 1700,
-     "cur": "$",
-     "haus": "TD Cowen",
-     "rating": "Buy (bestätigt, Ziel 1.250 → 1.700 $), 08.12.",
-     "these": "Nach dem Innovation Day am Montag sieht TD Cowen einen überzeugenden Beleg für anhaltendes, branchenführendes Wachstum, getragen von den Abnehm-Mitteln (Inkretine) und zunehmend auch von anderen Produkten; die Bank hält ein Gewinnwachstum im mittleren Zehnerprozentbereich für plausibel. Auch Guggenheim (Ziel 1.553 $) und RBC (1.600 $) bekräftigten ihre Kaufempfehlungen.",
-     "jetzt": "Lilly hat am Rande des Innovation Day ein neues Rückkaufprogramm über bis zu 30 Mrd. Dollar beschlossen und die Quartalsdividende um 15 % auf 1,99 Dollar angehoben. Vom Schlusskurs am Freitag (1.424 $) sind es bis zum neuen TD-Cowen-Ziel noch rund 19 %; mit dem defensiven Profil passt die Aktie in eine Phase steigender Zinsen.",
-     "risiko": "Die Aktie ist mit über 30 % Plus seit Jahresbeginn hoch bewertet. Preisdruck bei Abnehm-Mitteln in den USA, Konkurrenz und mögliche Studien-Rückschläge könnten die Wachstumsstory belasten.",
-     "q": [
-      [
-       "Investing.com: Eli Lilly price target raised to $1,700 by TD Cowen after Innovation Day, 08.12.2026",
-       "https://www.investing.com/news/analyst-ratings/eli-lilly-stock-price-target-raised-to-1700-by-td-cowen-after-innovation-day-93CH-5074017"
-      ],
-      [
-       "aktiencheck.de: Eli Lilly 30-Milliarden-Rückkauf und Dividende, 07.12.2026",
-       "https://aktiencheck.de/artikel/eli-lilly-aktie-30-milliarden-rueckkauf-dividende-2026-12-07"
-      ]
-     ]
-    },
-    {
-     "n": "Landstar System",
-     "t": "US5150981018 · Nasdaq",
-     "y": "LSTR",
-     "kurs": 154.65,
-     "ziel": 190,
-     "cur": "$",
-     "haus": "Jefferies",
-     "rating": "Buy (vorher Hold), 08.12.",
-     "these": "Jefferies setzt auf eine Erholung des US-Frachtmarkts: Die Lkw-Kapazität wuchs im zweiten und dritten Quartal 2026 erstmals seit 2022 wieder im Jahresvergleich, und kleinere Spediteure geraten unter Druck. Landstar profitiert als anlagearmer Frachtvermittler mit hohem Spotmarkt-Anteil und starker Bilanz und könnte Marktanteile gewinnen.",
-     "jetzt": "Die Aktie liegt rund 32 % unter ihrem 52-Wochen-Hoch von 228 Dollar und hat laut Jefferies anders als die Bahnwerte die Frachterholung noch nicht eingepreist. Das Kursziel steigt von 175 auf 190 Dollar, das sind gut 20 % Luft.",
-     "risiko": "Hohe Versicherungs- und Schadenskosten haben zuletzt den Gewinn gedrückt (Q3-EPS 1,42 $). Andere Häuser wie Stifel, Evercore ISI und Raymond James bleiben bei Halten; verzögert sich die Frachtwende, droht weitere Enttäuschung.",
-     "q": [
-      [
-       "Investing.com: Jefferies upgrades Landstar System to Buy on freight recovery, 08.12.2026",
-       "https://www.investing.com/news/analyst-ratings/jefferies-upgrades-landstar-system-stock-rating-to-buy-on-freight-recovery-93CH-5073005"
-      ],
-      [
-       "MarketBeat: Landstar System upgraded at Jefferies, 08.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-landstar-system-nasdaq-lstr-upgraded-at-jefferies-financial-group-2026-12-08/"
-      ]
-     ]
-    },
-    {
-     "n": "Renk Group",
-     "t": "DE000RENK730 · Xetra",
-     "y": "R3NK.DE",
-     "kurs": 35.03,
-     "ziel": 67,
-     "cur": "€",
-     "haus": "Deutsche Bank Research (Christophe Menard); Jefferies (Chloe Lemarie)",
-     "rating": "Buy (bestätigt, Ziel 68 → 67), 08.12.; Jefferies Buy, Ziel 60",
-     "these": "Deutsche Bank hält das Landsystem-Geschäft des Getriebeherstellers für widerstandsfähiger als das der Konkurrenz, mit geringeren Umsetzungsrisiken und Wachstum weit über 2030 hinaus. Jefferies bestätigte nach dem Strategie-Update vom Dienstag, auf dem Renk Ambitionen bis 2035 mit weiter steigenden Margen vorlegte, ebenfalls Kaufen mit Ziel 60 Euro.",
-     "jetzt": "Zwei Häuser haben am selben Tag ihr Kaufvotum bekräftigt, und die Prognosen für 2026 und 2030 wurden bestätigt. Bei rund 35 Euro bietet die Aktie selbst bis zum niedrigeren Jefferies-Ziel über 70 % Potenzial; das DB-Ziel liegt fast doppelt so hoch.",
-     "risiko": "Rüstungsaktien reagieren empfindlich auf Waffenstillstands- oder Friedensnachrichten aus der Ukraine. Renk hat nach Zahlen schon mehrmals enttäuscht; eine neue formale Finanzprognose gab es beim Strategie-Update nicht.",
-     "q": [
-      [
-       "finanzen.net: RENK Buy (Deutsche Bank AG), 08.12.2026",
-       "https://www.finanzen.net/analyse/renk_buy-deutsche_bank_ag_1125034"
-      ],
-      [
-       "finanzen.net: RENK Buy (Jefferies & Company Inc.), 08.12.2026",
-       "https://www.finanzen.net/analyse/renk_buy-jefferies__company_inc__1125144"
-      ],
-      [
-       "finanztrends: Renk Strategie-Update am 8. Dezember",
-       "https://www.finanztrends.de/news/renk-aktie-strategie-update-am-8-dezember-angekuendigt/"
-      ]
-     ]
-    },
-    {
-     "n": "Airbus",
-     "t": "NL0000235190 · Xetra/Paris",
-     "y": "AIR.PA",
-     "kurs": 198.76,
-     "ziel": 236,
-     "cur": "€",
-     "haus": "Deutsche Bank Research (Christophe Menard)",
-     "rating": "Buy (bestätigt, Ziel 232 → 236), 08.12.",
-     "these": "In seinem Ausblick 2027 für die europäische Luftfahrt- und Rüstungsbranche zählt Menard Airbus zu seinen Favoriten (neben Rolls-Royce, Leonardo, OHB und TKMS). Er sieht Spielraum, dass Airbus den Bewertungsabschlag gegenüber den US-Konkurrenten schließt.",
-     "jetzt": "Mit dem frisch erhöhten Ziel von 236 Euro liegt das Potenzial bei knapp 19 %. Airbus vereint die zivile Flugzeugnachfrage mit wachsendem Rüstungs- und Raumfahrtgeschäft, das laut Deutscher Bank 2027 zu den Investitionsschwerpunkten gehört.",
-     "risiko": "Lieferketten-Probleme (Triebwerke, Zulieferer) bremsen immer wieder die Auslieferungen. Ein stärkerer Euro und Handelskonflikte mit den USA könnten Margen belasten.",
-     "q": [
-      [
-       "finanzen.net: Airbus SE Buy (Deutsche Bank AG), 08.12.2026",
-       "https://www.finanzen.net/analyse/airbus_se_buy-deutsche_bank_ag_1125036"
-      ],
-      [
-       "finanzen.net: RENK Buy (Deutsche Bank AG) mit Favoritenliste, 08.12.2026",
-       "https://www.finanzen.net/analyse/renk_buy-deutsche_bank_ag_1125034"
       ]
      ]
     }
