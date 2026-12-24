@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-23T06:10:47.000Z",
+ "updated": "2026-12-24T06:11:19.000Z",
  "days": [
+  {
+   "d": "2026-12-24",
+   "titel": "Weihnachtsrally treibt den Dax über 26.300 Punkte, der Dow schließt über 50.000: drei Häuser heben Disney an, Stephens stuft Trex hoch, Erste Group dreht bei Broadcom, AXA und Merck KGaA mit bestätigten Kaufvoten",
+   "markt": "Der Dax stieg am Mittwoch um 1,41 Prozent auf 26.305,62 Punkte, der fünfte Gewinntag in Folge; bis zum Rekord von Mitte November fehlen rund 700 Punkte. An der Wall Street gewann der S&P 500 0,82 Prozent auf 7.378 Punkte, der Nasdaq Composite 1,15 Prozent, und der Dow Jones schloss mit 50.106 Punkten über der Marke von 50.000. Der PCE-Preisindex fiel mit 3,8 Prozent etwas höher aus als erwartet, zehnjährige US-Anleihen rentieren bei 5,02 Prozent, Brent gab auf 90,65 Dollar nach. Heute bleibt Xetra geschlossen und öffnet erst am Montag, 28.12.; die NYSE handelt verkürzt von 15:30 bis 19:00 Uhr deutscher Zeit.",
+   "picks": [
+    {
+     "n": "Walt Disney",
+     "t": "US2546871060 · NYSE",
+     "y": "DIS",
+     "kurs": 132.18,
+     "ziel": 160,
+     "cur": "$",
+     "haus": "Needham (Laura Martin); Goldman Sachs (Michael Ng); Guggenheim (Michael Morris)",
+     "rating": "Buy (bestätigt), Ziel 135 → 160 $, 23.12.; Goldman Ziel 143 → 155 $, Guggenheim 135 → 145 $",
+     "these": "Drei Häuser heben kurz nacheinander ihre Ziele an, Needham macht Disney zum Top-Pick für 2027 und verweist auf die weltweite Fangemeinde und exklusive Sportrechte. Goldman hebt hervor, dass das Streaming inzwischen Gewinn abwirft und Parks und Kreuzfahrten den Umsatz stützen; ein Sparprogramm soll bis zum Geschäftsjahr 2029 jährlich 3 Mrd. Dollar bringen. Im letzten Quartal lag der Gewinn je Aktie mit 1,77 Dollar über den erwarteten 1,67 Dollar.",
+     "jetzt": "Frischer Anlass ist der starke Kinostart von Avengers: Doomsday mit 365 Mio. Dollar. Die Aktie erreichte am Mittwoch den höchsten Schlusskurs seit vier Jahren; vom Eröffnungskurs (132,18 Dollar) sind es rund 21 Prozent bis zum Needham-Ziel.",
+     "risiko": "Das Durchschnittsziel laut MarketBeat liegt mit 138,20 Dollar nur knapp über dem Kurs, Needham ist also deutlich optimistischer. Das klassische Fernsehen schrumpft weiter, die asiatischen Parks sind schwächer besucht, und nach 19 Prozent Plus in diesem Jahr ist viel Gutes eingepreist.",
+     "q": [
+      [
+       "GazeWire: Goldman, Guggenheim and Needham raise Disney targets, 23.12.2026",
+       "https://gazewire.com/economy/capital-markets/goldman-guggenheim-and-needham-raise-disney-targets-as-shares-hit-four-year-high"
+      ],
+      [
+       "BBNS/MarketBeat: Walt Disney Price Target Bump from Needham, 23.12.2026",
+       "https://baseballnewssource.com/2026/12/23/walt-disney-nysedis-stock-gets-price-target-bump-from-needham-company-llc/11389732.html"
+      ]
+     ]
+    },
+    {
+     "n": "Trex",
+     "t": "US89531P1057 · NYSE",
+     "y": "TREX",
+     "kurs": 51.49,
+     "ziel": 68,
+     "cur": "$",
+     "haus": "Stephens",
+     "rating": "Overweight (vorher Equal Weight), Ziel 54 → 68 $, 22.12.",
+     "these": "Trex stellt Terrassendielen aus Holz-Kunststoff-Verbund her. Laut Stephens entwickelt sich dieser Markt 2026 klar besser als das übrige Renovierungsgeschäft, die Lager der Händler sind gesund gefüllt, und das neue Werk in Little Rock soll die Wirtschaftlichkeit deutlich verbessern. Im dritten Quartal stieg der Umsatz um 26 Prozent auf 359,5 Mio. Dollar, der Gewinn je Aktie lag mit 0,55 Dollar über den erwarteten 0,48 Dollar.",
+     "jetzt": "Die Hochstufung ist zwei Tage alt. Vom Kurs am Dienstag (51,49 Dollar) sind es rund 32 Prozent bis zum Ziel, Truist nennt sogar 75 Dollar. Die Aktie liegt noch gut 14 Prozent unter ihrem Jahreshoch von 60,21 Dollar.",
+     "risiko": "Hohe Zinsen bremsen Hauskäufe und Renovierungen in den USA. Das Durchschnittsziel laut MarketBeat beträgt nur 57,12 Dollar, und mit einem Kurs-Gewinn-Verhältnis von rund 30 ist die Aktie nicht billig; als kleinerer Wert schwankt sie stark.",
+     "q": [
+      [
+       "MarketBeat: Trex Stock Rating Upgraded by Stephens, 22.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-trex-nyse-trex-stock-rating-upgraded-by-stephens-2026-12-22/"
+      ],
+      [
+       "TipRanks/The Fly: Trex upgraded at Stephens on strengthened position, 22.12.2026",
+       "https://www.tipranks.com/news/the-fly/trex-company-upgraded-at-stephens-on-strengthened-position-positive-checks-thefly-news"
+      ]
+     ]
+    },
+    {
+     "n": "Broadcom",
+     "t": "US11135F1012 · Nasdaq",
+     "y": "AVGO",
+     "kurs": 388.94,
+     "ziel": 475,
+     "cur": "$",
+     "haus": "Erste Group (Hochstufung); Kursziel von Wells Fargo",
+     "rating": "Erste Group Buy (vorher Hold), ohne Kursziel, 23.12.; Wells Fargo Overweight, Ziel 545 → 475 $, 10.12.",
+     "these": "Die Erste Group erwartet, dass sich der sehr positive Trend im nächsten Quartal fortsetzt und auch 2027 klares Wachstum bringt. Im letzten Quartal stieg der Umsatz um 96,7 Prozent auf 35,44 Mrd. Dollar, der Gewinn je Aktie lag mit 3,91 Dollar über den erwarteten 3,83 Dollar. Ein Vertrag mit Google über KI-Chips läuft mindestens bis 2031, Anthropic könnte 2027 zum größten Kunden für KI-Rechentechnik werden.",
+     "jetzt": "Die Hochstufung kommt, während sich Chipwerte vom Rückschlag am Dienstag erholen. Vom Eröffnungskurs am Mittwoch (388,94 Dollar) sind es rund 22 Prozent bis zum Ziel von Wells Fargo; das Durchschnittsziel laut MarketBeat liegt mit gut 519 Dollar höher. Dazu wurde ein Aktienrückkauf über 20 Mrd. Dollar beschlossen.",
+     "risiko": "Broadcom bürgt für die Finanzierung von Kundenprojekten mit hohen Milliardenbeträgen und hängt an wenigen Großkunden. Wells Fargo und Raymond James haben ihre Ziele im Dezember gesenkt, und schärfere US-Exportregeln für Chips stehen im Raum.",
+     "q": [
+      [
+       "MarketBeat: Erste Group Bank Upgrades Broadcom to Buy, 23.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-erste-group-bank-upgrades-broadcom-nasdaq-avgo-to-buy-2026-12-23/"
+      ],
+      [
+       "Yahoo Finance: Wall Street's top analyst calls, 23.12.2026",
+       "https://finance.yahoo.com/markets/stocks/articles/broadcom-upgraded-ultragenyx-downgraded-wall-133157671.html"
+      ],
+      [
+       "FX Leaders: Broadcom Extends Rebound, 23.12.2026",
+       "https://www.fxleaders.com/news/2026/12/23/broadcom-extends-rebound-as-analyst-upgrades-and-ai-deals-help-avgo/"
+      ]
+     ]
+    },
+    {
+     "n": "AXA",
+     "t": "FR0000120628 · Euronext Paris",
+     "y": "CS.PA",
+     "kurs": 47.97,
+     "ziel": 77,
+     "cur": "€",
+     "haus": "Berenberg (Michael Huttner); UBS (Will Hardcastle)",
+     "rating": "Buy (bestätigt), 22.12.; UBS Buy, Ziel 55 €, 21.12.",
+     "these": "Berenberg sieht im neuen Dreijahresplan einen Wachstumskurs nach dem Vorbild von Generali: Kunden länger halten und ihnen mehr Produkte verkaufen, was das Gewinnwachstum in der Schaden- und Unfallversicherung beschleunigen soll. UBS lobt das mit Oaktree gegründete Rückversicherungs-Syndikat bei Lloyd's. Im ersten Halbjahr stieg der bereinigte Gewinn je Aktie um 8 Prozent auf 2,19 Euro.",
+     "jetzt": "Zwei Kaufvoten binnen zwei Tagen, dazu hat RBC das Ziel Mitte Dezember auf 55 Euro angehoben. Vom Kurs bei Studienveröffentlichung (47,97 Euro) sind es rund 60 Prozent bis zum Berenberg-Ziel und rund 15 Prozent bis zum UBS-Ziel. Für 2026 erwartet AXA ein Gewinnplus je Aktie am oberen Ende von 6 bis 8 Prozent.",
+     "risiko": "Das Berenberg-Ziel ist ein Ausreißer nach oben, UBS und RBC liegen mit 55 Euro weit darunter. Sinkende Preise in der Industrie- und Rückversicherung, Großschäden und die politische Lage in Frankreich können belasten.",
+     "q": [
+      [
+       "finanzen.net: AXA Buy (Berenberg), 23.12.2026",
+       "https://www.finanzen.net/analyse/axa_buy-joh_berenberg_gossler__co_kg_berenberg_bank__1125667"
+      ],
+      [
+       "finanzen.net: AXA Buy (UBS), 22.12.2026",
+       "https://www.finanzen.net/analyse/axa_buy-ubs_ag_1125653"
+      ],
+      [
+       "AXA: Half Year 2026 Earnings, 31.07.2026",
+       "https://www.axa.com/press/press-releases/half-year-2026-earnings"
+      ]
+     ]
+    },
+    {
+     "n": "Merck KGaA",
+     "t": "DE0006599905 · Xetra",
+     "y": "MRK.DE",
+     "kurs": 152.4,
+     "ziel": 180,
+     "cur": "€",
+     "haus": "JPMorgan (Richard Vosser)",
+     "rating": "Overweight (bestätigt), 21.12.",
+     "these": "Nach einem Gespräch mit dem Chef der Pharmasparte erwartet JPMorgan, dass 2027 vor allem Mittel gegen seltene Krankheiten für Wachstum sorgen, gestützt von Herz-Kreislauf- und Fruchtbarkeitsmedizin. Merck hat die Prognose 2026 nach dem dritten Quartal zum dritten Mal in diesem Jahr angehoben und rechnet mit 21,5 bis 21,9 Mrd. Euro Umsatz.",
+     "jetzt": "Vom Kurs bei Studienveröffentlichung (152,40 Euro) sind es rund 18 Prozent bis zum Ziel, die DZ Bank liegt mit 179 Euro fast gleichauf. Das Jahreshoch von 158,60 Euro ist nah; als Pharma- und Laborwert ergänzt die Aktie die zyklischeren Titel des Tages.",
+     "risiko": "Das MS-Mittel Mavenclad hat den Patentschutz verloren, was das US-Geschäft belastet. UBS (150 Euro) und Jefferies (144 Euro) sind neutral und sehen kein Potenzial mehr; seit dem Tief im März ist die Aktie bereits stark gestiegen.",
+     "q": [
+      [
+       "finanzen.net: Merck Overweight (JPMorgan), 21.12.2026",
+       "https://www.finanzen.net/analyse/merck_overweight-jp_morgan_chase__co__1125614"
+      ],
+      [
+       "onvista/dpa-AFX: JPMorgan belässt Merck KGaA auf Overweight, 21.12.2026",
+       "https://www.onvista.de/news/2026/12-21-analyse-flash-jpmorgan-belaesst-merck-kgaa-auf-overweight-ziel-180-euro-0-10-26595318"
+      ],
+      [
+       "aktiencheck.de: Merck-Aktie, Analysten und Chart für 2027, 15.12.2026",
+       "https://aktiencheck.de/artikel/merck-aktie-verspielt-tagesplus-analysten-und-chart-fuer-2027"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-23",
    "titel": "Dax-Rally hält, Chipwerte fallen: Vistra mit Amazon-Atomstromvertrag, Hartford frisch hochgestuft, Piper Sandler hebt Biogen-Ziel auf 383 Dollar, Schneider Electric und AB InBev mit rund 40 Prozent Luft",
@@ -1586,124 +1720,6 @@
       [
        "Goldesel: Barclays nimmt Coverage mit Overweight und 225 Euro wieder auf, 09.12.2026",
        "https://goldesel.de/aktien/news/heidelberg-materials-aktie-barclays-nimmt-coverage-mit-overweight-und-225-euro-wieder-auf"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-10",
-   "titel": "Nach der Fed-Zinserhöhung: Frische Kaufvoten für Banken, Börse, Erdgas, Baustoffe und Medizintechnik",
-   "markt": "Die Fed hat den Leitzins am Mittwoch um 25 Basispunkte auf 4,00 bis 4,25 Prozent angehoben und signalisiert für 2027 mindestens zwei weitere Schritte. Die Wall Street schloss trotzdem kaum verändert (S&P 500 7.258 Punkte, Dow 50.735, Nasdaq 24.063), die Rendite zehnjähriger US-Anleihen fiel auf 4,93 Prozent. Brent gab nach höheren US-Lagerbeständen auf 89,70 Dollar nach, der STOXX 600 stieg um 0,4 Prozent. Heute steht der US-Verbraucherpreisindex für November an, der die Stimmung kurzfristig bestimmen dürfte.",
-   "picks": [
-    {
-     "n": "BNP Paribas",
-     "t": "FR0000131104 · Euronext Paris",
-     "y": "BNP.PA",
-     "kurs": 95.1,
-     "ziel": 117,
-     "cur": "€",
-     "haus": "Deutsche Bank Research (Sharath Kumar)",
-     "rating": "Buy (vorher Hold), 09.12.",
-     "these": "Starkes Gewinnwachstum und ein hoher Kapitalaufbau sprechen nach Ansicht der Deutschen Bank für Frankreichs größte Bank; das Kursziel steigt von 109 auf 117 Euro.",
-     "jetzt": "Frische Hochstufung vom Mittwoch: Der Analyst rät ausdrücklich, über die Risiken hinwegzusehen. Steigende Zinsen stützen die Zinsmargen, und zum Studienzeitpunkt lag die Aktie rund 23 Prozent unter dem neuen Ziel.",
-     "risiko": "Politische Unsicherheit in Frankreich und juristische Risiken aus dem Sudan-Verfahren; eine Konjunkturabkühlung könnte die Kreditvorsorge erhöhen.",
-     "q": [
-      [
-       "finanzen.net: BNP Paribas Buy (Deutsche Bank AG), 09.12.2026",
-       "https://www.finanzen.net/analyse/bnp_paribas_buy-deutsche_bank_ag_1125161"
-      ],
-      [
-       "onvista/dpa-AFX: Deutsche Bank Research hebt BNP Paribas auf Buy, 09.12.2026",
-       "https://www.onvista.de/news/2026/12-09-analyse-flash-deutsche-bank-research-hebt-bnp-paribas-auf-buy-ziel-117-euro-0-10-26589249"
-      ]
-     ]
-    },
-    {
-     "n": "Deutsche Börse",
-     "t": "DE0005810055 · Xetra",
-     "y": "DB1.DE",
-     "kurs": 323.3,
-     "ziel": 377,
-     "cur": "€",
-     "haus": "JPMorgan (Angeliki Bairaktari)",
-     "rating": "Overweight (bestätigt), Ziel 347 → 377 €, 09.12.",
-     "these": "Im Ausblick auf 2027 ist die Deutsche Börse der einzige Börsenbetreiber, den JPMorgan noch empfiehlt, vor allem wegen ihrer defensiven Qualitäten.",
-     "jetzt": "Während JPMorgan vor Rückschlägen bei Börsenbetreibern nach einem starken Jahr warnt und die London Stock Exchange abstuft, hebt sie das Ziel für die Deutsche Börse deutlich an. In einem Umfeld steigender Zinsen und schwankender Märkte profitieren Handels- und Verwahrgeschäft.",
-     "risiko": "Nachlassende Handelsaktivität bei ruhigeren Märkten, Gegenwind durch einen starken Euro und Integrationsrisiken bei Zukäufen.",
-     "q": [
-      [
-       "finanzen.net: Deutsche Börse Overweight (JP Morgan Chase & Co.), 09.12.2026",
-       "https://www.finanzen.net/analyse/deutsche_boerse_overweight-jp_morgan_chase_&_co._1125156"
-      ]
-     ]
-    },
-    {
-     "n": "Antero Resources",
-     "t": "US03674X1063 · NYSE",
-     "y": "AR",
-     "kurs": 36.71,
-     "ziel": 45,
-     "cur": "$",
-     "haus": "JPMorgan (Arun Jayaram)",
-     "rating": "Overweight (vorher Neutral), 09.12.",
-     "these": "JPMorgan hält den Erdgasförderer für relativ unterbewertet, mit überdurchschnittlichem freiem Cashflow und laufenden Margenverbesserungen; Erdgaswerte dürften sich bis 2028 bis 2030 stärker entwickeln.",
-     "jetzt": "Frische Hochstufung trotz kurzfristiger Angebotssorgen: Der Kurs liegt rund 23 Prozent unter dem Ziel von 45 Dollar, und das KGV ist laut GuruFocus mit etwa 8 deutlich unter dem Fünfjahresschnitt. Die Aktie ist an NYSE handelbar und damit autopilotfähig.",
-     "risiko": "JPMorgan senkte zugleich das Kursziel von 51 auf 45 Dollar; ein Gasüberangebot im ersten Halbjahr 2027 (Permian-Pipelines, LNG-Verzögerungen) und ein milder Winter könnten die Preise drücken.",
-     "q": [
-      [
-       "GuruFocus: AR Upgraded by JP Morgan to Overweight, Price Target $45, 09.12.2026",
-       "https://www.gurufocus.com/news/9248477/ar-upgraded-by-jp-morgan-to-overweight-price-target-45"
-      ],
-      [
-       "Seeking Alpha: Antero Resources upgraded by J.P. Morgan as natural gas stocks offer 2027 upside, 09.12.2026",
-       "https://seekingalpha.com/news/4680831-antero-resources-upgraded-by-j-p-morgan-as-natural-gas-stocks-offer-2027-upside"
-      ]
-     ]
-    },
-    {
-     "n": "Vulcan Materials",
-     "t": "US9291601097 · NYSE",
-     "y": "VMC",
-     "kurs": 278.15,
-     "ziel": 340,
-     "cur": "$",
-     "haus": "Berenberg",
-     "rating": "Buy (vorher Hold), 09.12.",
-     "these": "Der größte US-Zuschlagstoffproduzent kann laut Berenberg seine Margen trotz unsicherer Energiekosten schützen; Preissetzungsmacht, eine bereits angekündigte Preiserhöhung im hohen einstelligen Prozentbereich, Zukäufe und Aktienrückkäufe von etwa 3 Prozent pro Jahr tragen das Wachstum.",
-     "jetzt": "Berenberg hob die Gewinnschätzungen für 2027 und 2028 um rund 6 Prozent an und sieht zusätzlichen Spielraum, falls die Dieselkosten sinken. Die Aktie stieg am Mittwoch um 4,5 Prozent auf 290,63 Dollar, das neue Ziel liegt noch gut 17 Prozent darüber. Die Aktie ist an der NYSE handelbar und damit autopilotfähig.",
-     "risiko": "Höhere Zinsen bremsen Bau und Wohnungsbau; nach dem Kurssprung ist ein Teil des Potenzials bereits eingepreist.",
-     "q": [
-      [
-       "Investing.com: Berenberg upgrades Vulcan Materials stock rating to Buy on margin outlook, 09.12.2026",
-       "https://www.investing.com/news/analyst-ratings/berenberg-upgrades-vulcan-materials-stock-rating-to-buy-on-margin-outlook-93CH-5075510"
-      ],
-      [
-       "MarketScreener: Vulcan Materials Shares Rise After Berenberg Upgrade, 09.12.2026",
-       "https://www.marketscreener.com/news/vulcan-materials-shares-rise-after-berenberg-upgrade-ce7850dbda8ff02c"
-      ]
-     ]
-    },
-    {
-     "n": "Zimmer Biomet",
-     "t": "US98956P1021 · NYSE",
-     "y": "ZBH",
-     "kurs": 107.32,
-     "ziel": 126,
-     "cur": "$",
-     "haus": "Citigroup (Joanne Wuensch)",
-     "rating": "Buy (vorher Neutral), 09.12.",
-     "these": "Citi hat mehr Vertrauen in den Gewinnpfad und die Bewertung des Orthopädie-Spezialisten (Knie- und Hüftimplantate) und hebt das Kursziel von 117 auf 126 Dollar an.",
-     "jetzt": "Die Hochstufung kommt kurz nachdem Wolfe Research die Aktie Anfang Dezember abgestuft hatte; Citi stuft am selben Tag auch Cooper Companies hoch und sieht bei den kleineren Medtech-Werten mehr Chancen. Zum Kurs von 107,32 Dollar liegt das Ziel rund 17 Prozent höher.",
-     "risiko": "Wolfe Research warnt vor langsamerem Wachstum im Orthopädiegeschäft und einem schwierigen Jahr 2027; die genaue Begründung von Citi ist öffentlich nur knapp dokumentiert.",
-     "q": [
-      [
-       "GuruFocus: ZBH Upgraded by Citigroup to Buy, Price Target Raised to $126, 09.12.2026",
-       "https://www.gurufocus.com/news/9247625/zbh-upgraded-by-citigroup-to-buy-price-target-raised-to-126"
-      ],
-      [
-       "QuantisNow: Citi buys Cooper, Zimmer Biomet, sells larger GE HealthCare, 09.12.2026",
-       "https://www.quantisnow.com/articles/citi-buys-cooper-zimmer-biomet-sells-larger-ge-healthcare-dec-9"
       ]
      ]
     }
