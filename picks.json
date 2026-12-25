@@ -1,6 +1,148 @@
 {
- "updated": "2026-12-24T06:11:19.000Z",
+ "updated": "2026-12-25T06:12:09.000Z",
  "days": [
+  {
+   "d": "2026-12-25",
+   "titel": "Wall Street geht mit Gewinnen in die Weihnachtspause: BofA hebt HEICO auf 430 Dollar, DA Davidson Akamai auf 150 Dollar, dazu Kaufvoten für ArcelorMittal, Zalando und Siemens Healthineers",
+   "markt": "Heute ruht der Handel an den Weihnachtsbörsen: Die NYSE bleibt geschlossen, Xetra öffnet erst am Montag, 28.12., wieder. In der verkürzten Sitzung am Donnerstag stieg der S&P 500 um 0,71 Prozent auf 7.430,93 Punkte, der Dow Jones um 0,86 Prozent auf 50.539,15 und der Nasdaq 100 um 0,50 Prozent auf 28.003,51. Zehnjährige US-Anleihen rentieren bei rund 5 Prozent, Brent schloss bei 90,80 Dollar. Präsident Trump will ein Exportkontrollgesetz unterzeichnen, was Chipwerte belasten kann; am Mittwochabend folgt das Fed-Protokoll, und bei dünnen Umsätzen sind größere Ausschläge möglich.",
+   "picks": [
+    {
+     "n": "HEICO",
+     "t": "US4228061093 · NYSE",
+     "y": "HEI",
+     "kurs": 346.25,
+     "ziel": 430,
+     "cur": "$",
+     "haus": "BofA Securities (Ronald Epstein); Jefferies; BMO Capital",
+     "rating": "Buy (bestätigt), Ziel 400 → 430 $, 24.12.; Jefferies Buy, Ziel 435 $, 17.12.; BMO Outperform (Erstbewertung), Ziel 420 $, 07.12.",
+     "these": "HEICO liefert Ersatzteile für Flugzeuge sowie Elektronik für Luftfahrt und Verteidigung. Im vierten Geschäftsquartal stieg der Umsatz um 21 Prozent auf den Rekord von 1,46 Mrd. Dollar, der Gewinn je Aktie um 33 Prozent auf 1,77 Dollar. Für das neue Geschäftsjahr erwartet das Management in beiden Sparten operative Margen von 24 bis 26 Prozent.",
+     "jetzt": "Drei Häuser nennen im Dezember Ziele zwischen 420 und 435 Dollar, das von BofA ist einen Tag alt. Nach den Rekordzahlen war die Aktie um 7,5 Prozent gefallen; vom Schlusskurs am Mittwoch (346,25 Dollar) sind es rund 24 Prozent bis zum BofA-Ziel.",
+     "risiko": "Mit einem Kurs-Gewinn-Verhältnis von knapp 54 ist die Aktie teuer. Das organische Wachstum der Ersatzteilsparte lag zuletzt nur bei 9 Prozent, das Management warnt vor schwankenden Quartalen, und Morgan Stanley ist neutral (Ziel 365 Dollar).",
+     "q": [
+      [
+       "GuruFocus: HEI Maintained at Buy by BofA, PT Raised to $430, 24.12.2026",
+       "https://www.gurufocus.com/news/9270617/hei-maintained-at-buy-by-b-of-a-securities-pt-raised-to-430"
+      ],
+      [
+       "Benzinga: Top Analyst Forecasts For Thursday, 24.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64431030/heico-to-rally-over-24-here-are-10-top-analyst-forecasts-for-thursday"
+      ],
+      [
+       "Wiseek: HEICO Reports Record Q4 Fiscal 2026 Results",
+       "https://wiseek.ai/ticker/hei/heico-reports-record-q4-fiscal-2026-results-and-raises-semiannual-dividend-8-000004661926000023/"
+      ]
+     ]
+    },
+    {
+     "n": "Akamai Technologies",
+     "t": "US00971T1016 · Nasdaq",
+     "y": "AKAM",
+     "kurs": 117.48,
+     "ziel": 150,
+     "cur": "$",
+     "haus": "DA Davidson (Rudy Kessinger); BofA (Daniel Bartus)",
+     "rating": "Buy (bestätigt), Ziel 125 → 150 $, 24.12.; BofA Buy, Ziel 145 $",
+     "these": "Akamai wandelt sich vom Netzwerk- und Sicherheitsanbieter zum Betreiber von Cloud-Rechenleistung. In diesem Jahr wurden dafür mehrjährige Verträge über mehr als 14 Mrd. Dollar geschlossen, davon 11,6 Mrd. Dollar über sieben Jahre mit dem KI-Entwickler Anthropic. Der Konzern erwartet 2027 währungsbereinigt 17 bis 22 Prozent Umsatzwachstum und 2028 mehr als 7 Mrd. Dollar Umsatz.",
+     "jetzt": "DA Davidson hebt das Ziel um 20 Prozent an, auch BofA zählt Akamai zu den Kaufideen für 2027. Vom Schlusskurs am Mittwoch (117,48 Dollar) sind es rund 28 Prozent bis zum Ziel, während die großen Vertragserlöse erst noch anlaufen.",
+     "risiko": "Ein einzelner Kunde steht für den Großteil der neuen Verträge. Die Investitionen steigen 2026 auf rund 3,5 bis 3,7 Mrd. Dollar, die Margen sollen erst im ersten Halbjahr 2027 ihren Tiefpunkt erreichen, und der Umsatz lag im dritten Quartal leicht unter den Erwartungen. KeyBanc hat auf neutral abgestuft.",
+     "q": [
+      [
+       "GuruFocus: AKAM Maintained by DA Davidson, PT Raised to $150, 24.12.2026",
+       "https://www.gurufocus.com/news/9270606/akam-maintained-by-da-davidson-pt-raised-to-150"
+      ],
+      [
+       "TipRanks/NewsBreak: Bank of America Picks 2 Edge Computing Stocks for 2027, 20.12.2026",
+       "https://www.newsbreak.com/tipranks-336537182/5083801188623-beyond-nvidia-bank-of-america-picks-2-edge-computing-stocks-to-buy-for-2027"
+      ],
+      [
+       "BigGo Finance: Akamai Q3 2026 Earnings Call, 05.11.2026",
+       "https://finance.biggo.com/news/US_AKAM_2026-11-05"
+      ]
+     ]
+    },
+    {
+     "n": "ArcelorMittal",
+     "t": "LU1598757687 · Euronext Amsterdam",
+     "y": "MT.AS",
+     "kurs": 56.14,
+     "ziel": 71,
+     "cur": "€",
+     "haus": "Jefferies (Cole Hathorn); JPMorgan; BofA",
+     "rating": "Buy (bestätigt), 22.12.; JPMorgan Overweight, Ziel 70 €, Anfang Dezember; BofA Buy, Ziel 80 €, November",
+     "these": "Jefferies erwartet, dass die Profitabilität des Stahlkonzerns im kommenden Jahr robust bleibt. Die verschärften EU-Einfuhrquoten gelten bereits, alle europäischen Hochöfen laufen wieder, und den vollen Nutzen erwartet der Konzern ab 2027. Im dritten Quartal stieg das EBITDA um 34 Prozent auf 2,02 Mrd. Dollar.",
+     "jetzt": "Drei Häuser nennen Ziele zwischen 70 und 80 Euro. Vom Xetra-Schlusskurs am Studientag (56,14 Euro) sind es rund 26 Prozent bis zum Jefferies-Ziel. Die Aktie hat sich seit dem 17.12. um etwa 9 Prozent erholt, liegt aber noch deutlich unter dem Jahreshoch von 68,56 Euro.",
+     "risiko": "Jefferies rechnet für das vierte Quartal selbst mit schwächeren Zahlen als erhofft (Termin: 4. Februar). Hohe Abschreibungen in der Ukraine führten zuletzt zu einem Nettoverlust, und eine schwache Bau- oder Autokonjunktur würde den Importschutz teilweise entwerten.",
+     "q": [
+      [
+       "finanznachrichten.de (dpa-AFX): Jefferies stuft ArcelorMittal auf 'Buy', 22.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70452068-jefferies-stuft-arcelormittal-auf-buy-322.htm"
+      ],
+      [
+       "aktiencheck.de: ArcelorMittal, Stahlwert nimmt die 57-Euro-Marke, 23.12.2026",
+       "https://aktiencheck.de/artikel/warum-steigt-arcelormittal-aktie-heute-23-dezember-2026"
+      ],
+      [
+       "aktiencheck.de: ArcelorMittal News, EBITDA plus 34 Prozent, 08.12.2026",
+       "https://aktiencheck.de/artikel/arcelormittal-news-aktuell"
+      ]
+     ]
+    },
+    {
+     "n": "Zalando",
+     "t": "DE000ZAL1111 · Xetra",
+     "y": "ZAL.DE",
+     "kurs": 25.92,
+     "ziel": 35,
+     "cur": "€",
+     "haus": "RBC Capital Markets (Richard Chamberlain); UBS (Sreedhar Mahamkali)",
+     "rating": "Outperform (bestätigt), 21.12.; UBS Buy (bestätigt), 21.12.",
+     "these": "RBC und UBS bestätigen in ihren Branchenausblicken für 2027 am selben Tag ihre Kaufvoten. Im dritten Quartal stieg der Umsatz um 5,1 Prozent auf 3,175 Mrd. Euro und das bereinigte EBIT um 10,6 Prozent auf 106,5 Mio. Euro. Die Prognose für 2026 (bereinigtes EBIT von 680 bis 720 Mio. Euro) wurde bestätigt.",
+     "jetzt": "Die Aktie verlor in der Woche bis zum 18.12. 7,65 Prozent und wird mit gut dem 14-Fachen des für 2027 erwarteten Gewinns bewertet. Vom Kurs am Studientag (25,92 Euro) sind es rund 35 Prozent bis zum RBC-Ziel, sieben Banken nennen im Schnitt 34,07 Euro.",
+     "risiko": "Die Aktie war am Mittwoch der einzige Verlierer im Dax. Das Privatkundengeschäft wächst nur um 2,8 Prozent bei sinkendem Ergebnis, Puma hat die Modebranche mit einer Gewinnwarnung verunsichert, und die Jahresprognose hängt am Weihnachtsquartal. Beide Studien sind Branchenausblicke ohne eigene neue Zalando-Argumente.",
+     "q": [
+      [
+       "finanzen.ch: RBC bewertet Zalando mit Outperform, 21.12.2026",
+       "https://www.finanzen.ch/nachrichten/aktien/analyse-rbc-capital-markets-bewertet-zalando-aktie-mit-outperform-in-neuer-analyse-1036848876"
+      ],
+      [
+       "finanznachrichten.de (dpa-AFX): UBS stuft Zalando auf 'Buy', 21.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70439586-ubs-stuft-zalando-auf-buy-322.htm"
+      ],
+      [
+       "aktiencheck.de: Zalando Aktie Prognose, Ziel 34 Euro bei 26,46 Euro, 23.12.2026",
+       "https://aktiencheck.de/artikel/zalando-aktie-prognose-ziel-34-euro-bei-2646-euro-warum-faellt-nur-zalando"
+      ]
+     ]
+    },
+    {
+     "n": "Siemens Healthineers",
+     "t": "DE000SHL1006 · Xetra",
+     "y": "SHL.DE",
+     "kurs": 46.15,
+     "ziel": 55,
+     "cur": "€",
+     "haus": "Jefferies (Julien Dormois); JPMorgan",
+     "rating": "Buy (bestätigt), 23.12.; JPMorgan Overweight, Ziel 57,40 €",
+     "these": "Jefferies sieht das Wachstum des Medizintechnikkonzerns auf solidem Kurs und die Gewinnprognose für 2026/27 als zu vorsichtig: Kostensenkungen und Wechselkurse könnten den Gewinn je Aktie über die Erwartung heben. Für das neue Geschäftsjahr plant der Konzern 4 bis 5 Prozent vergleichbares Umsatzwachstum.",
+     "jetzt": "Das Votum kam am letzten Handelstag vor Weihnachten, die Aktie stieg um 1,66 Prozent auf 46,03 Euro. Vom Kurs zum Studienzeitpunkt (46,15 Euro) sind es rund 19 Prozent bis zum Ziel. Nächster Anlass sind die Quartalszahlen am 4. Februar; als Gesundheitswert ergänzt die Aktie die zyklischeren Titel.",
+     "risiko": "Der Konzern selbst erwartet einen Gewinn je Aktie von 2,20 bis 2,40 Euro nach 2,42 Euro im Vorjahr. Siemens will ab Ende April 34,1 Prozent der Aktien an die eigenen Aktionäre verteilen, was Verkaufsdruck auslösen kann. UBS (46 Euro) und Deutsche Bank (43 Euro) sehen kein Potenzial.",
+     "q": [
+      [
+       "finanznachrichten.de (dpa-AFX): Jefferies stuft Siemens Healthineers auf 'Buy', 23.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70461666-jefferies-stuft-siemens-healthineers-auf-buy-322.htm"
+      ],
+      [
+       "finanzen.ch: Siemens Healthineers Buy (Jefferies), 23.12.2026",
+       "https://www.finanzen.ch/analyse/siemens-healthineers-buy-1125674"
+      ],
+      [
+       "aktiencheck.de: Siemens Healthineers Aktienanalyse, 24.12.2026",
+       "https://aktiencheck.de/artikel/siemens-healthineers-aktienanalyse-ubs-ziel-abspaltung-bewertung-24-12-2026"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-24",
    "titel": "Weihnachtsrally treibt den Dax über 26.300 Punkte, der Dow schließt über 50.000: drei Häuser heben Disney an, Stephens stuft Trex hoch, Erste Group dreht bei Broadcom, AXA und Merck KGaA mit bestätigten Kaufvoten",
@@ -1598,128 +1740,6 @@
       [
        "finanzen.ch: Heidelberg Materials Overweight von JP Morgan Chase & Co., 04.12.2026",
        "https://www.finanzen.ch/analyse/heidelberg-materials-overweight-1124543"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-11",
-   "titel": "Nach dem Zins-Schock: Analysten sehen Einstiegschancen bei Pharma, Baustoffen, Aluminium und Versorgern",
-   "markt": "Die Fed hat den Leitzins um 0,25 Prozentpunkte angehoben und zwei weitere Schritte für 2027 signalisiert; die US-Inflation lag im November bei 3,7 Prozent. Am Donnerstag fiel der Dow um 3,1 Prozent auf 49.149 Punkte, der S&P 500 um 2,9 Prozent und der Nasdaq 100 um 3,3 Prozent, belastet auch von KI-Zweifeln. Der DAX verlor 1,4 Prozent auf 25.605 Punkte, Brent kostete gut 90 Dollar, der Euro rutschte unter 1,08 Dollar. Die Stimmung ist nervös, mehrere Häuser nutzen die Korrektur aber für Hochstufungen.",
-   "picks": [
-    {
-     "n": "Pfizer",
-     "t": "US7170811035 · NYSE",
-     "y": "PFE",
-     "kurs": 28.37,
-     "ziel": 35,
-     "cur": "$",
-     "haus": "HSBC (Rajesh Kumar)",
-     "rating": "Buy (vorher Hold), 10.12.",
-     "these": "HSBC hebt Pfizer im Pharma-Ausblick für 2027 auf Buy und das Kursziel von 30 auf 35 Dollar; zuvor hatten bereits Scotiabank und Freedom Broker ihre Ziele angehoben.",
-     "jetzt": "Frische Hochstufung vom Donnerstag: Pfizer hielt sich am Tag des Ausverkaufs stabil, während der Gesundheitssektor 1,75 Prozent verlor. Bei einem Schlusskurs von 28,37 Dollar am Mittwoch liegt das Ziel rund 23 Prozent höher, dazu kommt eine hohe Dividende als defensiver Puffer.",
-     "risiko": "Auslaufende Patente und schwächeres Geschäft mit Covid-Produkten belasten das Wachstum; Preisdruck in den USA und Rückschläge in der Pipeline sind möglich.",
-     "q": [
-      [
-       "Benzinga: Pfizer Stock in Focus After Analyst Upgrade, 10.12.2026",
-       "https://www.benzinga.com/trading-ideas/movers/26/12/64050085/pfizer-stock-in-focus-after-analyst-upgrade-whats-happening"
-      ],
-      [
-       "Longbridge: This Pfizer Analyst Turns Bullish; Top 5 Upgrades, 10.12.2026",
-       "https://longbridge.com/en/news/308356481"
-      ]
-     ]
-    },
-    {
-     "n": "Fortune Brands Innovations",
-     "t": "US34964C1062 · NYSE",
-     "y": "FBIN",
-     "kurs": 47.99,
-     "ziel": 58,
-     "cur": "$",
-     "haus": "Barclays (Matthew Bouley)",
-     "rating": "Overweight (vorher Equal Weight), 10.12.",
-     "these": "Barclays sieht den Gewinndruck aus 2026 weitgehend verdaut und einen saubereren Ausblick für 2027: Der Verkauf des Terrassengeschäfts Fiberon, der Rückzug aus China und die Restrukturierung in EMEA nehmen Risiken heraus. Starke Marken wie Moen, Master Lock und Yale und eine Bruttomarge nahe 43 Prozent sprechen für mehr Wachstum als bei der Konkurrenz.",
-     "jetzt": "Frische Hochstufung vom Donnerstag mit einem Kurszielsprung von 40 auf 58 Dollar; Wells Fargo hatte sein Ziel schon am Mittwoch auf 55 Dollar erhöht. Zum Schlusskurs von 47,99 Dollar am Mittwoch liegt das Ziel rund 21 Prozent höher.",
-     "risiko": "Der Sanitär- und Bauzulieferer hängt am US-Wohnungsmarkt, und steigende Zinsen können Renovierungen und Neubau bremsen; der Umbau steht laut Barclays noch am Anfang.",
-     "q": [
-      [
-       "GuruFocus: FBIN Upgraded by Barclays to Overweight, Price Target Raised to $58, 10.12.2026",
-       "https://www.gurufocus.com/news/9249898/fbin-upgraded-by-barclays-to-overweight-price-target-raised-to-58"
-      ],
-      [
-       "Finexus: Barclays Upgrade Sparks FBIN Pre-Market Surge on De-Risked 2027 Outlook, 10.12.2026",
-       "https://api.finexus.net/api/news/earnings/135822/html"
-      ]
-     ]
-    },
-    {
-     "n": "Alcoa",
-     "t": "US0138721065 · NYSE",
-     "y": "AA",
-     "kurs": 36.45,
-     "ziel": 45,
-     "cur": "$",
-     "haus": "Morgan Stanley (Carlos De Alba)",
-     "rating": "Overweight (vorher Equal Weight), 10.12.",
-     "these": "Morgan Stanley sieht nach der scharfen Korrektur wegen der Sorgen um den Aluminiumpreis wieder Wert in Alcoa: Der Ausverkauf habe attraktive Einstiegspunkte mit klaren unternehmensspezifischen Katalysatoren geschaffen. Das Kursziel sinkt zwar von 50 auf 45 Dollar, die Einstufung steigt aber auf Overweight.",
-     "jetzt": "Hochstufung vom Donnerstag, zeitgleich mit Freeport-McMoRan, also eine Wette auf Metalle nach dem Rücksetzer. Zur Eröffnung am Donnerstag bei 36,45 Dollar lag das Ziel rund 23 Prozent höher; der Konsens liegt laut MarketBeat bei durchschnittlich 56 Dollar.",
-     "risiko": "Aluminium- und Tonerdepreise schwanken stark und reagieren auf Konjunktur und China; JPMorgan und Argus sind vorsichtiger gestimmt.",
-     "q": [
-      [
-       "TipRanks/The Fly: Alcoa upgraded to Overweight at Morgan Stanley after pullback, 10.12.2026",
-       "https://www.tipranks.com/news/the-fly/alcoa-upgraded-to-overweight-at-morgan-stanley-after-pullback-thefly-news"
-      ],
-      [
-       "MarketBeat: Alcoa (NYSE:AA) Upgraded at Morgan Stanley, 10.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-alcoa-nyse-aa-upgraded-at-morgan-stanley-2026-12-10/"
-      ]
-     ]
-    },
-    {
-     "n": "RWE",
-     "t": "DE0007037129 · Xetra",
-     "y": "RWE.DE",
-     "kurs": 59.7,
-     "ziel": 75.5,
-     "cur": "€",
-     "haus": "JPMorgan (Javier Garrido)",
-     "rating": "Overweight (bestätigt), Ziel 75,50 statt 68,50 €, 10.12.",
-     "these": "JPMorgan zählt RWE neben Centrica zu den Top-Favoriten unter den europäischen Versorgern für 2027. Das Potenzial sieht Garrido vor allem in Faktoren, die nicht vom Strompreis abhängen, etwa höheren Eigenkapitalrenditen bei Ökostromprojekten und höheren Kapazitätszahlungen.",
-     "jetzt": "Die Studie ist zwei Tage alt und kommt mitten im Zins-Schock: RWE schloss am Donnerstag in Stuttgart leicht im Plus bei 59,70 Euro, während der DAX 1,4 Prozent verlor. Bis zum neuen Ziel sind es rund 26 Prozent.",
-     "risiko": "Steigende Zinsen verteuern den kapitalintensiven Ausbau erneuerbarer Energien; politische Eingriffe in den Strommarkt und niedrigere Großhandelspreise sind weitere Risiken.",
-     "q": [
-      [
-       "onvista/dpa-AFX: JPMorgan hebt Ziel für RWE - Ein Top-Favorit für 2027, 10.12.2026",
-       "https://www.onvista.de/news/2026/12-10-analyse-flash-jpmorgan-hebt-ziel-fuer-rwe-ein-top-favorit-fuer-2027-0-10-26589927"
-      ],
-      [
-       "boerse.de: JPMorgan hebt Ziel für RWE - Ein Top-Favorit für 2027, 10.12.2026",
-       "https://boerse.de/nachrichten/JPMorgan-hebt-Ziel-fuer-RWE-Ein-Top-Favorit-fuer-2027/38763375"
-      ]
-     ]
-    },
-    {
-     "n": "Heidelberg Materials",
-     "t": "DE0006047004 · Xetra",
-     "y": "HEI.DE",
-     "kurs": 186.25,
-     "ziel": 225,
-     "cur": "€",
-     "haus": "Barclays (Celine Soo-Huynh)",
-     "rating": "Overweight (Wiederaufnahme), 08.12.",
-     "these": "Barclays ist für den Bau- und Baustoffsektor 2027 optimistisch und macht Heidelberg Materials zum Favoriten bei den schweren Baustoffen: eine Optimierungsstory mit zyklischer Würze, bei der Effizienzgewinne die Ergebnisse stützen.",
-     "jetzt": "Die Aktie liegt seit Jahresbeginn rund 16,5 Prozent im Minus und damit günstiger als viele Sektorwerte. Zum Kurs von 186,25 Euro am Mittwoch sind es bis zum Ziel von 225 Euro rund 21 Prozent.",
-     "risiko": "Die Entwicklung hängt an der Baukonjunktur, die steigende Zinsen bremsen können; hohe Energie- und CO2-Kosten belasten die Zementherstellung.",
-     "q": [
-      [
-       "onvista/dpa-AFX: Barclays nimmt Heidelberg Materials mit Overweight wieder auf, 09.12.2026",
-       "https://www.onvista.de/news/2026/12-09-analyse-flash-barclays-nimmt-heidelberg-materials-mit-overweight-wieder-auf-0-10-26589376"
-      ],
-      [
-       "Goldesel: Barclays nimmt Coverage mit Overweight und 225 Euro wieder auf, 09.12.2026",
-       "https://goldesel.de/aktien/news/heidelberg-materials-aktie-barclays-nimmt-coverage-mit-overweight-und-225-euro-wieder-auf"
       ]
      ]
     }
