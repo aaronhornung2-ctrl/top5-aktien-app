@@ -1,6 +1,148 @@
 {
- "updated": "2026-12-25T06:12:09.000Z",
+ "updated": "2026-12-26T06:11:37.000Z",
  "days": [
+  {
+   "d": "2026-12-26",
+   "titel": "Wochenrückblick zu Weihnachten: Erste Group stuft SpaceX hoch, Canaccord hebt Regeneron auf 1.290 Dollar, Barclays sieht 65 Prozent Luft bei Halliburton, SAP und Salzgitter mit frischen Kaufvoten",
+   "markt": "Die verkürzte Weihnachtswoche brachte deutliche Gewinne: Der Dax ging am Mittwoch nach fünf Gewinntagen in Folge mit 26.305,62 Punkten in die Pause, rund 3,3 Prozent über dem Schluss der Vorwoche und 7,5 Prozent im Plus seit Jahresbeginn. An der Wall Street schloss der S&P 500 am Donnerstag bei 7.430,93 Punkten und verbuchte die zweite Gewinnwoche nacheinander. Brent gab auf 88,22 Dollar nach, zehnjährige US-Anleihen rentieren bei 5,03 Prozent, und der Markt rechnet zu rund 85 Prozent mit einer weiteren Zinserhöhung der Fed im Januar. Gehandelt wird erst am Montag wieder; am Mittwoch folgt das Fed-Protokoll, Xetra schließt dann schon um 14 Uhr.",
+   "picks": [
+    {
+     "n": "SpaceX",
+     "t": "US84615Q1031 · Nasdaq",
+     "y": "SPCX",
+     "kurs": 155.15,
+     "ziel": 250,
+     "cur": "$",
+     "haus": "Deutsche Bank Research (Edison Yu); Erste Group (Stephan Lingnau); RBC",
+     "rating": "Buy (bestätigt), 23.12.; Erste Group Buy (vorher Hold), ohne Kursziel, 23.12.; RBC Outperform, Ziel 225 $, 23.12.",
+     "these": "Beim 16. Starship-Testflug wurde laut Deutscher Bank erstmals eine komplette Orbitalrakete unversehrt am Startplatz geborgen, das stärkt ihre Zuversicht für mehr Starts im kommenden Jahr. Im dritten Quartal stieg der Umsatz um 161 Prozent auf 14,58 Mrd. Dollar, der Gewinn je Aktie lag mit 0,35 Dollar über den erwarteten rund 0,14 Dollar. Die Erste Group hebt ihre Gewinnschätzung für 2027 auf 3,71 Dollar je Aktie an.",
+     "jetzt": "Eine Hochstufung und zwei bestätigte Kaufvoten am selben Tag, dazu hat Yorkville Ives das Ziel von 225 auf 250 Dollar angehoben. Vom Schlusskurs am Donnerstag (155,15 Dollar) sind es rund 61 Prozent bis zum Ziel der Deutschen Bank; die Aktie liegt knapp 27 Prozent unter ihrem höchsten Schlusskurs vom Juni.",
+     "risiko": "Die Investitionen lagen im dritten Quartal mit 19,59 Mrd. Dollar über dem Umsatz, und rund 37 Prozent des Quartalsgewinns stammten nicht aus dem laufenden Geschäft. Die Kursziele reichen von 70 bis 800 Dollar, die DZ Bank riet im Oktober zum Verkauf. Dies ist der spekulativste Wert der Liste.",
+     "q": [
+      [
+       "onvista/dpa-AFX: Deutsche Bank Research belässt SpaceX auf Buy, 23.12.2026",
+       "https://www.onvista.de/news/2026/12-23-analyse-flash-deutsche-bank-research-belaesst-spacex-auf-buy-ziel-250-dollar-0-10-26596504"
+      ],
+      [
+       "aktiencheck.de: SpaceX Aktie, Erste Group und Yorkville Ives verbreiten Optimismus",
+       "https://aktiencheck.de/artikel/spacex-aktie-erste-group-und-yorkville-ives-verbreiten-optimismus"
+      ],
+      [
+       "FinanceFeeds: SpaceX Stock $155, 25.12.2026",
+       "https://financefeeds.com/spacex-spcx-stock-155-friday-nvidia-gain-holds-bull-250-bear-147/"
+      ],
+      [
+       "Techi: SpaceX Q3 2026",
+       "https://www.techi.com/spacex-q3-2026-earnings-first-profit-ai-revenue/"
+      ]
+     ]
+    },
+    {
+     "n": "Regeneron Pharmaceuticals",
+     "t": "US75886F1075 · Nasdaq",
+     "y": "REGN",
+     "kurs": 1032.19,
+     "ziel": 1290,
+     "cur": "$",
+     "haus": "Canaccord Genuity (John Newman); BofA",
+     "rating": "Buy (bestätigt), Ziel 1.175 → 1.290 $, 23.12.; BofA Buy, Ziel 1.243 $",
+     "these": "Das Biotechunternehmen wächst wieder kräftig: Im dritten Quartal stieg der Umsatz um rund 36 Prozent auf 5,1 Mrd. Dollar, der bereinigte Gewinn je Aktie um 70 Prozent auf 20,07 Dollar (erwartet 16,51). Das Entzündungsmittel Dupixent, das Augenmittel Eylea HD und das Krebsmittel Libtayo erreichten jeweils Rekordumsätze.",
+     "jetzt": "Canaccord hebt das Ziel um knapp 10 Prozent an. Vom Schlusskurs am Dienstag (1.032,19 Dollar) sind es rund 25 Prozent bis zum Ziel. Mit gut dem 14-Fachen des erwarteten Gewinns ist die Aktie trotz des starken Laufs nicht übermäßig teuer, und als Gesundheitswert hängt sie wenig an der Konjunktur.",
+     "risiko": "Die Aktie steht nahe dem Jahreshoch (1.068 Dollar), das Durchschnittsziel laut MarketBeat liegt mit rund 946 Dollar unter dem Kurs. Das ältere Eylea verliert Umsatz an Nachahmer, ab 2031 laufen erste Dupixent-Patente aus, und Insider haben in drei Monaten Aktien für 59 Mio. Dollar verkauft.",
+     "q": [
+      [
+       "GuruFocus: REGN Maintained by Canaccord, PT Raised to $1,290, 23.12.2026",
+       "https://www.gurufocus.com/news/9269086/regn-maintained-by-canaccord-genuity-pt-raised-to-1290"
+      ],
+      [
+       "Defense World: Regeneron Price Target Raised at Canaccord, 24.12.2026",
+       "https://www.defenseworld.net/2026/12/24/regeneron-pharmaceuticals-nasdaqregn-stock-price-target-raised-at-canaccord-genuity-group.html"
+      ],
+      [
+       "The Motley Fool: Regeneron Reported Record Sales, 01.12.2026",
+       "https://www.fool.com/investing/2026/12/01/regeneron-reported-record-sales-for-dupixent-eylea-hd-and-libtayo-buy-sell-or-hold/"
+      ]
+     ]
+    },
+    {
+     "n": "Halliburton",
+     "t": "US4062161017 · NYSE",
+     "y": "HAL",
+     "kurs": 30.33,
+     "ziel": 50,
+     "cur": "$",
+     "haus": "Barclays (David Anderson); Jefferies",
+     "rating": "Overweight (bestätigt), Ziel 51 → 50 $, 23.12.; Jefferies Buy, Ziel 48 $, 18.12.",
+     "these": "Jefferies erwartet, dass der Ölfelddienstleister für 2027 ein mittleres einstelliges Umsatzplus und rund 2 Prozentpunkte mehr Marge in Aussicht stellt. Dazu kommen bessere Preise beim Fracking, eine Erholung im Nahen Osten und eine freie Cashflow-Rendite von rund 7 Prozent. Im dritten Quartal lagen Gewinn je Aktie (0,60 Dollar) und Umsatz (5,70 Mrd. Dollar) über den Erwartungen.",
+     "jetzt": "Die Aktie fiel Mitte Dezember auf ein Jahrestief. Vom Schlusskurs am Dienstag (30,33 Dollar) sind es rund 65 Prozent bis zum Barclays-Ziel, bis zum Durchschnittsziel laut MarketBeat (43,33 Dollar) gut 40 Prozent. Der nächste Anlass ist der Ausblick auf 2027 mit den Zahlen zum vierten Quartal.",
+     "risiko": "Barclays hat das Ziel leicht gesenkt und liegt weit über anderen Häusern: Goldman Sachs und UBS sind neutral und nennen nur 37 Dollar. Fällt der Ölpreis weiter, kürzen die Förderer ihre Aufträge; der Umsatz wuchs zuletzt nur um 1,8 Prozent.",
+     "q": [
+      [
+       "Benzinga: 10 Top Analyst Forecasts For Wednesday, 23.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64400975/disney-to-rally-over-21-here-are-10-top-analyst-forecasts-for-wednesday"
+      ],
+      [
+       "Investing.com: Jefferies reiterates Halliburton Buy ahead of 4Q26, 18.12.2026",
+       "https://www.investing.com/news/analyst-ratings/jefferies-reiterates-halliburton-stock-buy-rating-ahead-of-4q26-results-93CH-5095089"
+      ],
+      [
+       "Defense World: Halliburton Given $50 Price Target at Barclays, 24.12.2026",
+       "https://www.defenseworld.net/2026/12/24/halliburton-nysehal-given-new-50-00-price-target-at-barclays.html"
+      ]
+     ]
+    },
+    {
+     "n": "SAP",
+     "t": "DE0007164600 · Xetra",
+     "y": "SAP.DE",
+     "kurs": 188.88,
+     "ziel": 260,
+     "cur": "€",
+     "haus": "Jefferies (Charles Brennan); JPMorgan (Toby Ogg)",
+     "rating": "Buy (bestätigt), 21.12., Ziel 260 € vom 02.12.; JPMorgan Overweight, Ziel 275 €, 10.12.",
+     "these": "Jefferies setzt für 2027 auf die am schnellsten wachsenden Softwarekonzerne und nennt dabei ausdrücklich SAP. Das Haus sieht im kommenden Jahr einen Wendepunkt, weil das Wachstum zunehmend von KI-Agenten statt nur vom Umzug in die Cloud kommt. Im dritten Quartal stieg der Umsatz um 13 Prozent auf über 10 Mrd. Euro, der Cloudumsatz um 26 Prozent.",
+     "jetzt": "Europas Softwarewerte haben zum Jahresende gedreht, Anleger sind laut Jefferies aber noch vorsichtig positioniert. Vom Kurs bei Studienveröffentlichung (188,88 Euro) sind es rund 38 Prozent bis zum Jefferies-Ziel, das Durchschnittsziel liegt bei 245,50 Euro. Ende Januar folgen Jahreszahlen und der Ausblick auf das Cloudwachstum 2027.",
+     "risiko": "Im Januar 2026 verlor die Aktie nach einem schwachen Cloudausblick rund 15 Prozent, das kann sich wiederholen. UBS ist neutral (Ziel 215 Euro), die DZ Bank riet im Oktober zum Verkauf, und ein möglicher Stellenabbau würde zunächst Geld kosten.",
+     "q": [
+      [
+       "finanzen.net: SAP Buy (Jefferies), 21.12.2026",
+       "https://www.finanzen.net/analyse/sap_se_buy-jefferies__company_inc__1125628"
+      ],
+      [
+       "finanzen.net: SAP-Aktie, Jefferies setzt für 2027 auf den Wendepunkt, 21.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/europas-softwarerally-sap-aktie-zieht-an-jefferies-setzt-fuer-2027-auf-den-wendepunkt-bei-sap-und-bleibt-bei-buy-00-16127510"
+      ]
+     ]
+    },
+    {
+     "n": "Salzgitter",
+     "t": "DE0006202005 · Xetra",
+     "y": "SZG.DE",
+     "kurs": 50.6,
+     "ziel": 62,
+     "cur": "€",
+     "haus": "Jefferies (Cole Hathorn)",
+     "rating": "Buy (bestätigt), Ziel 66 → 62 €, 23.12.",
+     "these": "Der Stahlkonzern dürfte laut Jefferies von strengeren EU-Einfuhrquoten, höheren Stahlpreisen in Europa und ab 2027 von den deutschen Infrastrukturausgaben profitieren. Ende Oktober hat Salzgitter die Prognose für das bereinigte EBITDA 2026 von 725 bis 825 auf 800 bis 875 Mio. Euro angehoben.",
+     "jetzt": "Das Votum kam am letzten Handelstag vor Weihnachten. Vom Kurs zum Studienzeitpunkt (50,60 Euro) sind es rund 23 Prozent bis zum Ziel. Einfuhrquoten und Infrastrukturausgaben sind konkrete Treiber, die 2027 in den Zahlen sichtbar werden sollen.",
+     "risiko": "Jefferies hat das Ziel gesenkt, weil die Beteiligung am Kupferkonzern Aurubis weniger wert ist und weniger zum Gewinn beiträgt; sie lieferte nach neun Monaten 252 von 659 Mio. Euro EBITDA. Stahlwerte schwanken stark mit der Konjunktur. Mit ArcelorMittal steht seit gestern schon ein Stahlwert auf der Liste, beide zusammen erhöhen das Branchenrisiko.",
+     "q": [
+      [
+       "finanzen.net: Salzgitter Buy (Jefferies), 23.12.2026",
+       "https://www.finanzen.net/analyse/salzgitter_buy-jefferies__company_inc__1125675"
+      ],
+      [
+       "finanzen.net: Salzgitter-Aktie steigt, Jefferies senkt Kursziel, 23.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/neues-rating-salzgitter-aktie-fester-jefferies-senkt-kursziel-einstufung-weiter-buy-00-16131743"
+      ],
+      [
+       "boerse-express: Salzgitter erhöht Prognose, 03.11.2026",
+       "https://www.boerse-express.com/news/articles/salzgitter-ueberrascht-mit-starkem-q3-und-erhoeht-prognose-958703"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "d": "2026-12-25",
    "titel": "Wall Street geht mit Gewinnen in die Weihnachtspause: BofA hebt HEICO auf 430 Dollar, DA Davidson Akamai auf 150 Dollar, dazu Kaufvoten für ArcelorMittal, Zalando und Siemens Healthineers",
@@ -1630,116 +1772,6 @@
       [
        "aktiencheck.de: Ferrovial – Ibex-35-Gewinner des Tages, 11.12.2026",
        "https://aktiencheck.de/artikel/ferrovial-aktie-ibex-35-gewinner-des-tages-2026-12-11"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-12",
-   "titel": "Wochenrückblick: Airbnb doppelt hochgestuft, Cloudflare, BHP und Howmet mit frischen Kaufvoten, Heidelberg Materials als Baustoff-Favorit",
-   "markt": "Eine schwache Woche: Der Dax verlor rund 2,3 Prozent und schloss am Freitag 1,1 Prozent tiefer bei 25.315,60 Punkten, weit weg vom Rekord nahe 27.000 Punkten von Mitte November. Belastet haben Sorgen um die schuldenfinanzierten KI-Investitionen und die Erwartung weiterer Zinserhöhungen der Fed; kommende Woche dürfte auch die EZB straffen. Deutlich gefallene Ölpreise stützten dagegen Luftfahrt- und Reisewerte, und an der Wall Street stabilisierten sich die Kurse am Freitag über der 200-Tage-Linie.",
-   "picks": [
-    {
-     "n": "Airbnb",
-     "t": "US0090661010 · Nasdaq",
-     "y": "ABNB",
-     "kurs": 184.07,
-     "ziel": 225,
-     "cur": "$",
-     "haus": "JPMorgan (Doug Anmuth); Piper Sandler (Thomas Champion)",
-     "rating": "Overweight (vorher Neutral), 11.12.; Piper Sandler Overweight, Ziel 180 → 215 $",
-     "these": "Zwei Hochstufungen an einem Tag: JPMorgan hebt das Ziel von 202 auf 225 Dollar und hält die KI-Sorge für übertrieben, weil über 60 Prozent des Angebots exklusiv auf Airbnb zu finden sind und KI-Agenten diese Unterkünfte nur über die Plattform buchen können. Für 2027 erwartet die Bank rund 11 Prozent mehr Übernachtungen, Buchungen und Umsatz bei stabiler Ebitda-Marge von 36 Prozent.",
-     "jetzt": "Neue Treiber stehen vor der Tür: ein KI-Reiseassistent im ersten Halbjahr 2027, dynamische Preise für Gastgeber, Hotels und Erlebnisse sowie 'Jetzt buchen, später zahlen'. Vom Schlusskurs am Donnerstag (184,07 Dollar) sind es rund 22 Prozent bis zum JPMorgan-Ziel, und der Rückgang der Ölpreise hilft dem Reisesektor.",
-     "risiko": "Die Aktie ist 2026 schon stark gestiegen, die Bewertung ist das Hauptrisiko; Regulierung von Kurzzeitvermietungen und eine schwächere Reisenachfrage bei steigenden Zinsen können bremsen.",
-     "q": [
-      [
-       "aktiencheck.de: Airbnb – JPMorgan stuft auf Overweight hoch und hebt Kursziel auf 225 Dollar, 11.12.2026",
-       "https://aktiencheck.de/artikel/airbnb-aktie-jpmorgan-hochstufung-overweight-kursziel-225-dollar-2026-12-11"
-      ],
-      [
-       "Goldesel: Airbnb – JPMorgan und Piper heben auf Overweight hoch, 11.12.2026",
-       "https://goldesel.de/aktien/news/airbnb-a-aktie-jpmorgan-und-piper-heben-auf-overweight-hoch"
-      ]
-     ]
-    },
-    {
-     "n": "Cloudflare",
-     "t": "US18915M1071 · NYSE",
-     "y": "NET",
-     "kurs": null,
-     "ziel": 500,
-     "cur": "$",
-     "haus": "Jefferies",
-     "rating": "Buy (vorher Hold), Ziel 315 → 500 $, 11.12.",
-     "these": "Jefferies sieht Rückenwind durch die Plattform Workers und die KI-Angebote von Cloudflare, mögliche Aufwärtsrevisionen durch nutzungsabhängige Umsätze, einen neuen Vertriebschef mit besserer Vertriebsproduktivität und erste Erlöse aus 'Act IV'.",
-     "jetzt": "Die Hochstufung kam mitten in der KI-Skepsis der Woche: Laut Jefferies handelt die Aktie gemessen am wachstumsbereinigten Umsatzmultiple für 2028 mit 20 bis 40 Prozent Abschlag zu den großen Vergleichswerten. Die Aktie stieg vorbörslich um 4,4 Prozent; einen verlässlichen Kurs zum Studienzeitpunkt nennt die Quelle nicht.",
-     "risiko": "Hohe Bewertung und starke Schwankungen bei Wachstumswerten; anhaltende Zweifel an KI-Investitionen und steigende Zinsen können die Aktie hart treffen.",
-     "q": [
-      [
-       "GuruFocus: Cloudflare (NET) Upgraded to Buy by Jefferies, Price Target Raised to $500, 11.12.2026",
-       "https://www.gurufocus.com/news/9252433/cloudflare-net-upgraded-to-buy-by-jefferies-price-target-raised-to-500"
-      ]
-     ]
-    },
-    {
-     "n": "BHP Group (ADR)",
-     "t": "US0886061086 · NYSE",
-     "y": "BHP",
-     "kurs": 73.84,
-     "ziel": 90,
-     "cur": "$",
-     "haus": "Jefferies (Christopher LeFemina)",
-     "rating": "Buy (vorher Hold), 11.12.",
-     "these": "Jefferies hebt den weltgrößten Bergbaukonzern auf Buy mit Kursziel 90 Dollar für die US-Hinterlegungsscheine; die Ertragskraft aus Eisenerz und Kupfer sei im Kurs noch nicht voll eingepreist.",
-     "jetzt": "Frische Hochstufung vom Freitag: Rohstoffwerte waren zuletzt im Aufwind (Morgan Stanley stufte am Donnerstag schon Alcoa hoch). Vom Kurs von 73,84 Dollar sind es rund 22 Prozent bis zum Ziel, dazu kommt eine solide Dividende.",
-     "risiko": "Abhängig von Chinas Stahl- und Bauwirtschaft und damit vom Eisenerzpreis; ein stärkerer Dollar und eine Abkühlung der Weltwirtschaft können belasten.",
-     "q": [
-      [
-       "GuruFocus: BHP Upgraded to Buy by Jefferies, Price Target Set at $90, 11.12.2026",
-       "https://www.gurufocus.com/news/9252470/bhp-upgraded-to-buy-by-jefferies-price-target-set-at-90"
-      ]
-     ]
-    },
-    {
-     "n": "Howmet Aerospace",
-     "t": "US4432011082 · NYSE",
-     "y": "HWM",
-     "kurs": 234.27,
-     "ziel": 275,
-     "cur": "$",
-     "haus": "Wells Fargo (David Strauss)",
-     "rating": "Overweight (vorher Equal Weight), Ziel 255 → 275 $, 11.12.",
-     "these": "Der Zulieferer von Triebwerksteilen und Verbindungselementen profitiert von hoher Nachfrage nach Triebwerkskomponenten und dem Ersatzteil- und Wartungsgeschäft; Wells Fargo stuft auf Overweight hoch.",
-     "jetzt": "Sinkende Ölpreise entlasten die Airlines und stützen Flugzeugbestellungen und Wartung. Die Aktie war am Freitag mit plus 5,5 Prozent auf 234,27 Dollar Tagesgewinner im S&P 500; bis zum Ziel bleiben rund 17 Prozent.",
-     "risiko": "Abhängig von den Produktionsraten der Flugzeugbauer; nach dem starken Lauf ist die Bewertung hoch, und steigende Zinsen drücken auf hoch bewertete Aktien.",
-     "q": [
-      [
-       "aktiencheck.de: Howmet Aerospace – Wells Fargo steigt um, die Aktie hebt ab, 11.12.2026",
-       "https://aktiencheck.de/artikel/howmet-aerospace-aktie-sp-500-gewinner-des-tages-2026-12-11"
-      ]
-     ]
-    },
-    {
-     "n": "Heidelberg Materials",
-     "t": "DE0006047004 · Xetra",
-     "y": "HEI.DE",
-     "kurs": 186.25,
-     "ziel": 225,
-     "cur": "€",
-     "haus": "Barclays (Celine Soo-Huynh); JPMorgan (Elodie Rall)",
-     "rating": "Overweight (Wiederaufnahme), 08.12.; JPMorgan Overweight, Top-Favorit, Ziel 230 €, 03.12.",
-     "these": "Zwei große Häuser setzen in derselben Woche auf den Zementkonzern: JPMorgan macht ihn zum Top-Favoriten der europäischen Baustoffbranche für 2027, Barclays nimmt die Bewertung mit Overweight und Ziel 225 Euro wieder auf und sieht eine Optimierungsstory mit zyklischer Würze.",
-     "jetzt": "Die Aktie liegt seit Jahresbeginn rund 16,5 Prozent im Minus und ist damit günstiger als viele Sektorwerte. Zum Kurs von 186,25 Euro am Mittwoch sind es rund 21 Prozent bis zum Barclays-Ziel; Infrastrukturprogramme und Preisdisziplin stützen die Margen.",
-     "risiko": "Die Baukonjunktur leidet unter steigenden Zinsen (die EZB dürfte kommende Woche erhöhen); hohe Energie- und CO2-Kosten belasten die Zementherstellung.",
-     "q": [
-      [
-       "onvista/dpa-AFX: Barclays nimmt Heidelberg Materials mit Overweight wieder auf, 09.12.2026",
-       "https://www.onvista.de/news/2026/12-09-analyse-flash-barclays-nimmt-heidelberg-materials-mit-overweight-wieder-auf-0-10-26589376"
-      ],
-      [
-       "finanzen.ch: Heidelberg Materials Overweight von JP Morgan Chase & Co., 04.12.2026",
-       "https://www.finanzen.ch/analyse/heidelberg-materials-overweight-1124543"
       ]
      ]
     }
