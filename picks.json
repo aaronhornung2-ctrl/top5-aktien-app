@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-26T06:11:37.000Z",
+ "updated": "2026-12-27T06:12:29.000Z",
  "days": [
+  {
+   "d": "2026-12-27",
+   "titel": "Wochenrückblick am Sonntag: drei Häuser heben Carnival nach Rekordjahr an, Meta und Robinhood mit frischen Kaufvoten, DZ Bank und Goldman Sachs halten an MTU und Nemetschek fest",
+   "markt": "Die Börsen gehen mit Rückenwind in die letzten Handelstage des Jahres: Der Dax gewann in der verkürzten Weihnachtswoche 3,3 Prozent auf 26.305,62 Punkte, zum Rekord fehlen 2,65 Prozent. Der S&P 500 legte auf Wochensicht 1,8 Prozent auf 7.430,93 Punkte zu, der Dow Jones knapp 2 Prozent. Belasten können das neue US-Exportgesetz für Chips, neue Spannungen an der Straße von Hormus (Brent schloss bei 90,80 Dollar) und zehnjährige US-Renditen von 5,03 Prozent. Xetra öffnet am Montag wieder und schließt am Mittwoch schon um 14 Uhr, am Mittwochabend folgt das Fed-Protokoll; bei dünnen Umsätzen sind größere Ausschläge möglich.",
+   "picks": [
+    {
+     "n": "Carnival",
+     "t": "BMG2004J1036 · NYSE",
+     "kurs": 30.42,
+     "ziel": 38,
+     "cur": "$",
+     "haus": "Wells Fargo; TD Cowen (Tom Fitzgerald); Mizuho",
+     "rating": "Overweight (bestätigt), Ziel 34 → 38 $, 21.12.; TD Cowen Buy, Ziel 35 → 38 $; Mizuho Outperform, Ziel 38 → 42 $, 21.12.",
+     "these": "Der Kreuzfahrtkonzern hat das beste Jahr seiner Geschichte abgeschlossen: 27,7 Mrd. Dollar Umsatz und 3,1 Mrd. Dollar bereinigter Gewinn. Die Schulden sanken um 3,6 auf 23 Mrd. Dollar. Für 2027 erwartet das Management rund 2,50 Dollar bereinigten Gewinn je Aktie, knapp zwei Drittel der Plätze sind bereits gebucht, zu historisch hohen Preisen.",
+     "jetzt": "Drei Häuser haben ihre Ziele nach den Zahlen vom 18.12. angehoben. Vom zuletzt gemeldeten Eröffnungskurs (30,42 Dollar) sind es rund 25 Prozent bis zum Ziel von Wells Fargo und TD Cowen. Die Quartalsdividende steigt ab dem ersten Quartal um ein Drittel auf 0,20 Dollar.",
+     "risiko": "Treibstoff ist der größte Hebel: 10 Prozent höhere Kosten drücken den Jahresgewinn um rund 206 Mio. Dollar, und die Lage an der Straße von Hormus ist angespannt. Für das erste Quartal erwartet Carnival währungsbereinigt leicht sinkende Nettoerträge und nur 0,07 Dollar Gewinn je Aktie. Das Durchschnittsziel laut MarketBeat liegt mit 35,43 Dollar niedriger.",
+     "q": [
+      [
+       "Watch List News/MarketBeat: Carnival Price Target Raised to $38, 24.12.2026",
+       "https://www.watchlistnews.com/carnival-nyseccl-price-target-raised-to-38-00/11349924.html"
+      ],
+      [
+       "TipRanks: 3 Best Stocks to Buy Today, 25.12.2026",
+       "https://www.tipranks.com/news/article/3-best-stocks-to-buy-today-according-to-top-analysts-december-25"
+      ],
+      [
+       "PR Newswire: Carnival Corporation, Ergebnis 2026 und Ausblick 2027, 18.12.2026",
+       "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html"
+      ]
+     ],
+     "y": "CCL"
+    },
+    {
+     "n": "Meta Platforms",
+     "t": "US30303M1027 · Nasdaq",
+     "kurs": 732.11,
+     "ziel": 880,
+     "cur": "$",
+     "haus": "KeyBanc; Goldman Sachs; Monness (Brian White)",
+     "rating": "Overweight (bestätigt), Ziel 905 → 880 $, 22.12.; Goldman Sachs Buy, Ziel 885 $, 22.10.; Monness Buy, Ziel 875 $",
+     "these": "Das Werbegeschäft wächst kräftig: Im dritten Quartal stieg der Umsatz um 26 Prozent auf 64,60 Mrd. Dollar, für das vierte Quartal stellt Meta 73 bis 76 Mrd. Dollar in Aussicht. Die KI-Agenten der Marke Muse haben binnen sechs Wochen über 10 Millionen Menschen eingerichtet, und die Verluste der Sparte Reality Labs sollen 2027 auf rund 15 Mrd. Dollar sinken.",
+     "jetzt": "Barron's zählt Meta zu den Aktien für 2027, weil der Anteil der Kaufvoten in diesem Jahr gestiegen ist. Vom letzten Kurs (732,11 Dollar) sind es rund 20 Prozent bis zum KeyBanc-Ziel. Mit etwa dem 25-Fachen des Gewinns ist die Aktie für dieses Wachstum nicht extrem teuer.",
+     "risiko": "KeyBanc hat das Ziel leicht gesenkt. Die Investitionen stiegen im dritten Quartal um 85 Prozent auf 34,91 Mrd. Dollar, der freie Cashflow war mit 2,12 Mrd. Dollar negativ. Ein Vergleich mit US-Bundesstaaten kostete 9,89 Mrd. Dollar, weitere Verfahren stehen an, und nach rund 18 Prozent Plus in einem Monat sind Gewinnmitnahmen möglich.",
+     "q": [
+      [
+       "Defense World/MarketBeat: Meta Platforms Given New $880 Price Target at KeyCorp, 23.12.2026",
+       "https://www.defenseworld.net/2026/12/23/meta-platforms-nasdaqmeta-given-new-880-00-price-target-at-keycorp.html"
+      ],
+      [
+       "Yahoo Finance/24/7 Wall St.: Meta Is Up 18% in a Month, 22.12.2026",
+       "https://finance.yahoo.com/markets/stocks/articles/meta-18-month-55-buy-124602731.html"
+      ],
+      [
+       "Oninvest: Barron's picks the best stocks for 2027, 25.12.2026",
+       "https://en.oninvest.com/article/12-gifts-for-2027-barron-s-picks-the-best-stocks-based-on-wall-street-ratings"
+      ],
+      [
+       "Blockchain.News: Meta Shares hold above $730, 26.12.2026",
+       "https://blockchain.news/news/20261226-price-prediction-meta-shares-hold-above-730-as-analysts"
+      ]
+     ],
+     "y": "META"
+    },
+    {
+     "n": "Robinhood Markets",
+     "t": "US7707001027 · Nasdaq",
+     "kurs": 75.76,
+     "ziel": 102,
+     "cur": "$",
+     "haus": "Needham (John Todaro); Cantor Fitzgerald; Mizuho",
+     "rating": "Buy (bestätigt), Ziel 105 → 102 $, 24.12.; Cantor Overweight, Ziel 120 → 105 $, 21.12.; Mizuho Buy, Ziel 130 → 110 $",
+     "these": "Der Onlinebroker verdient an Aktien, Optionen, Krypto und Zinsen. Im dritten Quartal stieg der Umsatz um 11,5 Prozent auf 1,42 Mrd. Dollar, der Gewinn je Aktie lag mit 0,60 Dollar über den erwarteten 0,56 Dollar. Needham setzt auf eine günstige Krypto-Regulierung in den USA und das wachsende Produktangebot.",
+     "jetzt": "Die Aktie notiert rund 40 Prozent unter ihrem Jahreshoch (126,74 Dollar). Auch nach den Zielsenkungen sind es vom Schlusskurs am Mittwoch (75,76 Dollar) rund 35 Prozent bis zum Needham-Ziel. Verwaltungsrat Meyer Malka kaufte am 11.12. Aktien für knapp 15 Mio. Dollar zu 67,31 Dollar.",
+     "risiko": "Alle drei Häuser haben ihre Ziele gesenkt, weil Options- und Kryptohandel schwächer laufen; Needham erwartet im vierten Quartal nur noch 0,53 statt 0,59 Dollar Gewinn je Aktie. Der Kurs schwankt stark (Beta rund 2,6) und hängt am Bitcoin. Insgesamt haben Insider in drei Monaten Aktien für rund 60 Mio. Dollar verkauft. Dies ist der spekulativste Wert der Liste.",
+     "q": [
+      [
+       "Benzinga: What's Going On With Robinhood Markets Stock Thursday?, 24.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/reiteration/26/12/64435340/whats-going-on-with-robinhood-markets-stock-thursday-2"
+      ],
+      [
+       "Benzinga: Top Analyst Forecasts For Thursday, 24.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64431030/heico-to-rally-over-24-here-are-10-top-analyst-forecasts-for-thursday"
+      ],
+      [
+       "Defense World/MarketBeat: Robinhood Price Target Cut to $102, 25.12.2026",
+       "https://www.defenseworld.net/2026/12/25/robinhood-markets-nasdaqhood-price-target-cut-to-102-00-by-analysts-at-needham-company-llc.html"
+      ]
+     ],
+     "y": "HOOD"
+    },
+    {
+     "n": "MTU Aero Engines",
+     "t": "DE000A0D9PT0 · Xetra",
+     "kurs": 329.1,
+     "ziel": 450,
+     "cur": "€",
+     "haus": "DZ Bank; mwb research; Jefferies (Chloe Lemarie)",
+     "rating": "Kaufen (bestätigt), 21.12.; mwb research Buy, Ziel 530 €, 21.12.; Jefferies Buy, Ziel 420 €, 18.12.",
+     "these": "Der Triebwerksbauer sitzt auf einem Auftragsbestand von 29,8 Mrd. Euro und erwartet 2026 bis zu 9,7 Mrd. Euro Umsatz und 1,35 bis 1,45 Mrd. Euro bereinigtes EBIT. Mit rund dem 16-Fachen des für 2027 erwarteten Gewinns ist die Aktie niedriger bewertet als Wettbewerber.",
+     "jetzt": "Die Prüfung eines Gebots für den britischen Zulieferer Melrose drückte die Aktie am 18.12. um 8,8 Prozent, davon hat sie knapp die Hälfte aufgeholt. Vom Schlusskurs am Mittwoch (329,10 Euro) sind es rund 37 Prozent bis zum Ziel der DZ Bank. Bis zum 15. Januar muss MTU bieten oder verzichten; ein Verzicht würde die Sorge vor hohen Schulden beenden.",
+     "risiko": "Kommt das Gebot, rechnet die DZ Bank in ihrem Szenario mit rund 5 Mrd. Euro neuem Eigenkapital und über 6,2 Mrd. Euro zusätzlichen Schulden; auch Jefferies sähe den Kauf negativ. Die Analysten sind gespalten: Morgan Stanley (350 Euro) und UBS (335 Euro) raten ab, JPMorgan hat auf neutral abgestuft.",
+     "q": [
+      [
+       "aktiencheck.de: MTU Aktie, fast der halbe Melrose-Schock ist aufgeholt",
+       "https://aktiencheck.de/artikel/mtu-aktie-wochenbilanz"
+      ],
+      [
+       "Trading-Treff: DZ Bank spielt den Melrose-Kauf durch, 21.12.2026",
+       "https://trading-treff.de/aktien/mtu-aero-engines-aktie-dz-bank-spielt-den-melrose-kauf-durch"
+      ],
+      [
+       "finanznachrichten.de (dpa-AFX): Jefferies stuft MTU auf 'Buy', 18.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70428669-jefferies-stuft-mtu-aero-engines-ag-auf-buy-322.htm"
+      ],
+      [
+       "aktiencheck.de: MTU Aktie Prognose, 21.12.2026",
+       "https://aktiencheck.de/artikel/mtu-aktie-prognose-konsens-kursziel-407-euro-melrose-risiko-21-12-2026"
+      ]
+     ],
+     "y": "MTX.DE"
+    },
+    {
+     "n": "Nemetschek",
+     "t": "DE0006452907 · Xetra",
+     "kurs": 54.45,
+     "ziel": 80,
+     "cur": "€",
+     "haus": "Goldman Sachs (Mohammed Moawalla); Jefferies (Charles Brennan)",
+     "rating": "Buy (bestätigt), Ziel 90 → 80 €, 17.12.; Jefferies Buy, Ziel 79 → 70 €, 14.12., Votum bestätigt 21.12.",
+     "these": "Der Bausoftware-Spezialist steigerte den Umsatz im dritten Quartal um 26,6 Prozent auf 371,1 Mio. Euro, ohne Zukäufe und Währungseffekte um 12,5 Prozent. Jefferies sieht für europäische Softwarewerte 2027 verhaltenen Optimismus: stabiles Geschäft, günstige Bewertung und vorsichtig positionierte Anleger.",
+     "jetzt": "Europas Softwarewerte haben zum Jahresende gedreht, Nemetschek liegt 5,6 Prozent über dem Stand vom 11.12., aber noch rund 41 Prozent unter dem Jahresanfang. Vom Schlusskurs am Mittwoch (54,45 Euro) sind es rund 47 Prozent bis zum Goldman-Ziel und rund 29 Prozent bis zum Jefferies-Ziel. Nächster Anlass sind die Eckdaten zum vierten Quartal Anfang Februar.",
+     "risiko": "Beide Häuser haben ihre Ziele im Dezember gesenkt, Goldman wegen Währungseffekten und etwas geringerer Profitabilität. JPMorgan rät zum Verkauf (Underweight, Ziel 50 Euro) und kritisiert die langsamere Umstellung auf Abos. Anleger fürchten, dass KI-Werkzeuge klassische Planungssoftware verdrängen.",
+     "q": [
+      [
+       "finanznachrichten.de (dpa-AFX): Goldman Sachs stuft Nemetschek auf 'Buy', 18.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70424940-goldman-sachs-stuft-nemetschek-ag-auf-buy-322.htm"
+      ],
+      [
+       "finanzen.net: Nemetschek Buy (Jefferies), 21.12.2026",
+       "https://www.finanzen.net/analyse/nemetschek_se_buy-jefferies__company_inc__1125627"
+      ],
+      [
+       "aktiencheck.de: Nemetschek Aktie, 30 Euro trennen die Kursziele, 23.12.2026",
+       "https://aktiencheck.de/artikel/warum-steigt-nemetschek-aktie-heute-23-dezember-2026"
+      ]
+     ],
+     "y": "NEM.DE"
+    }
+   ]
+  },
   {
    "d": "2026-12-26",
    "titel": "Wochenrückblick zu Weihnachten: Erste Group stuft SpaceX hoch, Canaccord hebt Regeneron auf 1.290 Dollar, Barclays sieht 65 Prozent Luft bei Halliburton, SAP und Salzgitter mit frischen Kaufvoten",
@@ -1658,120 +1808,6 @@
       [
        "Goldesel: RWE – Jefferies hebt Kursziel um 6 Euro auf 81 Euro, 14.12.2026",
        "https://goldesel.de/aktien/news/rwe-aktie-jefferies-hebt-kursziel-um-6-euro-auf-81-euro-an"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-13",
-   "titel": "Wochenrückblick: Roblox dreifach hochgestuft, AppLovin, Baker Hughes, Commerzbank und Ferrovial mit frischen Kaufvoten nach dem Zins-Schock",
-   "markt": "Eine nervöse Woche: Die Fed hat die Zinsen erhöht, die US-Indizes verloren am Donnerstag rund 3 Prozent, und der Dax schloss am Freitag 1,13 Prozent tiefer bei 25.315,60 Punkten, während der MDax knapp über 30.000 Punkte hielt. Brent fiel um rund 5 Prozent auf etwa 85,50 Dollar und damit zeitweise erstmals seit August unter 85 Dollar. In der neuen Woche steht am 17. Dezember die EZB an, für die Commerzbank und Helaba eine Zinserhöhung erwarten (Einlagensatz von 2,50 auf 2,75 Prozent); Zinsangst, Sorgen um die KI-Finanzierung und der US-Haushaltsstreit prägen die Stimmung.",
-   "picks": [
-    {
-     "n": "Roblox",
-     "t": "US7707001027 · NYSE",
-     "y": "RBLX",
-     "kurs": 69.66,
-     "ziel": 80,
-     "cur": "$",
-     "haus": "JPMorgan (Bryan Smilek); Piper Sandler; BofA",
-     "rating": "Overweight (vorher Neutral), 11.12.; Piper Sandler Overweight, Ziel 52 → 86 $; BofA Buy seit 07.12.",
-     "these": "Drei große Häuser sind binnen einer Woche umgeschwenkt: JPMorgan hebt das Ziel von 46 auf 80 Dollar, Piper Sandler von 52 auf 86 Dollar, BofA hatte am 7.12. schon auf Buy (Ziel 80 Dollar) gedreht. Piper rechnet für 2027 mit rund 16 Prozent mehr Bookings statt der vom Markt erwarteten 12 Prozent, weil Roblox das virale Jahr 2025 und die Belastung durch die Altersverifizierung hinter sich lässt.",
-     "jetzt": "Die neuen Argumente kamen erst am Freitag (11.12.); vom Schlusskurs am Donnerstag (69,66 Dollar) sind es rund 15 Prozent bis zum JPMorgan- und BofA-Ziel und gut 23 Prozent bis zum Piper-Ziel. Die Bewertung liegt mit rund 7-fachem Umsatz noch unter dem Fünfjahresschnitt von 7,4.",
-     "risiko": "Die Bookings fielen im dritten Quartal um 12 Prozent, Bernstein hat am 7.12. auf Neutral abgestuft, und die These steht und fällt mit dem Ausblick im Februar.",
-     "q": [
-      [
-       "tikr: Roblox rises 3% as Piper Sandler and JPMorgan upgrade on 2027 bookings rebound, 11.12.2026",
-       "https://www.tikr.com/blog/roblox-rises-3-as-piper-sandler-and-jpmorgan-upgrade-on-2027-bookings-rebound"
-      ],
-      [
-       "Goldesel: Roblox – JPMorgan und Piper Sandler heben Kursziele auf 80 und 86 Dollar, 11.12.2026",
-       "https://goldesel.de/aktien/news/roblox-aktie-jpmorgan-und-piper-sandler-heben-kursziele-auf-80-und-86-dollar"
-      ]
-     ]
-    },
-    {
-     "n": "AppLovin",
-     "t": "US03831W1080 · Nasdaq",
-     "y": "APP",
-     "kurs": null,
-     "ziel": 525,
-     "cur": "$",
-     "haus": "JPMorgan; Wedbush (Alicia Reese)",
-     "rating": "Overweight (vorher Neutral), Ziel 400 → 525 $, 11.12.; Wedbush Outperform, Best Ideas, Ziel 600 $",
-     "these": "JPMorgan erwartet, dass die neue Generation der AXON-Werbemodelle (seit August/September mit Sprachmodell-Architektur) Ergebnisse über dem Konsens liefert. Dazu wächst das Consumer-Geschäft außerhalb der Spiele dreistellig; Wedbush, Jefferies (500 Dollar), Susquehanna (550 Dollar) und Needham (475 Dollar) sind ebenfalls positiv.",
-     "jetzt": "Die Aktie liegt 2026 trotz der Erholung seit den Q3-Zahlen noch rund 35 Prozent im Minus; die Hochstufung kam zwei Tage nach einem Leerverkäufer-Bericht und ist damit eine klare Gegenstimme. Wedbush sah bis zu seinem Ziel zuletzt rund 37 Prozent Luft.",
-     "risiko": "Der Leerverkäufer-Bericht vom 9.12. stellt das E-Commerce-Wachstum infrage, der Ausblick für Q4 (8 bis 10 Prozent Umsatzplus) ist verhalten, und gegen Meta und Alphabet ist das Nicht-Gaming-Geschäft noch klein; die Aktie schwankt sehr stark.",
-     "q": [
-      [
-       "Blockonomi: AppLovin stock is down 35% this year – why is JPMorgan upgrading it now?, 11.12.2026",
-       "https://blockonomi.com/applovin-app-stock-is-down-35-this-year-why-is-jpmorgan-upgrading-it-now/"
-      ],
-      [
-       "Trading-Treff: AppLovin – JPMorgan dreht auf Overweight, 11.12.2026",
-       "https://trading-treff.de/trading/applovin-aktie-jpmorgan-dreht-auf-overweight"
-      ]
-     ]
-    },
-    {
-     "n": "Baker Hughes",
-     "t": "US05722G1004 · Nasdaq",
-     "y": "BKR",
-     "kurs": 46.72,
-     "ziel": 64,
-     "cur": "$",
-     "haus": "UBS",
-     "rating": "Buy (Hochstufung), Ziel 69 → 64 $, 11.12.",
-     "these": "UBS hält das Auftragsziel von über 50 Milliarden Dollar für zu vorsichtig und rechnet mit rund 54,5 Milliarden; Gasturbinen für Kraftwerke und LNG-Projekte könnten mindestens weitere 10 Milliarden bringen. Der Kurs preist laut UBS nur ein Ebitda 2028 von 5,6 bis 5,85 Milliarden Dollar ein, die Bank erwartet 6,76 Milliarden.",
-     "jetzt": "Die Aktie notiert mit 46,72 Dollar nahe dem 52-Wochen-Tief und rund 30 Prozent unter dem Jahreshoch; bis zum UBS-Ziel sind es rund 37 Prozent. Laut UBS preist der Kurs ein deutlich zu niedriges Ergebnis ein.",
-     "risiko": "Schwächere Ölfeldaktivität bei fallenden Ölpreisen, Verschuldung und Integrationskosten nach der Chart-Industries-Übernahme, deren erste Margenprognose enttäuschte.",
-     "q": [
-      [
-       "aktiencheck.de: Baker Hughes – UBS sieht Luft nach oben, 11.12.2026",
-       "https://aktiencheck.de/artikel/baker-hughes-aktie-ubs-sieht-luft-nach-oben"
-      ],
-      [
-       "ad-hoc-news: Baker Hughes-Aktie – UBS hebt Einstufung auf Buy an, 11.12.2026",
-       "https://www.ad-hoc-news.de/boerse/news/corporate-news/baker-hughes-aktie-ubs-hebt-einstufung-auf-buy-an/70666341"
-      ]
-     ]
-    },
-    {
-     "n": "Commerzbank",
-     "t": "DE000CBK1001 · Xetra",
-     "y": "CBK.DE",
-     "kurs": 31.16,
-     "ziel": 45.6,
-     "cur": "€",
-     "haus": "KBW (Keefe, Bruyette & Woods)",
-     "rating": "Outperform (vorher Market Perform), Ziel 45,60 € bestätigt, 11.12.",
-     "these": "KBW stuft auf Basis des laufenden Geschäfts hoch: Der Gewinn je Aktie stieg im dritten Quartal auf 0,78 Euro nach 0,52 Euro im Vorjahr. Mögliche Vorteile eines Zusammenschlusses mit der HypoVereinsbank sind im Kursziel noch gar nicht enthalten.",
-     "jetzt": "KBW hält die Kursschwäche seit Mitte November für weitgehend vorübergehend; mit 31,16 Euro liegt die Aktie rund 46 Prozent unter dem Kursziel. Weiter steigende Leitzinsen (EZB am 17.12.) stützen die Zinsmarge der Banken.",
-     "risiko": "Unsicherheit um die Übernahmepläne von UniCredit, eine schwächere deutsche Konjunktur mit höheren Kreditausfällen und die allgemein angespannte Marktstimmung.",
-     "q": [
-      [
-       "Börse Express: Commerzbank – KBW dreht auf Outperform, 11.12.2026",
-       "https://www.boerse-express.com/news/articles/commerzbank-aktie-kbw-dreht-auf-outperform-970920"
-      ]
-     ]
-    },
-    {
-     "n": "Ferrovial",
-     "t": "NL0015001FS8 · Madrid / Nasdaq",
-     "y": "FER.MC",
-     "kurs": 56.72,
-     "ziel": 66,
-     "cur": "€",
-     "haus": "BNP Paribas",
-     "rating": "Übergewichten (Hochstufung), Ziel 60 → 66 €, 11.12.",
-     "these": "BNP Paribas hebt den Infrastrukturkonzern hoch und das Ziel auf 66 Euro an. Ferrovial verdient sein Geld vor allem mit nordamerikanischen Mautstraßen und Flughafenbeteiligungen, die langfristige Konzessionseinnahmen liefern und in einer unruhigen Börsenphase als defensiver Baustein gelten.",
-     "jetzt": "Die Aktie war am Freitag einer der Gewinner im Ibex 35 und schloss bei 56,72 Euro; bis zum neuen Ziel sind es rund 16 Prozent. Die genaue Begründung von BNP lag nicht im Wortlaut vor, die Hochstufung wurde über spanische Finanzmedien bekannt.",
-     "risiko": "Die Bewertung ist im Branchenvergleich nicht günstig, ein schwächerer Dollar drückt die in Euro umgerechneten Gewinne, und das Baugeschäft hat niedrige Margen.",
-     "q": [
-      [
-       "aktiencheck.de: Ferrovial – Ibex-35-Gewinner des Tages, 11.12.2026",
-       "https://aktiencheck.de/artikel/ferrovial-aktie-ibex-35-gewinner-des-tages-2026-12-11"
       ]
      ]
     }
