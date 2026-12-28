@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-27T06:12:29.000Z",
+ "updated": "2026-12-28T06:11:30.000Z",
  "days": [
+  {
+   "d": "2026-12-28",
+   "titel": "Letzte Börsenwoche 2026: JPMorgan setzt für 2027 auf Alphabet und Argan, Goldman Sachs zählt Argan ebenfalls zu den Favoriten, dazu Kaufvoten für ASML, Rheinmetall und Mercedes-Benz mit großem Abstand zum Kursziel",
+   "markt": "Xetra öffnet heute nach der Weihnachtspause wieder, die letzte Börsenwoche des Jahres dauert nur zweieinhalb Tage. Der Dax ging mit 26.305,62 Punkten in die Feiertage, bis zum Rekord knapp über 27.000 Punkten ist es nicht mehr weit. Die Vorgaben sind gedämpft: Der S&P 500 schloss am Donnerstag 0,71 Prozent höher bei 7.430,93 Punkten, heute früh geben aber der Nikkei (minus 0,4 Prozent), Hongkong (minus 0,9 Prozent) und die US-Futures nach. US-Präsident Trump will das Chip-Exportgesetz weder unterschreiben noch stoppen, es wird damit voraussichtlich zum 1. Januar Gesetz; China droht mit Gegenmaßnahmen. Brent kostet rund 91 Dollar, zehnjährige US-Anleihen rentieren bei 5,03 Prozent.",
+   "picks": [
+    {
+     "n": "Alphabet",
+     "t": "US02079K3059 · Nasdaq",
+     "kurs": 291.72,
+     "ziel": 375,
+     "cur": "$",
+     "haus": "JPMorgan (Doug Anmuth); Yorkville Ives",
+     "rating": "Overweight, Top-Pick für 2027 (Bericht vom 22.12.); Yorkville Ives Outperform, Ziel 400 $, 24.12.",
+     "these": "JPMorgan setzt auf die weltweite Einführung des Gemini-Agenten, der aus dem Chatbot einen dauerhaften Helfer macht, auf das Cloudgeschäft und den Verkauf eigener KI-Chips (TPU). Im dritten Quartal stieg der Umsatz um rund 25 Prozent auf 127,6 Mrd. Dollar, der Cloudumsatz um 103 Prozent auf 30,7 Mrd. Dollar. Der Auftragsbestand der Cloud liegt bei 561 Mrd. Dollar.",
+     "jetzt": "Ein Top-Pick und ein bestätigtes Kaufvotum aus der Weihnachtswoche treffen auf einen Kurs knapp 29 Prozent unter dem Jahreshoch (408,61 Dollar). Vom Kurs am Donnerstag (291,72 Dollar) sind es rund 29 Prozent bis zum JPMorgan-Ziel, das Durchschnittsziel laut MarketBeat liegt mit rund 410 Dollar höher. Das Kurs-Gewinn-Verhältnis beträgt laut MarketBeat gut 15.",
+     "risiko": "Der Gewinn je Aktie lag im dritten Quartal mit 2,12 Dollar klar unter den erwarteten 3,02 Dollar. Die Investitionen steigen 2026 auf 195 bis 205 Mrd. Dollar, der freie Cashflow war mit 9,1 Mrd. Dollar negativ. DA Davidson ist neutral (Ziel 300 Dollar), und eine Sammelklage von Anlegern läuft.",
+     "q": [
+      [
+       "Yahoo Finance/TipRanks: JPMorgan's Top Picks for 2027, 22.12.2026",
+       "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html"
+      ],
+      [
+       "MarketBeat: Alphabet Given a $400 Price Target by Yorkville Ives, 24.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-alphabet-nasdaq-googl-given-a-40000-price-target-by-yorkville-ives-analysts-2026-12-24/"
+      ],
+      [
+       "The Motley Fool: 1 Analyst Thinks Alphabet Has 27% Upside, 21.12.2026",
+       "https://www.fool.com/investing/2026/12/21/alphabet-shares-down-16-2026-analyst-thinks-stock-has-upside-time-to-buy/"
+      ]
+     ],
+     "y": "GOOGL"
+    },
+    {
+     "n": "Argan",
+     "t": "US04010E1091 · NYSE",
+     "kurs": 380.25,
+     "ziel": 720,
+     "cur": "$",
+     "haus": "JPMorgan (Michael Fairbanks); Goldman Sachs (Neil Mehta)",
+     "rating": "Overweight, Top-Pick für 2027 (Bericht vom 22.12.), Ziel Anfang Dezember 700 → 720 $; Goldman Sachs Buy, Favorit für 2027 (Bericht vom 26.12.)",
+     "these": "Argan baut Gaskraftwerke und profitiert vom steigenden Strombedarf der Rechenzentren und vom Ausbau der US-Stromnetze. Im letzten Quartal stieg der Umsatz um 64 Prozent auf den Rekord von 412,9 Mio. Dollar, der Gewinn je Aktie lag mit 4,35 Dollar weit über den erwarteten 3,16 Dollar. Dazu kommen 1,18 Mrd. Dollar an liquiden Mitteln und Geldanlagen und keine Schulden.",
+     "jetzt": "Zwei große Häuser nennen die Aktie binnen weniger Tage als Favorit für 2027. JPMorgan führt den Kursrückgang auf die Stimmung bei KI-Infrastruktur zurück, nicht auf das Unternehmen; Goldman hält die Angst vor einem Baustopp für übertrieben. Vom Kurs im Bericht vom 22.12. (380,25 Dollar) sind es rund 89 Prozent bis zum JPMorgan-Ziel, neue Kraftwerksaufträge wären der nächste Anlass.",
+     "risiko": "Dies ist der spekulativste Wert der Liste: Die Aktie hat sich seit dem Hoch von Ende Juni mehr als halbiert. Der Auftragsbestand schrumpft (2,2 Mrd. Dollar), große neue Aufträge fehlten zuletzt. JPMorgan liegt weit über anderen: Das Durchschnittsziel laut MarketBeat betrug Anfang Dezember rund 530 Dollar, Piper Sandler nennt nur 281 Dollar.",
+     "q": [
+      [
+       "Yahoo Finance/TipRanks: JPMorgan's Top Picks for 2027, 22.12.2026",
+       "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html"
+      ],
+      [
+       "Stocktwits: Goldman Sachs' Top Picks For 2027, 28.12.2026",
+       "https://stocktwits.com/news-articles/markets/equity/fslr-clf-agx-ccl-sphr-stocks-among-goldman-sachs-top-picks-for-2027/cNdM9yvRa9c"
+      ],
+      [
+       "Daily Political/MarketBeat: Argan Price Target Raised to $720, 06.12.2026",
+       "https://www.dailypolitical.com/2026/12/06/argan-nyseagx-price-target-raised-to-720-00.html"
+      ]
+     ],
+     "y": "AGX"
+    },
+    {
+     "n": "ASML",
+     "t": "NL0010273215 · Euronext Amsterdam",
+     "kurs": 1271.8,
+     "ziel": 1899,
+     "cur": "€",
+     "haus": "New Street Research (Pierre Ferragu); JPMorgan (Sandeep Deshpande); BofA (Didier Scemama)",
+     "rating": "Buy (vorher Neutral), 07.12.; JPMorgan Overweight, Ziel 2.100 €, 30.11.; BofA Buy, Ziel 2.507 → 2.039 €, 14.12.",
+     "these": "ASML baut die Belichtungsmaschinen, ohne die keine modernen Chips entstehen. New Street erwartet bis 2029 einen wachsenden Markt für Chipfabrik-Ausrüstung. Für 2026 stellt der Konzern 44 bis 45 Mrd. Euro Umsatz in Aussicht, Analysten rechnen für 2027 im Schnitt mit gut 57 Mrd. Euro.",
+     "jetzt": "Mit Trumps Entscheidung vom Wochenende, das Chip-Exportgesetz ohne Unterschrift in Kraft treten zu lassen, endet eine lange Hängepartie. JPMorgan sieht im schlimmsten Fall bis zu 10 Prozent weniger Umsatz im Jahr 2028 und hält das für mehr als eingepreist. Vom Schlusskurs am 24.12. (1.271,80 Euro) sind es rund 49 Prozent bis zum Ziel von New Street. Nächster Anlass sind die Zahlen um den 27. Januar.",
+     "risiko": "Die Kaufvoten stammen aus der Zeit vor dem Kongressbeschluss. China steht für rund 20 Prozent des Umsatzes 2026, und das Gesetz könnte auch die Wartung der dortigen Maschinen erschweren. China droht mit Gegenmaßnahmen, Asiens Chipwerte geben heute nach. BofA und Deutsche Bank (1.750 Euro) haben ihre Ziele im Dezember deutlich gesenkt.",
+     "q": [
+      [
+       "finanzen.at/dpa-AFX: Trump will Chipgesetz weder unterzeichnen noch stoppen, 28.12.2026",
+       "https://www.finanzen.at/nachrichten/aktien/roundup-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen-1036853630"
+      ],
+      [
+       "aktiencheck.de: ASML Aktie, Wochenbilanz, 26.12.2026",
+       "https://aktiencheck.de/artikel/asml-aktie-wochenbilanz-26-12-2026"
+      ],
+      [
+       "aktiencheck.de: ASML, Konzern will das US-Chipgesetz entschärfen, 24.12.2026",
+       "https://aktiencheck.de/artikel/warum-steigt-asml-aktie-heute-24-dezember-2026"
+      ],
+      [
+       "aktiencheck.de: ASML Prognose, New Street hebt auf Kaufen, 09.12.2026",
+       "https://aktiencheck.de/artikel/asml-aktie-prognose-new-street-hebt-auf-kaufen-deutsche-bank-kappt-das-ziel-auf"
+      ]
+     ],
+     "y": "ASML.AS"
+    },
+    {
+     "n": "Rheinmetall",
+     "t": "DE0007030009 · Xetra",
+     "kurs": 824.3,
+     "ziel": 1350,
+     "cur": "€",
+     "haus": "Deutsche Bank Research (Christoph Laskawi); UBS; Jefferies",
+     "rating": "Buy (bestätigt), 08.12.; Jefferies Buy, Ziel 1.100 €, 27.11.; UBS Buy, Ziel 1.050 €, 30.11.",
+     "these": "Der Auftragsbestand ist binnen eines Jahres von 56,7 auf 78,0 Mrd. Euro gestiegen, der Umsatz wuchs in den ersten neun Monaten um 38 Prozent. Die Deutsche Bank hält das Wachstum für unterbewertet. Für die Bundeswehr sind im Verteidigungsetat 2027 139,4 Mrd. Euro vorgesehen.",
+     "jetzt": "Die Aktie war am Mittwoch mit plus 3,6 Prozent stärkster Dax-Wert, liegt aber noch mehr als die Hälfte unter dem Januar-Hoch von 1.966 Euro. Heute früh wurde bekannt, dass die Bundesregierung 2026 Rüstungsexporte für den Rekordwert von 20,71 Mrd. Euro genehmigt hat. Vom Schlusskurs (824,30 Euro) sind es rund 64 Prozent bis zum Ziel der Deutschen Bank und rund 38 Prozent bis zum Durchschnittsziel (1.134 Euro).",
+     "risiko": "Friedenssignale treffen Rüstungsaktien direkt: Für die Zeit um den Jahreswechsel sind weitere Waffenruhen in der Ukraine angekündigt. Rheinmetall hat die Prognose 2026 zweimal gesenkt (jetzt rund 13,2 Mrd. Euro Umsatz), der operative Mittelabfluss lag nach neun Monaten bei 1,7 Mrd. Euro. JPMorgan (930 Euro) und Berenberg (900 Euro) raten nur zum Halten.",
+     "q": [
+      [
+       "aktiencheck.de: Rheinmetall-Aktie, von 1.966 auf 824 Euro, 24.12.2026",
+       "https://aktiencheck.de/artikel/rheinmetall-aktie-von-1966-auf-824-euro-frieden-oder-78-milliarden-auftragsbuch"
+      ],
+      [
+       "finanznachrichten.de (dpa-AFX): Deutsche Bank Research stuft Rheinmetall auf 'Buy', 08.12.2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-12/70330931-deutsche-bank-research-stuft-rheinmetall-ag-auf-buy-322.htm"
+      ],
+      [
+       "finanzen.net/dpa-AFX: Deutsche Rüstungsexporte erreichen Rekordwert, 28.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/deutsche-ruestungsexporte-erreichen-rekordwert-16134401"
+      ],
+      [
+       "aktiencheck.de: Rheinmetall Aktie Prognose 2027, 14.12.2026",
+       "https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-2027"
+      ]
+     ],
+     "y": "RHM.DE"
+    },
+    {
+     "n": "Mercedes-Benz Group",
+     "t": "DE0007100000 · Xetra",
+     "kurs": 39.78,
+     "ziel": 65,
+     "cur": "€",
+     "haus": "Deutsche Bank Research; JPMorgan; Morgan Stanley",
+     "rating": "Buy (bestätigt), 09.12.; JPMorgan Overweight, Ziel 70 → 50 €, 24.11.; Morgan Stanley Overweight, Ziel 59 → 46 €, 04.12.",
+     "these": "Die Aktie ist mit rund dem 8-Fachen des erwarteten Gewinns niedrig bewertet. Das Industriegeschäft verfügt über 31 Mrd. Euro Nettoliquidität, dazu läuft ein Aktienrückkauf von bis zu 1 Mrd. Euro. Bei den EU-Neuzulassungen wuchs Mercedes im November um 9,5 Prozent und damit schneller als der Markt (7,8 Prozent).",
+     "jetzt": "EU und Großbritannien haben die drohenden Zölle von 10 Prozent auf E-Autos abgewendet, die erleichterten Regeln gelten bis Ende 2029. Die Aktie stieg in der Weihnachtswoche um 7,9 Prozent und eroberte die 50-Tage-Linie zurück. Vom Schlusskurs am Mittwoch (39,78 Euro) sind es rund 63 Prozent bis zum Ziel der Deutschen Bank und rund 26 Prozent bis zum JPMorgan-Ziel. Am 18. Februar folgen Jahreszahlen und Dividendenvorschlag.",
+     "risiko": "Das Ziel der Deutschen Bank ist ein Ausreißer, das Durchschnittsziel liegt nur bei rund 44,50 Euro, und Bernstein rät mit 30 Euro zum Verkauf. Der Absatz in China brach im dritten Quartal um 31 Prozent ein, die Pkw-Marge fiel auf 2,5 Prozent. Die Prognose wurde im Oktober gesenkt, eine niedrigere Dividende ist wahrscheinlich.",
+     "q": [
+      [
+       "aktiencheck.de: Mercedes Aktie, drei Plustage knacken die 50-Tage-Linie, 26.12.2026",
+       "https://aktiencheck.de/artikel/mercedes-benz-aktie-wochenbilanz"
+      ],
+      [
+       "aktiencheck.de: Mercedes-Benz Aktienanalyse, 23.12.2026",
+       "https://aktiencheck.de/artikel/mercedes-benz-aktienanalyse-dividendenrendite-china-absatz-bewertung-23-12-2026"
+      ],
+      [
+       "finanzen.net: Mercedes-Benz Buy (Deutsche Bank), 09.12.2026",
+       "https://www.finanzen.net/analyse/mercedes_benz_group_ex_daimler_buy-deutsche_bank_ag_1125176"
+      ]
+     ],
+     "y": "MBG.DE"
+    }
+   ]
+  },
   {
    "d": "2026-12-27",
    "titel": "Wochenrückblick am Sonntag: drei Häuser heben Carnival nach Rekordjahr an, Meta und Robinhood mit frischen Kaufvoten, DZ Bank und Goldman Sachs halten an MTU und Nemetschek fest",
@@ -1690,124 +1840,6 @@
       [
        "aktiencheck: Porsche AG: Barclays dreht auf Overweight, Aktie springt 4,3 Prozent, 14.12.2026",
        "https://aktiencheck.de/artikel/porsche-ag-aktienanalyse-barclays-dreht-auf-overweight-aktie-springt-43-prozent"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-14",
-   "titel": "Nach der Fed-Woche: frische Kaufvoten für Duolingo, Affirm und IBM, Fresenius und RWE mit Abstand zum Kursziel",
-   "markt": "Der Dax startet bei rund 25.280 Punkten in die Woche, das Rekordhoch von gut 27.000 Punkten aus dem November ist weit weg; Zinssorgen nach der Fed-Erhöhung und Zweifel an der Finanzierung des KI-Ausbaus belasten vor allem Chip- und KI-Werte. Am Donnerstag (17.12.) wird auch von der EZB eine Zinserhöhung erwartet, am selben Tag kommen Ifo und die Zahlen von Micron. Die Ölpreise haben im Ausverkauf deutlich nachgegeben, was den Inflationsdruck etwas mindern könnte. Die Stimmung ist frostig, Anleger sichern vor dem großen Verfall am Freitag Gewinne.",
-   "picks": [
-    {
-     "n": "Duolingo",
-     "t": "US26603R1068 · Nasdaq",
-     "y": "DUOL",
-     "kurs": 157.59,
-     "ziel": 200,
-     "cur": "$",
-     "haus": "JPMorgan (Bryan Smilek)",
-     "rating": "Overweight (vorher Neutral), 11.12.",
-     "these": "JPMorgan hebt das Kursziel von 155 auf 200 Dollar. Duolingo hat 2026 bewusst auf Nutzerwachstum und Lernwirkung statt auf Monetarisierung gesetzt; Smilek erwartet für 2027 einen ausgewogeneren Kurs mit weiter starkem Nutzerwachstum und wieder anziehenden Bookings.",
-     "jetzt": "Die Aktie liegt seit Jahresbeginn rund 5 Prozent im Minus; vom Schlusskurs vor der Studie (157,59 Dollar) sind es rund 27 Prozent bis zum neuen Ziel. Die Hochstufung kam erst am Freitag, die Aktie stieg darauf zeitweise um gut 8 Prozent.",
-     "risiko": "KI-Sprachtools könnten das Geschäftsmodell angreifen (Jefferies warnte vor dieser Gefahr), und höhere Ausgaben drücken die Marge; im aktuellen Tech-Ausverkauf schwanken Wachstumswerte stark.",
-     "q": [
-      [
-       "stock3: JPMorgan setzt auf Duolingo, Roblox und AppLovin, 11.12.2026",
-       "https://stock3.com/news/jpmorgan-setzt-auf-duolingo-roblox-und-applovin-17442449"
-      ],
-      [
-       "Unusual Whales: Why is Duolingo stock up? JPMorgan upgrade, 11.12.2026",
-       "https://unusualwhales.com/news/why-is-duolingo-stock-up-jpmorgan-upgrade-2026-12-11"
-      ]
-     ]
-    },
-    {
-     "n": "Affirm",
-     "t": "US00827B1061 · Nasdaq",
-     "y": "AFRM",
-     "kurs": 61.64,
-     "ziel": 96,
-     "cur": "$",
-     "haus": "RBC Capital",
-     "rating": "Outperform (vorher Sector Perform), 11.12.",
-     "these": "RBC hebt das Ziel von 83 auf 96 Dollar. Die mittelfristigen Wachstums- und Gewinnziele seien belastbarer als gedacht: größere Skalierung, breiter gestreute Wachstumstreiber, Vorteile bei Kreditprüfung und Refinanzierung sowie Produktivitätsgewinne durch KI. Laut MarketBeat raten 27 Analysten zum Kauf, 4 zum Halten, das Durchschnittsziel liegt bei knapp 97 Dollar.",
-     "jetzt": "Die Aktie hat sich vom Sommerhoch deutlich entfernt; vom Schlusskurs vor der Studie (61,64 Dollar) sind es rund 56 Prozent bis zum RBC-Ziel. Mit RBC schwenkt ein bisher skeptisches Haus um.",
-     "risiko": "Als Ratenkauf-Anbieter reagiert Affirm empfindlich auf steigende Zinsen und Kreditausfälle; nach dem Kurssprung am Freitag (+7,8 Prozent) sind Gewinnmitnahmen möglich.",
-     "q": [
-      [
-       "Goldesel: Affirm – RBC erhöht Kursziel auf 96 Dollar, 11.12.2026",
-       "https://goldesel.de/aktien/news/affirm-holdings-a-aktie-rbc-erhoht-kursziel-auf-96-dollar"
-      ],
-      [
-       "The Cerbat Gem: Affirm stock jumps 7.8% on analyst upgrade, 11.12.2026",
-       "https://www.thecerbatgem.com/2026/12/11/affirm-nasdaqafrm-stock-jumps-7-8-on-analyst-upgrade.html"
-      ]
-     ]
-    },
-    {
-     "n": "IBM",
-     "t": "US4592001014 · NYSE",
-     "y": "IBM",
-     "kurs": 275.3,
-     "ziel": 345,
-     "cur": "$",
-     "haus": "Citi (Fatima Boolani); JPMorgan; Morgan Stanley",
-     "rating": "Buy bestätigt, Ziel 280 → 345 $, 11.12.; JPMorgan Ziel 293 $",
-     "these": "Citi sieht in der Post-Quanten-Kryptografie einen kurzfristigen Wachstumstreiber mit mehrjährigem Modernisierungszyklus: Unternehmen und Behörden müssen ihre Verschlüsselung umstellen, und IBM war an drei der vier NIST-Standards beteiligt. Auch JPMorgan und Morgan Stanley haben am selben Tag ihre Ziele angehoben.",
-     "jetzt": "Gleich drei große Häuser erhöhten am Freitag die Ziele; vom Kurs zum Studienzeitpunkt (275,30 Dollar) sind es rund 25 Prozent bis zum Citi-Ziel. Anders als reine KI-Chipwerte ist IBM ein Software- und Beratungswert mit Dividende, der im aktuellen Halbleiter-Ausverkauf weniger angreifbar wirkt.",
-     "risiko": "Die Aktie hat nach der Quanten-Rallye bereits stark zugelegt, Morgan Stanley bleibt nur bei Equal Weight, und die PQC-Umsätze müssen sich in den Zahlen erst zeigen.",
-     "q": [
-      [
-       "aktiencheck: Kursziel-Radar KW 50 – die größten Hoch- und Herabstufungen, 12.12.2026",
-       "https://aktiencheck.de/artikel/kursziel-radar-hochstufungen-herabstufungen-kw-50-2026"
-      ],
-      [
-       "trading-treff: IBM-Aktie – Citi wittert Chance auf mehr Budgets, 05.12.2026",
-       "https://trading-treff.de/trading/ibm-aktie-citi-wittert-chance-auf-mehr-budgets"
-      ]
-     ]
-    },
-    {
-     "n": "Fresenius SE",
-     "t": "DE0005785604 · Xetra",
-     "y": "FRE.DE",
-     "kurs": 51.38,
-     "ziel": 62,
-     "cur": "€",
-     "haus": "Jefferies; JPMorgan; Goldman Sachs",
-     "rating": "Jefferies Buy, Ziel 62 €, 10.12.; JPMorgan Overweight, Ziel 60,40 €, 10.12.; Goldman Buy (Ende November hochgestuft), Ziel 67 €",
-     "these": "Mehrere große Häuser sind sich einig: Jefferies (Buy, 62 Euro) und JPMorgan (Overweight, 60,40 Euro) bestätigten am 10.12. ihre Kaufvoten, Goldman Sachs hatte Ende November auf Buy hochgestuft (67 Euro), Barclays sieht 65 Euro. Die Ziele stützen sich auf die angehobene Gewinnprognose des Gesundheitskonzerns (Kliniken Helios, Kabi).",
-     "jetzt": "Die Aktie ist von gut 52,50 Euro auf 51,38 Euro (Xetra-Schluss 11.12.) zurückgefallen, vor allem weil die rund 20-Prozent-Beteiligung an FMC nach einem Leerverkäufer-Bericht von Viceroy unter Druck steht, nicht wegen eigener Nachrichten. Bis zum Jefferies-Ziel sind es rund 21 Prozent, bis zum Goldman-Ziel rund 30 Prozent.",
-     "risiko": "Eskaliert der Streit um FMC (die DZ Bank hat FMC bereits auf Halten gesenkt), belastet das auch Fresenius; zudem drücken steigende Zinsen auf die Bewertung des verschuldeten Konzerns.",
-     "q": [
-      [
-       "aktiencheck: Fresenius-Aktie Dax-Verlierer am Mittag, 10.12.2026",
-       "https://aktiencheck.de/artikel/fresenius-aktie-dax-verlierer-am-mittag-2026-12-10"
-      ],
-      [
-       "finanznachrichten.de: Fresenius Aktien News (JPMorgan Overweight 60,40 €, Jefferies Buy 62 €)",
-       "https://www.finanznachrichten.de/nachrichten-aktien/fresenius-se-co-kgaa.htm"
-      ]
-     ]
-    },
-    {
-     "n": "RWE",
-     "t": "DE0007037129 · Xetra",
-     "y": "RWE.DE",
-     "kurs": 58.18,
-     "ziel": 81,
-     "cur": "€",
-     "haus": "Jefferies; JPMorgan (Javier Garrido)",
-     "rating": "Buy bestätigt, Ziel 75 → 81 €, 14.12.; JPMorgan Overweight, Ziel 75,50 €",
-     "these": "Neues Argument seit unserem Eintrag vom 11.12.: Jefferies hebt das Ziel um 6 auf 81 Euro und liegt damit über dem JPMorgan-Ziel von 75,50 Euro. RWE hatte im November die Jahresprognose bestätigt und will bei mehreren Kennzahlen das obere Ende der Spannen erreichen; die ersten neun Monate liefen stark.",
-     "jetzt": "Vom Freitagskurs (58,18 Euro bei Lang & Schwarz) sind es rund 39 Prozent bis zum neuen Jefferies-Ziel. Die Aktie hat im Zins-Schock nachgegeben, obwohl regulierte und langfristig kontrahierte Erträge sie robuster machen als den Gesamtmarkt.",
-     "risiko": "Steigende Zinsen verteuern den Ausbau von Wind- und Solarparks und drücken die Bewertung von Versorgern; die EZB-Sitzung am 17.12. kann den Druck verstärken.",
-     "q": [
-      [
-       "Goldesel: RWE – Jefferies hebt Kursziel um 6 Euro auf 81 Euro, 14.12.2026",
-       "https://goldesel.de/aktien/news/rwe-aktie-jefferies-hebt-kursziel-um-6-euro-auf-81-euro-an"
       ]
      ]
     }
