@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-29T06:11:16.000Z",
+ "updated": "2026-12-30T06:11:16.000Z",
  "days": [
+  {
+   "d": "2026-12-30",
+   "titel": "Letzter Xetra-Tag 2026, Dax sieben Tage in Folge im Plus: Jefferies sieht 33 Prozent Luft bei RWE, mwb bestätigt Infineon, JPMorgan setzt für 2027 auf Amazon, Argus hebt Edwards auf 125 Dollar, Deutsche Bank günstig bewertet",
+   "markt": "Heute endet das Börsenjahr auf Xetra schon um 14 Uhr, weiter geht es dort erst am 4. Januar. Der Dax schloss am Dienstag 0,15 Prozent höher bei 26.493,64 Punkten, der siebte Gewinntag in Folge, und liegt 2026 gut 8 Prozent im Plus. An der Wall Street drückten Technologiewerte: S&P 500 minus 0,3 Prozent auf 7.393,40 Punkte, Nasdaq minus 0,6 Prozent. Zehnjährige US-Anleihen rentieren bei 5,07 Prozent, US-Öl kostet knapp 79 Dollar, und in Seoul gab der Kospi heute früh um 1,7 Prozent nach. Um 20 Uhr folgt das Protokoll der US-Notenbank; der Handel ist dünn, größere Schwankungen sind möglich.",
+   "picks": [
+    {
+     "n": "Amazon",
+     "t": "US0231351067 · Nasdaq",
+     "kurs": 274.04,
+     "ziel": 365,
+     "cur": "$",
+     "haus": "JPMorgan (Doug Anmuth); TD Cowen (John Blackledge); Wells Fargo (Ken Gawrelski)",
+     "rating": "Overweight, Ziel 365 $, 11.12.; TD Cowen Buy, Ziel 340 → 360 $, 07.12.; Wells Fargo Overweight, Ziel 360 $, 14.12.",
+     "these": "Die Cloud-Sparte AWS wuchs im dritten Quartal um 39,3 Prozent auf rund 46 Mrd. Dollar, so schnell wie seit fast fünf Jahren nicht. TD Cowen erwartet 2027 ein Wachstum im niedrigen 40-Prozent-Bereich und dazu steigende Margen durch AWS und Werbung. Eigene Trainium-Chips sind ein weiterer Wachstumstreiber.",
+     "jetzt": "Zum Jahreswechsel steht Amazon auf mehreren Favoritenlisten für 2027: TD Cowen nennt die Aktie seine erste Wahl unter den großen Internetwerten, auch Citi führt sie auf. Vom Schlusskurs am 28.12. (274,04 Dollar) sind es rund 33 Prozent bis zum JPMorgan-Ziel. Am schwachen Dienstag hielt sich die Aktie mit minus 0,02 Prozent stabil, während Alphabet und Broadcom je rund 1,5 Prozent verloren.",
+     "risiko": "Der KI-Ausbau verschlingt Geld: Der freie Mittelzufluss lag in den zwölf Monaten bis Ende September bei minus 42,4 Mrd. Dollar. Wächst AWS langsamer als erhofft, wackeln viele Kursziele. Das Durchschnittsziel von 35 Häusern liegt mit rund 331 Dollar deutlich unter dem von JPMorgan.",
+     "q": [
+      [
+       "FinanceFeeds: Wall Street 2027 Stock Picks, 29.12.2026",
+       "https://financefeeds.com/wall-streets-biggest-stock-bets-for-2027-amazon-alphabet-microsoft-meta-and-broadcom/"
+      ],
+      [
+       "aktiencheck.de: Amazon Stock Forecast 2027, 35 Price Targets, 22.12.2026",
+       "https://aktiencheck.de/en/artikel/amazon-aktie-prognose-2027"
+      ],
+      [
+       "Yahoo Finance: TD Cowen Names AMZN Its Top 2027 Mega-Cap Internet Pick, 07.12.2026",
+       "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-amzn-stock-114357756.html"
+      ]
+     ],
+     "y": "AMZN"
+    },
+    {
+     "n": "RWE",
+     "t": "DE0007037129 · Xetra",
+     "kurs": 60.8,
+     "ziel": 81,
+     "cur": "€",
+     "haus": "Jefferies (Ahmed Farman); JPMorgan (Javier Garrido); Barclays",
+     "rating": "Buy, Ziel 75 → 81 €, 12.12.; JPMorgan Overweight, Ziel 68,50 → 75,50 €, 09.12.; Barclays Overweight, Ziel 73 €",
+     "these": "RWE verdient am Strombedarf der Rechenzentren mit: Der Konzern hat Stromverträge mit Meta, Oracle, Google und Amazon und über 3 Gigawatt Netzanschluss für Rechenzentren beantragt oder gesichert. In neun Monaten stieg das bereinigte operative Ergebnis (EBITDA) um 34,6 Prozent auf 4,58 Mrd. Euro.",
+     "jetzt": "Zwei Häuser haben ihre Ziele im Dezember deutlich angehoben, zehn von elf Analysten raten zum Kauf. Mit 60,80 Euro am Dienstag notiert die Aktie knapp unter ihrem Jahreshoch von 62 Euro. Bis zum Jefferies-Ziel sind es rund 33 Prozent, bis zum Durchschnittsziel von knapp 71 Euro rund 17 Prozent.",
+     "risiko": "Die Aktie ist 2026 schon um 34 Prozent gestiegen. Zwei geplante Verkäufe von Standorten für Rechenzentren verzögern sich, und gegen die Förderung neuer Gaskraftwerke läuft eine Klage. Sparen die Cloud-Konzerne, fehlt ein Teil der Fantasie. Bernstein sah im Juni nur 57 Euro.",
+     "q": [
+      [
+       "aktiencheck.de: RWE Aktie 2027, KI-Standorte brächten 46 Cent je Aktie, 30.12.2026",
+       "https://aktiencheck.de/artikel/rwe-aktie-2027-rechenzentren-strom-gas-ki"
+      ],
+      [
+       "aktiencheck.de: RWE Aktienanalyse, Jahreshoch in Reichweite, 29.12.2026",
+       "https://aktiencheck.de/artikel/rwe-aktienanalyse-gaskraftwerke-amprion-jahreshoch-in-reichweite-wie-viel"
+      ]
+     ],
+     "y": "RWE.DE"
+    },
+    {
+     "n": "Infineon",
+     "t": "DE0006231004 · Xetra",
+     "kurs": 49.17,
+     "ziel": 63,
+     "cur": "€",
+     "haus": "mwb research (Abed Jarad); Bank of America; Jefferies",
+     "rating": "Buy (bestätigt), Ziel 63 €, 29.12.; Bank of America Buy, Ziel 80 → 64 €, 15.12.; Jefferies Buy, Ziel 74 €, Dezember",
+     "these": "Infineon liefert Chips für Autos und für die Stromversorgung von KI-Rechenzentren. Dieses KI-Geschäft soll von rund 1,7 Mrd. Euro auf knapp 4 Mrd. Euro im laufenden Geschäftsjahr wachsen, der Konzernumsatz von 16,4 auf rund 20 Mrd. Euro. Bei Mikrocontrollern für Autos hat Infineon 36 Prozent Marktanteil.",
+     "jetzt": "mwb research bestätigte gestern die Kaufempfehlung: Das Umsatzziel von 1 Mrd. Euro mit Chips, die auch vor Quantencomputern schützen, könne schon 2030 statt 2031 erreicht werden. Die Aktie steht weit unter ihrem Hoch von 88,83 Euro, aber wieder über der 50-Tage-Linie. Bis zum mwb-Ziel sind es rund 28 Prozent, zehn von elf Analysten raten zum Kauf. Am 3. Februar kommen Quartalszahlen.",
+     "risiko": "Bank of America und HSBC haben ihre Ziele zuletzt gesenkt, und langfristig zeigt der Trend noch abwärts. Rund 29 Prozent des Umsatzes kommen aus China und Hongkong, dort drohen Gegenmaßnahmen zum US-Chipgesetz. Chipwerte waren gestern in den USA und heute früh in Seoul schwach.",
+     "q": [
+      [
+       "Investing.com: Infineon, Milliardenziel bei Quantensicherheits-Chips laut Analyst ein Jahr früher erreichbar, 29.12.2026",
+       "https://de.investing.com/news/stock-market-news/infineon-milliardenziel-bei-quantensicherheitschips-laut-analyst-bereits-ein-jahr-fruher-erreichbar-3824309"
+      ],
+      [
+       "aktiencheck.de: Infineon Aktie, Seoul schiebt den Chipwert an, 29.12.2026",
+       "https://aktiencheck.de/artikel/warum-steigt-infineon-aktie-heute-29-dezember-2026"
+      ],
+      [
+       "aktiencheck.de: Infineon Aktie Prognose, BofA kappt auf 64 Euro, 28.12.2026",
+       "https://aktiencheck.de/artikel/infineon-aktie-prognose-bofa-kappt-kursziel-openai-sorge-28-12-2026"
+      ]
+     ],
+     "y": "IFX.DE"
+    },
+    {
+     "n": "Deutsche Bank",
+     "t": "DE0005140008 · Xetra",
+     "kurs": 30.95,
+     "ziel": 41,
+     "cur": "€",
+     "haus": "Morgan Stanley; JPMorgan (Kian Abouhossein); Goldman Sachs (Chris Hallam)",
+     "rating": "Overweight, Ziel 40 → 41 €, 16.12.; JPMorgan Overweight (bestätigt), Ziel 41 €, 01.12.; Goldman Sachs Buy, Ziel 44,25 → 47,75 €, 03.11.",
+     "these": "Der Vorsteuergewinn stieg im dritten Quartal um 8 Prozent auf 2,63 Mrd. Euro, der Zinsüberschuss um 9 Prozent. Die Bank will ab 2026 rund 60 Prozent des Gewinns ausschütten. Mit einem Kurs-Gewinn-Verhältnis von knapp 8 für 2027 ist sie niedrig bewertet und kostet weniger als ihren Buchwert.",
+     "jetzt": "Während der Dax 2026 gut 8 Prozent gewann, liegt die Aktie rund 6,5 Prozent im Minus. Zuletzt stieg sie wieder über ihre 50- und 200-Tage-Linie. Vom Kurs am Dienstagmittag (30,95 Euro) sind es rund 32 Prozent bis zum Ziel von Morgan Stanley und JPMorgan. Die Jahreszahlen werden für Ende Januar erwartet.",
+     "risiko": "Nach Steuern wuchs der Gewinn im dritten Quartal nur um 2 Prozent. Banken reagieren empfindlich auf Zinsen und Konjunktur. MPCM senkte sein Ziel im Dezember leicht auf 40,70 Euro, Jefferies rät bei 33 Euro nur zum Halten.",
+     "q": [
+      [
+       "aktiencheck.de: Deutsche Bank Aktie Prognose, Konsens-Kursziel rund 37 Euro, 29.12.2026",
+       "https://aktiencheck.de/artikel/deutsche-bank-aktie-prognose-konsens-kursziel-37-euro-goldman-4775-29-12-2026"
+      ],
+      [
+       "finanzen.net: Goldman Sachs bewertet Deutsche Bank mit Buy, 04.11.2026",
+       "https://www.finanzen.net/nachricht/aktien/analyse-goldman-sachs-group-inc-bewertet-deutsche-bank-aktie-mit-buy-in-neuer-analyse-16036303"
+      ]
+     ],
+     "y": "DBK.DE"
+    },
+    {
+     "n": "Edwards Lifesciences",
+     "t": "US28176E1082 · NYSE",
+     "kurs": 105.43,
+     "ziel": 125,
+     "cur": "$",
+     "haus": "Argus; TD Cowen; Truist",
+     "rating": "Buy (bestätigt), Ziel auf 125 $ angehoben, 28.12.; TD Cowen Buy, Ziel 135 $, 07.12.; Truist Buy, Ziel 118 → 126 $, 07.12.",
+     "these": "Edwards stellt künstliche Herzklappen her. Der Umsatz stieg im dritten Quartal um 10,5 Prozent auf 1,72 Mrd. Dollar, der Gewinn je Aktie lag mit 0,80 Dollar über den erwarteten 0,74 Dollar. Argus schätzt, dass der Weltmarkt für Herzklappen Anfang der 2030er-Jahre mehr als 30 Mrd. Dollar groß sein könnte.",
+     "jetzt": "Argus hob das Ziel zu Wochenbeginn an und verweist auf schnelleres Wachstum, eine erhöhte Prognose und 4,2 Mrd. Dollar an flüssigen Mitteln. TD Cowen führt die Aktie als Favoriten für 2027 unter den großen Werten. Vom Kurs am Montag (105,43 Dollar) sind es rund 19 Prozent bis zum Argus-Ziel, 25 Analysten raten zum Kauf und zwei zum Halten. Medizintechnik hängt zudem weniger an der KI-Stimmung.",
+     "risiko": "Die Aktie steht nahe ihrem Jahreshoch von 108,94 Dollar und gilt laut InvestingPro als hoch bewertet. Ein Vizepräsident verkaufte am 9. Dezember rund 92 Prozent seiner direkt gehaltenen Aktien. Bernstein sieht mit 106 Dollar kaum noch Luft.",
+     "q": [
+      [
+       "MarketBeat: Edwards Lifesciences Given a $125.00 Price Target at Argus, 29.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-edwards-lifesciences-nyse-ew-given-a-12500-price-target-at-argus-2026-12-29/"
+      ],
+      [
+       "Investing.com: Edwards Lifesciences stock price target raised to $125 by Argus, Dezember 2026",
+       "https://www.investing.com/news/analyst-ratings/edwards-lifesciences-stock-price-target-raised-to-125-by-argus-on-growth-outlook-93CH-5104920"
+      ]
+     ],
+     "y": "EW"
+    }
+   ]
+  },
   {
    "d": "2026-12-29",
    "titel": "Dax sechs Tage in Folge im Plus: Rüstungswert RENK und CoreWeave mit dem größten Abstand zum Kursziel, Argus hebt Ulta Beauty auf 715 Dollar, frische Kaufvoten für Jenoptik und Safran nach Portfolio-Umbau",
@@ -1774,116 +1904,6 @@
       [
        "finanznachrichten.de (dpa-AFX): Barclays hebt Nordex auf 'Overweight' - Ziel hoch auf 48 Euro, 14.12.2026",
        "https://www.finanznachrichten.de/nachrichten-2026-12/70384341-analyse-flash-barclays-hebt-nordex-auf-overweight-ziel-hoch-auf-48-euro-016.htm"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-16",
-   "titel": "JPMorgan dreht bei Comcast, Barclays hebt Equinix, Deutsche Bank sieht Deutz und Saint-Gobain vorn, Ferrari bestätigt Ziele",
-   "markt": "Der DAX fiel am Dienstag um 0,85 % auf 25.141,77 Punkte und kämpft mit der 200-Tage-Linie; das Jahresplus ist auf 2,7 % geschrumpft. Die ZEW-Konjunkturerwartungen enttäuschten, Anleger halten sich vor dem Jahreswechsel zurück. Der Nasdaq hielt sich mit +0,2 % besser, Brent-Öl gab 2,3 % auf 82,9 Dollar nach, der Euro notierte bei 1,076 Dollar.",
-   "picks": [
-    {
-     "n": "Comcast",
-     "t": "US20030N1019 · Nasdaq",
-     "y": "CMCSA",
-     "kurs": 26.11,
-     "ziel": 34,
-     "cur": "$",
-     "haus": "JPMorgan (Sebastiano Petti)",
-     "rating": "Overweight (vorher Neutral), 15.12.",
-     "these": "Die geplante Abspaltung von NBCUniversal soll den Wert der Medien- und Freizeitsparte sichtbar machen, den das schwache Kabelgeschäft derzeit verdeckt. JPMorgan bewertet das Kabelgeschäft mit dem 5-Fachen und Inhalte/Parks mit dem 10-Fachen des EBITDA 2028.",
-     "jetzt": "Frische Hochstufung mit rund 30 % Abstand zum neuen Kursziel; die Trennung bis Mitte 2027 ist der konkrete Anlass, bei einem Schlusskurs von 26,11 Dollar am 14.12.",
-     "risiko": "JPMorgan erwartet selbst höhere Breitband-Kundenverluste als der Konsens ab 2027; Verzögerungen bei der Abspaltung würden die These schwächen.",
-     "q": [
-      [
-       "Yahoo Finance: JPMorgan gets bullish on Comcast ahead of 2027 separation, 15.12.2026",
-       "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-gets-bullish-comcast-ahead-134709539.html"
-      ],
-      [
-       "TradingView: JP Morgan upgrades Comcast to Overweight, PT $34",
-       "https://www.tradingview.com/news/tradingview:7e7bafd619c40:0-jp-morgan-upgrades-comcast-to-overweight-from-neutral-raises-price-target-to-34-from-29/"
-      ]
-     ]
-    },
-    {
-     "n": "Equinix",
-     "t": "US29444U7000 · Nasdaq",
-     "y": "EQIX",
-     "kurs": 1018.03,
-     "ziel": 1164,
-     "cur": "$",
-     "haus": "Barclays",
-     "rating": "Overweight (Hochstufung), 15.12.",
-     "these": "Größter Betreiber von Rechenzentren und Interconnection-Knoten weltweit; profitiert von der KI-getriebenen Nachfrage nach Rechenzentrumsfläche. Barclays stufte am selben Tag auch Digital Realty hoch, die Bank setzt also auf den ganzen Sektor.",
-     "jetzt": "Barclays hebt das Ziel auf 1.164 Dollar, gut 14 % über dem Kurs; die Aktie stieg am Dienstag um 4 %, während der S&P 500 nachgab: der Markt nimmt die Rotation in Rechenzentrums-REITs auf.",
-     "risiko": "Hohe Investitionen und steigende Zinsen belasten REIT-Bewertungen; sollten die KI-Ausgaben gekürzt werden, trifft das die Nachfrage nach Fläche.",
-     "q": [
-      [
-       "GuruFocus: Why Equinix stock is up today: Barclays upgrade to Overweight, 15.12.2026",
-       "https://www.gurufocus.com/news/9257851/why-equinix-eqix-stock-is-up-today-barclays-upgrade-to-overweight"
-      ],
-      [
-       "Daily Trade Alert: Analyst Upgrades and Downgrades for Tuesday, 12/15",
-       "https://dailytradealert.com/2026/12/15/analyst-upgrades-and-downgrades-for-tuesday-12-15/"
-      ]
-     ]
-    },
-    {
-     "n": "Deutz",
-     "t": "DE0006305006 · Xetra",
-     "y": "DEZ.DE",
-     "kurs": 8.69,
-     "ziel": 14.5,
-     "cur": "€",
-     "haus": "Deutsche Bank Research (Mira Wiegratz)",
-     "rating": "Buy (bestätigt), 15.12.",
-     "these": "Der Motorenbauer hat nach einer Analystenveranstaltung seinen Ausblick für 2026 bestätigt. Die Zahlen für das laufende Geschäftsjahr sieht die Deutsche Bank als wichtigsten Kurstreiber.",
-     "jetzt": "Das Kursziel von 14,50 Euro liegt rund 67 % über dem Kurs zum Studienzeitpunkt; die bestätigte Prognose nimmt Unsicherheit heraus, während die Aktie zuletzt weiter auf 8,14 Euro nachgab.",
-     "risiko": "Zyklischer Nebenwert: schwächere Bau- und Landtechniknachfrage oder ein Prognoseverfehlen könnten den Kurs weiter drücken; hohe Schwankungen.",
-     "q": [
-      [
-       "finanzen.net: DEUTZ Buy (Deutsche Bank AG), 15.12.2026",
-       "https://www.finanzen.net/analyse/deutz_buy-deutsche_bank_ag_1125433"
-      ]
-     ]
-    },
-    {
-     "n": "Ferrari",
-     "t": "NL0011585146 · Mailand",
-     "y": "RACE.MI",
-     "kurs": 361.3,
-     "ziel": 420,
-     "cur": "€",
-     "haus": "JPMorgan (Jose M. Asumendi)",
-     "rating": "Overweight (bestätigt), 15.12.",
-     "these": "Nach einem Gespräch mit dem Management sieht JPMorgan die Ziele für 2026 weitgehend bestätigt und erwartet auch im kommenden Jahr strikte Kostendisziplin. Preissetzungsmacht und Auftragsbücher machen Ferrari weniger zyklisch als den übrigen Autosektor.",
-     "jetzt": "Rund 16 % Abstand zum Kursziel von 420 Euro; die bestätigten Ziele kommen, während sich Autowerte gerade von ihrer Schwächephase erholen.",
-     "risiko": "Hohe Bewertung; eine Abkühlung der Luxusnachfrage, Zölle oder Probleme beim E-Modell könnten die Prämie schrumpfen lassen.",
-     "q": [
-      [
-       "finanzen.at: Ferrari Overweight von JP Morgan Chase & Co. am 15.12.26",
-       "https://www.finanzen.at/analyse/ferrari-overweight-1125468"
-      ]
-     ]
-    },
-    {
-     "n": "Saint-Gobain",
-     "t": "FR0000125007 · Paris",
-     "y": "SGO.PA",
-     "kurs": null,
-     "ziel": 91,
-     "cur": "€",
-     "haus": "Deutsche Bank Research (Jon Bell)",
-     "rating": "Buy (vorher Hold), 14.12.",
-     "these": "Der Baustoffkonzern profitiert in den USA vom stabilen Nichtwohnbau, vor allem dank Rechenzentren. Die Deutsche Bank hebt das Ziel von 83 auf 91 Euro im Rahmen ihres Branchenausblicks für 2027.",
-     "jetzt": "Frische Hochstufung in einem Sektor, in dem die Bank Titelauswahl für entscheidend hält; der Kursrückgang am Studientag bietet einen günstigeren Einstieg.",
-     "risiko": "Politische Unsicherheit in Frankreich vor der Präsidentschaftswahl; die Erholung im europäischen Bau bleibt ungleichmäßig.",
-     "q": [
-      [
-       "investing.com/dpa-AFX: Deutsche Bank hebt Saint-Gobain auf Buy und Ziel auf 91 Euro, 14.12.2026",
-       "https://de.investing.com/news/economy-news/analyseflash-deutsche-bank-hebt-saintgobain-auf-buy-und-ziel-auf-91-euro-3810530"
       ]
      ]
     }
