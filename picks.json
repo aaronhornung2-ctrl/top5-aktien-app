@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-30T06:11:16.000Z",
+ "updated": "2026-12-31T06:11:55.000Z",
  "days": [
+  {
+   "d": "2026-12-31",
+   "titel": "Dax beendet 2026 mit acht Gewinntagen in Folge, Wall Street gibt nach: Goldman hebt Brink's auf 149 Dollar, DZ Bank sieht HENSOLDT bei 110 Euro, TD Cowen bleibt bei Exxon auf Kaufen, UniCredit mit dem größten Abstand zum Kursziel, AstraZeneca vor wichtigen Studiendaten",
+   "markt": "Der Dax hat das Jahr am Mittwoch mit 26.585 Punkten beendet, 0,35 Prozent höher und mit einem Jahresplus von 8,6 Prozent. Heute und morgen ruht der Xetra-Handel, weiter geht es am 4. Januar; die Wall Street handelt heute regulär bis 22 Uhr und pausiert dann bis Montag. In den USA fielen die Kurse am dritten Tag in Folge: S&P 500 minus 0,84 Prozent auf 7.331,44 Punkte, Nasdaq minus 0,83 Prozent, Dow minus 0,98 Prozent auf 49.962,51 Punkte. Das Protokoll der US-Notenbank deutet auf weitere Zinserhöhungen hin, zehnjährige US-Anleihen rentieren bei rund 5,07 Prozent, und Brent-Öl gab 2,6 Prozent auf 87,03 Dollar nach.",
+   "picks": [
+    {
+     "n": "UniCredit",
+     "t": "IT0005239360 · Borsa Italiana",
+     "kurs": 83.4,
+     "ziel": 108,
+     "cur": "€",
+     "haus": "Morgan Stanley (Noemi Peruch); Barclays (Paola Sabbione); Deutsche Bank (Giovanni Razzoli); JPMorgan (Kian Abouhossein)",
+     "rating": "Overweight, Ziel 105 → 108 €, 23.11.; Barclays Overweight, Ziel 106,30 €, 10.11.; Deutsche Bank Buy (vorher Hold), Ziel 78 → 101 €, 20.11.; JPMorgan Overweight, Ziel 99 €, 02.12.",
+     "these": "Der Nettogewinn stieg im dritten Quartal um 24 Prozent auf 3,3 Mrd. Euro, die Erlöse um rund 12 Prozent. Für 2026 peilt die Bank deutlich mehr als 11,5 Mrd. Euro Gewinn vor Sonderbelastungen an. Die Deutsche Bank kommt für 2028 auf ein Kurs-Gewinn-Verhältnis von 7,5, der Branchenschnitt liegt bei 8,7 (Stand Anfang Dezember).",
+     "jetzt": "Seit Dezember werden UniCredit 50,05 Prozent der Stimmrechte an der Commerzbank zugerechnet. Am 4. Februar soll eine Hauptversammlung den Aufsichtsrat neu besetzen, Konzernchef Andrea Orcel will dort den Vorsitz übernehmen. Vom Schlusskurs am Mittwoch (83,40 Euro) sind es rund 29 Prozent bis zum Ziel von Morgan Stanley. Anfang Dezember rieten sechs von sieben erfassten Häusern zum Kauf.",
+     "risiko": "Die Studien sind vier bis sieben Wochen alt, seither ist die Aktie bereits gestiegen. Die Eingliederung der Commerzbank kann teurer und langwieriger werden als geplant, vier Commerzbank-Vorstände haben ihren Abgang angeboten. RBC rät nur zum Halten (Ziel 100 Euro).",
+     "q": [
+      [
+       "Money.it: Piazza Affari chiude in lieve rialzo, 30.12.2026",
+       "https://www.money.it/piazza-affari-chiude-in-lieve-rialzo-30-12-2026"
+      ],
+      [
+       "aktiencheck.de: Commerzbank Aktienanalyse, UniCredit über 50 Prozent, 28.12.2026",
+       "https://aktiencheck.de/artikel/commerzbank-aktienanalyse-unicredit-50-prozent-umtauschwert-28-12-2026"
+      ],
+      [
+       "aktiencheck.de: UniCredit Aktie, 6 von 7 Analysten sagen Kaufen, 08.12.2026",
+       "https://aktiencheck.de/artikel/unicredit-aktie-bis-zu-108-euro-6-von-7-analysten-sagen-kaufen-warum-rbc"
+      ]
+     ],
+     "y": "UCG.MI"
+    },
+    {
+     "n": "ExxonMobil",
+     "t": "XOM · NYSE",
+     "kurs": 161.78,
+     "ziel": 189,
+     "cur": "$",
+     "haus": "TD Cowen (Jason Gabelman); JPMorgan; Scotiabank",
+     "rating": "Buy (bestätigt), Ziel 193 → 189 $, 29.12.; JPMorgan Overweight, Ziel 199 → 174 $, 15.12.; Scotiabank Sector Outperform (neu aufgenommen), Ziel 188 $, 14.12.",
+     "these": "Exxon verdiente im dritten Quartal 4,23 Dollar je Aktie und damit mehr als die erwarteten 4,12 Dollar, der Umsatz stieg um 32,6 Prozent auf 110,5 Mrd. Dollar. Für 2027 sind Aktienrückkäufe über 20 Mrd. Dollar geplant, sofern der Markt mitspielt. Die Dividende wurde 44 Jahre in Folge erhöht und bringt rund 2,6 Prozent.",
+     "jetzt": "TD Cowen hält die Produktionsprognose für 2027 für etwas zu vorsichtig und erwartet, dass sich die zuletzt schwachen Raffineriemargen ab Februar erholen. Am Mittwoch endete eine Serie von neun Gewinntagen mit einem kleinen Minus von 0,65 Prozent, zugleich gaben die Partner das Projekt Papua LNG für 13,85 Mrd. Dollar frei. Bis zum Ziel von TD Cowen sind es rund 17 Prozent. Zahlen werden Ende Januar erwartet.",
+     "risiko": "TD Cowen und JPMorgan haben ihre Ziele zuletzt gesenkt, und gut die Hälfte der Analysten rät nur zum Halten. Der Gewinn je Aktie dürfte 2027 laut Markterwartung sinken. Die Aktie ist 2026 schon über 30 Prozent gestiegen; fällt der Ölpreis weiter, etwa bei Entspannung im Nahen Osten, leidet der Gewinn.",
+     "q": [
+      [
+       "AnaChart: Exxon, TechnipFMC, Huntsman Price Targets, 30.12.2026",
+       "https://anachart.com/market-update/exxon-technipfmc-huntsman-price-targets-december-30-2026/"
+      ],
+      [
+       "GuruFocus: XOM Ends Nine-Day Rally on Papua LNG Investment Approval, 30.12.2026",
+       "https://www.gurufocus.com/news/9275923/xom-ends-nineday-rally-on-papua-lng-investment-approval"
+      ],
+      [
+       "MarketBeat: ExxonMobil Stock Price Target Lowered at TD Cowen, 29.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-exxonmobil-nyse-xom-stock-price-target-lowered-at-td-cowen-2026-12-29/"
+      ],
+      [
+       "aktiencheck.de: ExxonMobil Stock, Best Year Since 2022, 30.12.2026",
+       "https://aktiencheck.de/en/artikel/exxonmobil-aktie-bestes-jahr-seit-2022-raffineriemarge-30-12-2026-6-uhr"
+      ]
+     ],
+     "y": "XOM"
+    },
+    {
+     "n": "AstraZeneca",
+     "t": "GB0009895292 · NYSE",
+     "kurs": 175.7,
+     "ziel": 198,
+     "cur": "$",
+     "haus": "Durchschnitt der US-Analysten (MarketBeat); HSBC (Rajesh Kumar); Barclays (James Gordon); JPMorgan (Richard Vosser)",
+     "rating": "Moderate Buy (15 Kaufen, 1 Halten), Durchschnittsziel 198 $, 28.12.; HSBC Buy (vorher Hold), Ziel 139 → 165 £, 10.12.; Barclays Overweight, Ziel 170 → 175 £, 16.12.; JPMorgan Overweight, Ziel 170 £, 15.12.",
+     "these": "Der Umsatz des Pharmakonzerns stieg in neun Monaten um 8 Prozent auf 46,9 Mrd. Dollar, der bereinigte Gewinn je Aktie um 14 Prozent auf 8,00 Dollar. Krebsmedikamente sind der wichtigste Wachstumstreiber. Mit der geplanten Übernahme von Rhythm für bis zu 11,2 Mrd. Dollar verstärkt sich AstraZeneca bei seltenen Krankheiten.",
+     "jetzt": "HSBC hat die Aktie im Dezember hochgestuft, weil 2027 mehrere wichtige Studienergebnisse anstehen, darunter Anfang des Jahres die Lungenkrebsstudie AVANZAR. Vom Schlusskurs am Mittwoch (175,70 Dollar) sind es rund 13 Prozent bis zum Durchschnittsziel. Pharma hängt zudem weniger an Konjunktur und KI-Stimmung, und der Kurs liegt klar unter dem Jahreshoch von 212,71 Dollar.",
+     "risiko": "Fällt die AVANZAR-Studie negativ aus, dürfte der Kurs leiden; im September scheiterte bereits eine Brustkrebsstudie. Die Rhythm-Übernahme wird mit Schulden bezahlt und belastet den Gewinn zunächst. Die Deutsche Bank sieht nur 120 Pfund und damit Rückschlagpotenzial.",
+     "q": [
+      [
+       "MarketBeat: AstraZeneca Stock Rating, Konsens 198 Dollar, 28.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-astrazeneca-nyse-azn-stock-rating-cut-to-buy-b-at-weiss-ratings-2026-12-28/"
+      ],
+      [
+       "ad-hoc-news.de: HSBC stuft Pharmawert auf Buy hoch, 10.12.2026",
+       "https://www.ad-hoc-news.de/boerse/news/corporate-news/astrazeneca-aktie-hsbc-stuft-pharmawert-auf-buy-hoch/70662411"
+      ],
+      [
+       "aktiencheck.de: AstraZeneca Aktie Prognose, Barclays hebt auf 175 Pfund, 16.12.2026",
+       "https://aktiencheck.de/artikel/astrazeneca-aktie-prognose-barclays-175-pfund-rhythm-kursziele-16-dezember-2026"
+      ],
+      [
+       "Kraken: AZN Schlusskurs, 30.12.2026",
+       "https://www.kraken.com/stocks/azn"
+      ]
+     ],
+     "y": "AZN"
+    },
+    {
+     "n": "Brink's",
+     "t": "US1096961040 · NYSE",
+     "kurs": 133.67,
+     "ziel": 149,
+     "cur": "$",
+     "haus": "Goldman Sachs (George Tong)",
+     "rating": "Buy (bestätigt), Ziel 135 → 149 $, 29.12.",
+     "these": "Brink's transportiert Bargeld und betreibt Geldautomaten und Kassenlösungen für den Handel. Der bereinigte Gewinn je Aktie stieg im dritten Quartal um 18 Prozent auf 2,46 Dollar und lag über den erwarteten 2,21 Dollar. Durch den Kauf des Geldautomaten-Spezialisten NCR Atleos für 6,6 Mrd. Dollar will Brink's bis Ende 2029 jährlich 200 Mio. Dollar an Kosten sparen.",
+     "jetzt": "Goldman Sachs hob das Ziel am Dienstag nach guten Daten zu den Weihnachtsausgaben an, die Aktie sprang um 5 Prozent und erreichte am Mittwoch ein neues Jahreshoch. Die EU-Kommission hat die Übernahme von NCR Atleos ohne Auflagen genehmigt, der Abschluss wird für Anfang Januar erwartet. Vom Schlusskurs am Dienstag (133,67 Dollar) sind es rund 11 Prozent bis zum Goldman-Ziel.",
+     "risiko": "Der Kauf treibt die Schulden nach oben: Allein im Dezember nahm Brink's rund 3,6 Mrd. Dollar über Anleihen auf. Der ausgewiesene Nettogewinn fiel im dritten Quartal um 60 Prozent auf 15 Mio. Dollar. Nur wenige Häuser beobachten die Aktie, und langfristig wird weniger bar bezahlt.",
+     "q": [
+      [
+       "GuruFocus: Why Is Brink's Stock Up Today? Goldman Sachs Lifts Target to $149, 29.12.2026",
+       "https://www.gurufocus.com/news/9274545/why-is-brinks-bco-stock-up-today-goldman-sachs-lifts-target-to-149"
+      ],
+      [
+       "Kalkine: Brink's Stock Rises Today, 30.12.2026",
+       "https://kalkine.com/news/industrials/brinks-nysebco-stock-rises-today-as-shares-add-to-tuesdays-jump"
+      ],
+      [
+       "Daily Political: Brink's Hits New 52-Week High, 30.12.2026",
+       "https://www.dailypolitical.com/2026/12/30/brinks-nysebco-hits-new-52-week-high-after-analyst-upgrade.html"
+      ]
+     ],
+     "y": "BCO"
+    },
+    {
+     "n": "HENSOLDT",
+     "t": "DE000HAG0005 · Xetra",
+     "kurs": 98.78,
+     "ziel": 110,
+     "cur": "€",
+     "haus": "DZ Bank (Holger Schmidt); JPMorgan (Lucy Fitzgerald); Stifel",
+     "rating": "Kaufen (bestätigt), fairer Wert 90 → 110 €, 30.12.; JPMorgan Overweight, Ziel 105 → 115 €, 08.12.; Stifel Buy, Ziel 90 → 105 €, 11.11.",
+     "these": "HENSOLDT baut Radare und Sensoren für die Verteidigung. Der Auftragseingang stieg in neun Monaten um 77 Prozent, der Auftragsbestand liegt bei 10,37 Mrd. Euro. Das ist mehr als das Dreifache des für 2026 erwarteten Umsatzes von rund 2,8 Mrd. Euro. Bis 2030 will der Konzern auf 6 Mrd. Euro Umsatz kommen.",
+     "jetzt": "Die DZ Bank hob ihren fairen Wert gestern kräftig an und sieht einen Wachstumstrend über das Ende des Jahrzehnts hinaus bei steigender Profitabilität. Vom Kurs am Mittwoch (98,78 Euro) sind es rund 11 Prozent bis zum fairen Wert der DZ Bank und rund 16 Prozent bis zum JPMorgan-Ziel. Auf Xetra ist die Aktie erst am 4. Januar wieder handelbar.",
+     "risiko": "Die Aktie ist teuer: Schon bei 94,52 Euro lag das Kurs-Gewinn-Verhältnis für 2027 bei rund 43. Der Kurs steht über dem Durchschnittsziel von 96,80 Euro, und die Deutsche Bank stufte im Dezember auf Halten ab. Fortschritte bei Friedensgesprächen können Rüstungswerte schnell drücken.",
+     "q": [
+      [
+       "finanzen.net: HENSOLDT Kaufen (DZ BANK), 30.12.2026",
+       "https://www.finanzen.net/analyse/hensoldt_kaufen-dz_bank_1125684"
+      ],
+      [
+       "finanzen.net: DZ Bank hebt Kursziel an und bestätigt Kaufen, 30.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/neues-kursziel-hensoldt-aktie-kaufen-von-dz-bank-00-16137926"
+      ],
+      [
+       "aktiencheck.de: Hensoldt Aktie Prognose, JPMorgan sieht 115 Euro, 10.12.2026",
+       "https://aktiencheck.de/artikel/hensoldt-aktie-prognose-kurs-auf-konsens-kursziel-jpmorgan-sieht-115-euro"
+      ]
+     ],
+     "y": "HAG.DE"
+    }
+   ]
+  },
   {
    "d": "2026-12-30",
    "titel": "Letzter Xetra-Tag 2026, Dax sieben Tage in Folge im Plus: Jefferies sieht 33 Prozent Luft bei RWE, mwb bestätigt Infineon, JPMorgan setzt für 2027 auf Amazon, Argus hebt Edwards auf 125 Dollar, Deutsche Bank günstig bewertet",
@@ -1786,124 +1936,6 @@
       [
        "finanzen.at: Sanofi Buy von Deutsche Bank AG am 17.12.26",
        "https://www.finanzen.at/analyse/sanofi-buy-1125550"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-17",
-   "titel": "Hochstufungs-Welle an der Wall Street: HSBC dreht bei General Motors, Barclays bei Caterpillar, Piper Sandler bei P&G; JPMorgan bleibt bei DHL optimistisch, Barclays setzt auf Nordex",
-   "markt": "Die Wall Street erholte sich am Mittwoch deutlich: Der S&P 500 stieg um 1,2 % auf 6.974 Punkte, der Nasdaq Composite um 1,5 %, angeführt von Chipwerten (Philadelphia-Halbleiterindex +6 %). Gleichzeitig zogen die Renditen an, die zehnjährige US-Anleihe rentiert mit 4,90 %, und der Ölpreis stieg wieder; Europa und Asien schlossen überwiegend schwächer. Heute steht die EZB im Fokus, erwartet wird eine Zinserhöhung um 25 Basispunkte, nachdem die Fed vergangene Woche bereits angehoben hat. Die Stimmung bleibt vorsichtig, Analysten setzen verstärkt auf günstig bewertete Zykliker und Defensive.",
-   "picks": [
-    {
-     "n": "General Motors",
-     "t": "US37045V1008 · NYSE",
-     "y": "GM",
-     "kurs": 80.89,
-     "ziel": 105,
-     "cur": "$",
-     "haus": "HSBC",
-     "rating": "Buy (vorher Hold), 16.12.",
-     "these": "HSBC erwartet stabile Profitabilität und weiter steigende Gewinne je Aktie, gestützt durch Aktienrückkäufe. Für 2027 rechnet die Bank mit einem bereinigten Gewinn je Aktie von 15,57 Dollar, rund 13 % mehr als im Vorjahr, obwohl die Absatzmengen wegen des Modellwechsels bei den T1-Pickups leicht sinken dürften.",
-     "jetzt": "Frische Hochstufung mit einem um 40 % angehobenen Kursziel (von 75 auf 105 Dollar); vom Schlusskurs von 80,89 Dollar am 15.12. sind das knapp 30 % Abstand bei einer weiterhin niedrigen Bewertung.",
-     "risiko": "HSBC nennt steigende Kosten durch teurere Speicherchips; ein schwächerer US-Automarkt oder Zölle könnten die Margen belasten.",
-     "q": [
-      [
-       "Investing.com: HSBC upgrades General Motors stock rating to Buy, raises price target to $105, 16.12.2026",
-       "https://www.investing.com/news/analyst-ratings/hsbc-upgrades-general-motors-stock-rating-to-buy-raises-price-target-to-105-93CH-5089308"
-      ],
-      [
-       "Benzinga: Top 5 Upgrades For Wednesday, 16.12.2026",
-       "https://benzinga.com/analyst-stock-ratings/upgrades/26/12/64199664/this-adobe-analyst-is-no-longer-bearish-here-are-top-5-upgrades-for-wednesday"
-      ]
-     ]
-    },
-    {
-     "n": "Caterpillar",
-     "t": "US1491231015 · NYSE",
-     "y": "CAT",
-     "kurs": 528.5,
-     "ziel": 625,
-     "cur": "$",
-     "haus": "Barclays (Adam Seiden)",
-     "rating": "Overweight (vorher Equal Weight), 16.12.",
-     "these": "Barclays sieht die Fundamentaldaten wieder Tritt fassen: Ersatzbedarf, Infrastrukturausgaben, eine Erholung im Bergbau und das Energiegeschäft mit Turbinen und Motoren für KI-Rechenzentren sollen die Gewinne 2027 tragen. Dazu kommt ein Rekord-Auftragsbestand von 78 Milliarden Dollar.",
-     "jetzt": "Caterpillar wird mit etwa dem 16,5-Fachen der erwarteten Gewinne bewertet, Deere mit fast dem 30-Fachen; das relative KGV ist nahe einem 10-Jahres-Tief. Das neue Ziel liegt rund 18 % über dem Schlusskurs von 528,50 Dollar am 15.12.",
-     "risiko": "Barclays hat das Kursziel zugleich von 900 auf 625 Dollar gesenkt; die Einstufung ist vor allem ein relativer Bewertungsaufruf. Ein schwacher Einkaufsmanagerindex oder höhere Zinsen könnten die Erholung verzögern.",
-     "q": [
-      [
-       "Invezz: Caterpillar stock rises as Barclays upgrades shares, cuts price target to $625, 16.12.2026",
-       "https://invezz.com/news/2026/12/16/caterpillar-stock-rises-as-barclays-upgrades-shares-cuts-price-target-to-625/"
-      ],
-      [
-       "Benzinga: Top 5 Upgrades For Wednesday, 16.12.2026",
-       "https://benzinga.com/analyst-stock-ratings/upgrades/26/12/64199664/this-adobe-analyst-is-no-longer-bearish-here-are-top-5-upgrades-for-wednesday"
-      ]
-     ]
-    },
-    {
-     "n": "Procter & Gamble",
-     "t": "US7427181091 · NYSE",
-     "y": "PG",
-     "kurs": 171.84,
-     "ziel": 194,
-     "cur": "$",
-     "haus": "Piper Sandler (Michael Lavery)",
-     "rating": "Overweight (vorher Neutral), 16.12.",
-     "these": "Piper Sandler sieht P&G auf Kurs zum oberen Ende der Prognose für das organische Umsatzwachstum von 1 bis 3 % und hat mehr Zuversicht für das kommende Geschäftsjahr. Die Investitionen in Daten, Digitalisierung und KI zahlten sich aus; dazu plant P&G 10 Milliarden Dollar Produktivitätseinsparungen bis 2030.",
-     "jetzt": "In einem nervösen Markt mit steigenden Zinsen bietet der Konsumgüterriese Stabilität; Piper Sandler hebt als einziger Basiskonsumwert die Einstufung, während Hershey und PepsiCo gesenkt werden. Das Ziel liegt rund 13 % über dem Schlusskurs von 171,84 Dollar am 15.12.",
-     "risiko": "Höhere Rohstoff- und Energiekosten und ein schwächerer Konsum könnten die Margen drücken; als defensiver Wert hinkt die Aktie in starken Rallyes oft hinterher.",
-     "q": [
-      [
-       "Yahoo Finance: Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo, 16.12.2026",
-       "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-shakes-staples-coverage-130244338.html"
-      ],
-      [
-       "Benzinga: Top 5 Upgrades For Wednesday, 16.12.2026",
-       "https://benzinga.com/analyst-stock-ratings/upgrades/26/12/64199664/this-adobe-analyst-is-no-longer-bearish-here-are-top-5-upgrades-for-wednesday"
-      ]
-     ]
-    },
-    {
-     "n": "DHL Group",
-     "t": "DE0005552004 · Xetra",
-     "y": "DHL.DE",
-     "kurs": 55.42,
-     "ziel": 73.5,
-     "cur": "€",
-     "haus": "JPMorgan (Alexia Dogani); Deutsche Bank Research (Jaime Rowbotham)",
-     "rating": "Overweight bestätigt, 16.12.; Buy (Ziel 66 €), 02.12.",
-     "these": "JPMorgan erwartet ein starkes viertes Quartal und ist für 2027 positiv; die Express-Sendungsmengen dürften zum Jahresende im hohen einstelligen Prozentbereich gestiegen sein. Die Deutsche Bank verweist auf knappe Kapazitäten und hohe Luftfrachtraten, die DHL einen starken Jahresabschluss bescheren sollten.",
-     "jetzt": "Zwei große Häuser sehen deutliches Potenzial, die Aktie fiel am Mittwoch dennoch um 1,2 % auf 55,42 Euro. Bis zum JPMorgan-Ziel sind es gut 30 %; die Quartalszahlen im Frühjahr sind der nächste Prüfstein.",
-     "risiko": "Eine Abkühlung des Welthandels, Zölle oder sinkende Frachtraten würden das Express- und Frachtgeschäft treffen.",
-     "q": [
-      [
-       "finanznachrichten.de (dpa-AFX): JPMorgan stuft DHL Group auf 'Overweight', 16.12.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-12/70407064-jpmorgan-stuft-dhl-group-auf-overweight-322.htm"
-      ],
-      [
-       "finanznachrichten.de (dpa-AFX): Deutsche Bank hebt Ziel für DHL Group auf 66 Euro - 'Buy', 02.12.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-12/70284369-analyse-flash-deutsche-bank-hebt-ziel-fuer-dhl-group-auf-66-euro-buy-016.htm"
-      ]
-     ]
-    },
-    {
-     "n": "Nordex",
-     "t": "DE000A0D6554 · Xetra",
-     "y": "NDX1.DE",
-     "kurs": 39.38,
-     "ziel": 48,
-     "cur": "€",
-     "haus": "Barclays (Vlad Sergievskii)",
-     "rating": "Overweight (vorher Equal Weight), 14.12.",
-     "these": "Barclays erwartet, dass Nordex mittelfristig Marktanteile in den USA gewinnt und von einer recht günstigen Reform des Erneuerbare-Energien-Gesetzes profitiert. Während die Bank den europäischen Investitionsgütersektor wegen Überinvestitionen negativ sieht, nimmt sie Nordex ausdrücklich aus.",
-     "jetzt": "Frische Hochstufung mit einem Kursziel-Sprung von 38 auf 48 Euro; die Aktie reagierte mit einem Plus von 2,5 % auf 39,38 Euro am 15.12., bis zum Ziel bleiben rund 22 %. Die EEG-Reform ist der konkrete Anlass.",
-     "risiko": "Windturbinenbauer sind anfällig für Projektverzögerungen, Preisdruck und höhere Zinsen; ein ungünstigerer EEG-Kompromiss würde die These schwächen.",
-     "q": [
-      [
-       "finanznachrichten.de (dpa-AFX): Barclays hebt Nordex auf 'Overweight' - Ziel hoch auf 48 Euro, 14.12.2026",
-       "https://www.finanznachrichten.de/nachrichten-2026-12/70384341-analyse-flash-barclays-hebt-nordex-auf-overweight-ziel-hoch-auf-48-euro-016.htm"
       ]
      ]
     }
