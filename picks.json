@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-31T06:11:55.000Z",
+ "updated": "2027-01-01T06:11:26.000Z",
  "days": [
+  {
+   "d": "2027-01-01",
+   "titel": "Neujahr, Börsen geschlossen: Argus hebt DuPont auf 176 Dollar, Stifel Jazz Pharmaceuticals auf 300 Dollar, Freedom Broker startet Bunge mit Kaufen und dem größten Abstand zum Kursziel, Airbus vor den Auslieferungszahlen, Volkswagen als Auto-Favorit von Barclays",
+   "markt": "Heute ruht der Handel an Xetra und Wall Street, weiter geht es am Montag, 4. Januar. An der Wall Street endete 2026 mit dem vierten Verlusttag in Folge: S&P 500 minus 0,90 Prozent auf 7.265,61 Punkte, Nasdaq minus 0,96 Prozent, Dow minus 0,88 Prozent auf 49.520,78 Punkte; im Gesamtjahr gewann der S&P 500 gut 6 Prozent. Brent-Öl sprang aus Sorge vor neuen US-Angriffen auf den Iran auf 90,33 Dollar, zehnjährige US-Anleihen rentieren bei rund 5,21 Prozent. Der Dax hatte sein Jahr schon am Mittwoch mit 26.585 Punkten beendet; nach den schwachen US-Vorgaben ist am Montag ein verhaltener Start möglich.",
+   "picks": [
+    {
+     "n": "DuPont",
+     "t": "DD · NYSE",
+     "kurs": 150.28,
+     "ziel": 176,
+     "cur": "$",
+     "haus": "Argus (Alexandra Yates); Wells Fargo; Mizuho",
+     "rating": "Buy (bestätigt), Ziel 156 → 176 $, 31.12.; Wells Fargo Overweight, Ziel 170 → 180 $, 21.12.; Mizuho Outperform, Ziel 165 → 180 $, 11.12.",
+     "these": "DuPont liefert Spezialmaterialien für Medizintechnik, Wasseraufbereitung und Industrie. Im dritten Quartal stieg der Umsatz aus eigener Kraft um 5 Prozent, der bereinigte Gewinn je Aktie um 62 Prozent auf 2,09 Dollar. Argus lobt margenstarke Geschäfte mit überdurchschnittlichen Wachstumschancen und einen soliden Mittelzufluss, der höhere Dividenden und weitere Aktienrückkäufe erlaubt.",
+     "jetzt": "Drei Häuser haben ihre Ziele im Dezember angehoben, Argus erst gestern. DuPont hat zudem die Prognose für 2026 erhöht und wollte im vierten Quartal weitere eigene Aktien für 250 Mio. Dollar kaufen. Vom zuletzt gemeldeten Schlusskurs (150,28 Dollar) sind es rund 17 Prozent bis zum Argus-Ziel, das Jahreshoch liegt bei 162,60 Dollar.",
+     "risiko": "Goldman Sachs ist neutral und nannte im September nur 153 Dollar. Ein Verwaltungsrat verkaufte im November Aktien für rund 13 Mio. Dollar. Das Geschäft hängt teilweise an der Industriekonjunktur, und hohe Zinsen drücken auf die Bewertung.",
+     "q": [
+      [
+       "TipRanks/The Fly: DuPont price target raised to $176 from $156 at Argus, 31.12.2026",
+       "https://www.tipranks.com/news/the-fly/dupont-price-target-raised-to-176-from-156-at-argus-thefly-news"
+      ],
+      [
+       "MarketScreener: Argus Adjusts Price Target on DuPont, mit Kurs, 31.12.2026",
+       "https://www.marketscreener.com/news/argus-adjusts-price-target-on-dupont-de-nemours-to-176-from-156-ce7959d9db8ef423"
+      ],
+      [
+       "Defense World: DuPont, Analystenziele im Überblick, 28.12.2026",
+       "https://www.defenseworld.net/2026/12/28/dupont-de-nemours-inc-dd-shares-sold-by-cresset-asset-management-llc.html"
+      ],
+      [
+       "StockTitan: DuPont Q3 2026, Umsatz und Prognose",
+       "https://www.stocktitan.net/news/DD/du-pont-reports-third-quarter-2026-4dezhyfvdvj2.html"
+      ]
+     ],
+     "y": "DD"
+    },
+    {
+     "n": "Jazz Pharmaceuticals",
+     "t": "JAZZ · Nasdaq",
+     "kurs": 232.37,
+     "ziel": 300,
+     "cur": "$",
+     "haus": "Stifel (Annabel Samimy); Piper Sandler",
+     "rating": "Buy (bestätigt), Ziel 275 → 300 $, 30.12.; Piper Sandler Overweight, Ziel 330 $",
+     "these": "Jazz wandelt sich vom Spezialisten für Schlafmedizin zum Krebsmittel-Anbieter. Der Umsatz stieg im dritten Quartal um 10 Prozent auf den Rekord von 1,24 Mrd. Dollar, die Jahresprognose wurde auf 4,775 bis 4,85 Mrd. Dollar angehoben. Dem Krebsmittel Ziihera werden Spitzenumsätze von 3 bis 5 Mrd. Dollar im Jahr zugetraut.",
+     "jetzt": "Ziihera ist in den USA seit August für die Erstbehandlung bestimmter Magen- und Speiseröhrentumore zugelassen, 2027 wird das erste volle Verkaufsjahr. Im Januar spricht das Management auf der JPMorgan-Gesundheitskonferenz. Die Aktie ist binnen 30 Tagen um rund 6 Prozent gefallen; vom Kurs bei 232,37 Dollar sind es rund 29 Prozent bis zum Stifel-Ziel, das Durchschnittsziel liegt fast gleichauf bei rund 299 Dollar.",
+     "risiko": "Bernstein senkte das Ziel auf 220 Dollar, weil ein Mittel von Amgen dem Lungenkrebsmedikament Zepzelca Konkurrenz macht. Wegen eines Zukaufs fiel im dritten Quartal ein ausgewiesener Verlust von 3,88 Dollar je Aktie an. Insider haben in drei Monaten Aktien für rund 22 Mio. Dollar verkauft, und 2026 ist der Kurs schon um rund 40 Prozent gestiegen.",
+     "q": [
+      [
+       "Investing.com: Jazz stock price target raised to $300 by Stifel, 30.12.2026",
+       "https://www.investing.com/news/analyst-ratings/jazz-pharmaceuticals-stock-price-target-raised-to-300-by-stifel-on-growth-outlook-93CH-5107389"
+      ],
+      [
+       "GuruFocus: JAZZ Maintained by Stifel, PT Raised to $300, 30.12.2026",
+       "https://www.gurufocus.com/news/9275819/jazz-maintained-by-stifel-pt-raised-to-300"
+      ],
+      [
+       "Tickeron: Jazz, Stifel's $300 Target",
+       "https://tickeron.com/blogs/jazz-pharmaceuticals-jazz-stifel-s-300-target-points-to-29-upside-as-ziihera-s-2027-ramp-takes-shape-82518/"
+      ],
+      [
+       "Benzinga: Analyst Stock Ratings, Kurs",
+       "https://www.benzinga.com/analyst-stock-ratings"
+      ]
+     ],
+     "y": "JAZZ"
+    },
+    {
+     "n": "Bunge Global",
+     "t": "BG · NYSE",
+     "kurs": 90.61,
+     "ziel": 129,
+     "cur": "$",
+     "haus": "Freedom Broker (Raimzhan Bayterek); Barclays; JPMorgan",
+     "rating": "Buy (Erstbewertung), Ziel 129 $, 31.12.; Barclays Overweight, Ziel 150 → 135 $, 08.12.; JPMorgan Overweight, Ziel 140 → 139 $, 12.10.",
+     "these": "Bunge handelt und verarbeitet Agrarrohstoffe, vor allem Ölsaaten und Getreide. Im dritten Quartal lag der Gewinn je Aktie mit 2,56 Dollar über den erwarteten 2,41 Dollar, der Umsatz stieg um 7,4 Prozent auf 23,8 Mrd. Dollar. Laut Freedom Broker beruht das Gewinnwachstum bis 2027 auf Verbesserungen, die das Management selbst in der Hand hat, und weniger auf Steuervorteilen als bei Wettbewerbern.",
+     "jetzt": "Die Aktie stieg gestern nach der Erstbewertung gegen den schwachen Markt um rund 3,5 Prozent auf 90,61 Dollar (Stand Vormittag in New York). Sie liegt nahe dem Jahrestief von 83,60 Dollar und wird mit rund dem 15-Fachen des Gewinns bewertet. Bis zum Ziel sind es rund 42 Prozent, acht von neun Häusern raten zum Kauf, und zwei Verwaltungsräte kauften zuletzt selbst Aktien.",
+     "risiko": "Der Trend zeigt abwärts: Der Kurs liegt weit unter der 200-Tage-Linie von 111,85 Dollar, und nach den letzten beiden Quartalsberichten fiel die Aktie jeweils. Barclays hat das Ziel gesenkt. Die Gewinnspanne ist mit gut 1 Prozent sehr dünn, Ernten, Handelspolitik und Biosprit-Regeln wirken daher stark.",
+     "q": [
+      [
+       "GuruFocus: Why Bunge Stock Is Up Today, 31.12.2026",
+       "https://www.gurufocus.com/news/9276852/why-bunge-bg-stock-is-up-today-freedom-broker-starts-coverage-at-buy"
+      ],
+      [
+       "MarketBeat: Bunge Global Stock Picked Up by Freedom Broker, 31.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-bunge-global-nyse-bg-stock-picked-up-by-analysts-at-freedom-broker-2026-12-31/"
+      ],
+      [
+       "Investing.com: Freedom Broker initiates Bunge stock with Buy",
+       "https://ca.investing.com/news/stock-market-news/freedom-broker-initiates-bunge-stock-with-buy-sees-46-upside-93CH-5032980"
+      ]
+     ],
+     "y": "BG"
+    },
+    {
+     "n": "Airbus",
+     "t": "NL0000235190 · Xetra",
+     "kurs": 208,
+     "ziel": 262,
+     "cur": "€",
+     "haus": "Morgan Stanley; JPMorgan; Deutsche Bank (Christophe Menard)",
+     "rating": "Overweight, Ziel 262 €, 15.12.; JPMorgan Overweight, Ziel 250 €, 02.12.; Deutsche Bank Buy, Ziel 232 → 236 €, 08.12.",
+     "these": "Airbus sitzt auf einem Auftragsbestand von 9.310 Flugzeugen, das sind mehr als zehn Jahresproduktionen. In neun Monaten stieg der Umsatz um 7 Prozent auf 50,6 Mrd. Euro, das bereinigte operative Ergebnis um 8 Prozent auf 4,5 Mrd. Euro. Die Deutsche Bank zählt die Aktie zu ihren Favoriten für 2027 und sieht Aufholpotenzial gegenüber US-Konkurrenten.",
+     "jetzt": "Anfang Januar werden die Auslieferungszahlen für 2026 erwartet. Medien berichten von mehr als 850 Jets, das Ziel lag bei rund 870. Citi hält das Gewinnziel auch mit 850 bis 855 Maschinen für erreichbar. Vom Schlusskurs am Mittwoch (208,00 Euro) sind es rund 26 Prozent bis zum Ziel von Morgan Stanley und rund 15 Prozent bis zum Durchschnittsziel von etwa 240 Euro. Elf von 13 Häusern raten zum Kauf.",
+     "risiko": "Wird das Lieferziel verfehlt, kann der Kurs am Montag oder nach der Meldung nachgeben. Triebwerke von Pratt & Whitney bleiben auch 2027 knapp, und Goldman Sachs hat die Lieferschätzungen gesenkt. Berenberg und Jefferies raten bei 210 Euro nur zum Halten; ein höherer Ölpreis belastet die Airlines.",
+     "q": [
+      [
+       "aktiencheck.de: Airbus Aktienanalyse, nur rund 850 statt 870 Jets?, 31.12.2026",
+       "https://aktiencheck.de/artikel/airbus-aktienanalyse-auslieferungen-850-jets-jahresziel-31-12-2026"
+      ],
+      [
+       "finanzen.net: Airbus Buy (Deutsche Bank), 08.12.2026",
+       "https://www.finanzen.net/analyse/airbus_se_buy-deutsche_bank_ag_1125036"
+      ]
+     ],
+     "y": "AIR.DE"
+    },
+    {
+     "n": "Volkswagen Vz.",
+     "t": "DE0007664039 · Xetra",
+     "kurs": 69.74,
+     "ziel": 90,
+     "cur": "€",
+     "haus": "Barclays (Henning Cosman); Deutsche Bank",
+     "rating": "Overweight (bestätigt), Ziel 120 → 90 €, 14.12.; Deutsche Bank Buy, Ziel 100 → 90 €, 09.12.",
+     "these": "Barclays nennt Volkswagen seinen Favoriten unter Europas Autowerten und stufte die Branche für 2027 von negativ auf neutral hoch. Dafür sprechen laut der Bank Währungseffekte, neue Modelle, EU-Schutzmaßnahmen und eigene Sparprogramme. Die Aktie kostet nur rund das 3,5- bis 3,9-Fache des für 2027 erwarteten Gewinns und weniger als ein Fünftel des Buchwerts.",
+     "jetzt": "Nach zwei Prognosesenkungen ist viel Schlechtes im Kurs enthalten: Die Aktie verlor 2026 rund ein Drittel, hat sich seit dem November-Tief (61,62 Euro) aber um rund 13 Prozent erholt. Bis zum Barclays-Ziel sind es rund 29 Prozent, das Durchschnittsziel liegt mit 91,25 Euro fast gleichauf. Mitte Januar folgen die Auslieferungszahlen.",
+     "risiko": "Barclays und Deutsche Bank haben ihre Ziele gerade gesenkt. Seit heute sind Warnstreiks möglich, am 7. Januar folgt die dritte Tarifrunde. Die Auslieferungen in China fielen in neun Monaten um 30 Prozent, die operative Marge dürfte 2026 nur bei rund 1 Prozent liegen, und die Dividende könnte sinken. UBS ist neutral (Ziel 70 Euro).",
+     "q": [
+      [
+       "finanzen.net: Volkswagen Vz., Kursziele der Analysten im Dezember, 31.12.2026",
+       "https://www.finanzen.net/nachricht/aktien/volkswagen-vw-vz-aktie-einschaetzungen-und-kursziele-der-analysten-im-dezember-16139788"
+      ],
+      [
+       "finanzen.net: Volkswagen Overweight (Barclays), 14.12.2026",
+       "https://www.finanzen.net/analyse/volkswagen_vw_vz_overweight-barclays_capital_1125365"
+      ],
+      [
+       "aktiencheck.de: Volkswagen-Aktie, ist die Gewinnwarnung eingepreist?, 20.12.2026",
+       "https://aktiencheck.de/artikel/volkswagen-aktie-gewinnwarnung-eingepreist-januar-2027"
+      ]
+     ],
+     "y": "VOW3.DE"
+    }
+   ]
+  },
   {
    "d": "2026-12-31",
    "titel": "Dax beendet 2026 mit acht Gewinntagen in Folge, Wall Street gibt nach: Goldman hebt Brink's auf 149 Dollar, DZ Bank sieht HENSOLDT bei 110 Euro, TD Cowen bleibt bei Exxon auf Kaufen, UniCredit mit dem größten Abstand zum Kursziel, AstraZeneca vor wichtigen Studiendaten",
@@ -1818,124 +1964,6 @@
       [
        "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss: Dax knüpft an Vortagserholung an - Wochenplus, 18.12.2026",
        "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-1036847899"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-18",
-   "titel": "JPMorgan dreht bei Wells Fargo, Citi macht Dollar General zur Top-Idee 2027; Siemens, Heidelberg Materials und Sanofi mit großem Abstand zum Kursziel",
-   "markt": "Der DAX erholte sich am Donnerstag nach der dritten EZB-Zinserhöhung des Jahres um 1,4 % auf 25.176 Punkte und liegt wieder über der 200-Tage-Linie; Lagarde hält sich alle Optionen offen. An der Wall Street führte der Nasdaq 100 die Erholung an, der Dow legte fast 2 % zu. Die Fed hat zuletzt die Zinsen erhöht, der Ölpreis zog zuletzt auf gut 89 Dollar an; die Stimmung bleibt wegen Zins- und KI-Sorgen wacklig.",
-   "picks": [
-    {
-     "n": "Wells Fargo",
-     "t": "US9497461015 · NYSE",
-     "y": "WFC",
-     "kurs": 74.24,
-     "ziel": 92,
-     "cur": "$",
-     "haus": "JPMorgan (Vivek Juneja)",
-     "rating": "Overweight (vorher Neutral), 17.12.",
-     "these": "JPMorgan hält Großbanken nach dem Ausverkauf im Sektor für übermäßig abgestraft. Wells Fargo wird auf Basis der Gewinnschätzungen für 2028 niedriger bewertet als BNY Mellon und State Street; Aufwärtspotenzial sieht Juneja durch eine bessere Kosteneffizienz und eine sich stabilisierende Zinsmarge.",
-     "jetzt": "Die Aktie hat seit Jahresanfang mehr als 20 % verloren. Die frische Hochstufung mit Ziel 92 Dollar bedeutet rund 24 % Abstand zum Kurs von 74,24 Dollar; der MarketBeat-Konsens liegt mit 96,65 Dollar sogar noch höher.",
-     "risiko": "Eine flachere Zinskurve, strengere Kapitalvorgaben und Cyberrisiken nennt auch der Analyst als Gegenwind; weitere Zinserhöhungen könnten Kreditausfälle erhöhen.",
-     "q": [
-      [
-       "MarketBeat: Wells Fargo upgraded by JPMorgan, 17.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-wells-fargo-company-nyse-wfc-stock-rating-upgraded-by-jpmorgan-chase-co-2026-12-17/"
-      ],
-      [
-       "MyAllies: JPMorgan Upgrades Wells Fargo to Overweight Amid Attractive Valuation, 17.12.2026",
-       "https://news.apps.myallies.com/article/660376/jpmorgan-upgrades-wells-fargo-to-overweight-amid-attractive-valuation"
-      ],
-      [
-       "Benzinga: Top 5 Upgrades For Thursday, 17.12.2026",
-       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64241188/this-wells-fargo-analyst-turns-bullish-here-are-top-5-upgrades-for-thursday-2"
-      ]
-     ]
-    },
-    {
-     "n": "Dollar General",
-     "t": "US2566771059 · NYSE",
-     "y": "DG",
-     "kurs": 137.27,
-     "ziel": 165,
-     "cur": "$",
-     "haus": "Citi (Paul Lejuez)",
-     "rating": "Buy (vorher Neutral), 17.12.",
-     "these": "Citi nennt Dollar General ihre am besten umsetzbare Handelsidee für 2027: Der kurze Ergänzungseinkauf beim Discounter erweise sich als dauerhaft, es gebe mehrere Hebel für steigende Margen, und der anstehende CEO-Wechsel dürfte weniger störend verlaufen als der letzte.",
-     "jetzt": "Citi erwartet eine weiche Landung, rund 50 Basispunkte Zinssenkungen und Entlastung für Kunden mit kleinen Einkommen durch billigeren Sprit. Das Kursziel steigt von 133 auf 165 Dollar, rund 20 % über dem Schlusskurs von 137,27 Dollar.",
-     "risiko": "Ein schwächerer Arbeitsmarkt oder wieder steigende Benzinpreise treffen die Kernkundschaft direkt; der CEO-Wechsel bleibt ein Unsicherheitsfaktor.",
-     "q": [
-      [
-       "Benzinga: Top 5 Upgrades For Thursday, 17.12.2026",
-       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64241188/this-wells-fargo-analyst-turns-bullish-here-are-top-5-upgrades-for-thursday-2"
-      ],
-      [
-       "Tradingpedia: Citi Upgrades DG to Buy, Cuts WOOF to Sell for 2027, 17.12.2026",
-       "https://www.tradingpedia.com/2026/12/17/citi-upgrades-dg-to-buy-cuts-woof-to-sell-for-2027/"
-      ],
-      [
-       "Newsquawk: US Broker Moves, 17.12.2026",
-       "https://www.newsquawk.com/headlines/us-broker-moves-mu-downgraded-at-wells-fargo-dg-upgraded-at-citi"
-      ]
-     ]
-    },
-    {
-     "n": "Siemens",
-     "t": "DE0007236101 · Xetra",
-     "y": "SIE.DE",
-     "kurs": 253.9,
-     "ziel": 345,
-     "cur": "€",
-     "haus": "JPMorgan (Phil Buller)",
-     "rating": "Overweight (bestätigt), 17.12.",
-     "these": "JPMorgan erwartet einen starken Start ins neue Geschäftsjahr und rundum gute Ergebnisse. Siemens profitiert als Automatisierungs- und Digitalisierungskonzern von Investitionen in Fabriken, Netze und Rechenzentren.",
-     "jetzt": "Vor den Zahlen zum ersten Quartal am 11.02.2027 sieht Buller ein Kursziel von 345 Euro, das sind rund 36 % über dem Kurs von 253,90 Euro bei Studienveröffentlichung. Die Aktie zog am 17.12. bereits um gut 3 % an.",
-     "risiko": "Eine schwache Industriekonjunktur in China und Europa oder ein stärkerer Euro könnten das Wachstum im Automatisierungsgeschäft bremsen.",
-     "q": [
-      [
-       "finanzen.net: Siemens-Aktie: Overweight-Bewertung durch JP Morgan, 17.12.2026",
-       "https://www.finanzen.net/nachricht/aktien/siemens-aktie-overweight-bewertung-durch-jp-morgan-chase-co-16122901"
-      ]
-     ]
-    },
-    {
-     "n": "Heidelberg Materials",
-     "t": "DE0006047004 · Xetra",
-     "y": "HEI.DE",
-     "kurs": 163.95,
-     "ziel": 230,
-     "cur": "€",
-     "haus": "UBS (Julian Radlinger)",
-     "rating": "Buy (bestätigt), 16.12.",
-     "these": "UBS erwartet für 2027 eine Wachstumsbeschleunigung und hält die Prognosen für das neue Jahr für risikoarm. Die Umsatzschätzung für das vierte Quartal liegt leicht über dem Konsens.",
-     "jetzt": "Mit 230 Euro liegt das Ziel rund 40 % über dem Kurs von 163,95 Euro bei Studienveröffentlichung; der Rückgang am 17.12. macht den Einstieg vor den Q4-Zahlen am 25.02. günstiger.",
-     "risiko": "UBS liegt beim bereinigten Ebitda für das vierte Quartal 3 % unter dem Konsens; eine schwache Baukonjunktur und hohe Zinsen belasten die Nachfrage.",
-     "q": [
-      [
-       "finanzen.net: UBS AG bewertet die Heidelberg Materials-Aktie mit Buy, 17.12.2026",
-       "https://www.finanzen.net/nachricht/aktien/ubs-ag-buy-fuer-heidelberg-materials-aktie-16122634"
-      ]
-     ]
-    },
-    {
-     "n": "Sanofi",
-     "t": "FR0000120578 · Euronext Paris",
-     "y": "SAN.PA",
-     "kurs": 95.94,
-     "ziel": 115,
-     "cur": "€",
-     "haus": "Deutsche Bank Research (Emmanuel Papadakis)",
-     "rating": "Buy (bestätigt), 17.12.",
-     "these": "Nach dem Strategie-Update des Pharmakonzerns bleibt die Deutsche Bank bei Buy: Die neue Ausrichtung sei vielversprechend, und das Zielmolekül STAT6 könne in der künftigen Behandlung eine wichtige Rolle spielen.",
-     "jetzt": "Das Strategie-Update ist ein frischer Anlass; das Kursziel von 115 Euro liegt rund 20 % über dem Kurs von 95,94 Euro bei Studienveröffentlichung. Als defensiver Pharmawert ergänzt Sanofi die zyklischeren Titel des Tages.",
-     "risiko": "Die Umsetzung muss sich erst zeigen: Entscheidend sind konkrete Ergebnisse neuer Medikamente in den kommenden Jahren; Studienrückschläge würden die Aktie belasten.",
-     "q": [
-      [
-       "finanzen.at: Sanofi Buy von Deutsche Bank AG am 17.12.26",
-       "https://www.finanzen.at/analyse/sanofi-buy-1125550"
       ]
      ]
     }
