@@ -1,6 +1,136 @@
 {
- "updated": "2027-01-01T06:11:26.000Z",
+ "updated": "2027-01-02T06:11:33.000Z",
  "days": [
+  {
+   "d": "2027-01-02",
+   "titel": "Wochenrückblick im Schatten neuer Angriffe auf den Iran: Freedom Broker startet Antero Resources mit Kaufen und 62 Prozent Luft, BofA hebt Pinnacle West auf 115 Dollar, dazu Heidelberg Materials, Nordex und Fresenius als Favoriten für 2027",
+   "markt": "Die USA und Israel haben zum Jahresbeginn neue Luftangriffe auf den Iran begonnen, Teheran droht mit harter Vergeltung. Brent war schon am Donnerstag um 7,1 Prozent auf 90,33 Dollar gesprungen; im Wochenendhandel des Brokers IG stieg US-Öl um weitere knapp 8 Prozent, Bitcoin fiel unter 47.000 Dollar. Die Börsen öffnen erst am Montag wieder, und ein schwacher, sehr schwankender Start ist gut möglich: Der Dax schloss 2026 mit 26.585 Punkten, der S&P 500 mit 7.265,61 Punkten, beide also noch ohne Reaktion auf die Angriffe. In der Woche folgen deutsche Inflationsdaten (Dienstag) und der US-Arbeitsmarktbericht (Freitag).",
+   "picks": [
+    {
+     "n": "Antero Resources",
+     "t": "AR · NYSE",
+     "kurs": 33.28,
+     "ziel": 54,
+     "cur": "$",
+     "haus": "Freedom Broker (Sergey Pigarev); TD Cowen; Morgan Stanley",
+     "rating": "Buy (Erstbewertung), Ziel 54 $, 31.12.; TD Cowen Buy, Ziel 47 $, 10.12.; Morgan Stanley Overweight, Ziel 51 → 52 $, 18.11.",
+     "these": "Antero fördert Erdgas in den USA. Im dritten Quartal lag der Gewinn je Aktie mit 1,19 Dollar über den erwarteten 0,97 Dollar, die Förderung erreichte einen Rekord, und in zwölf Monaten blieben über 1 Mrd. Dollar freier Mittelzufluss. Freedom Broker erwartet nach der Übernahme von HG Energy sinkende Stückkosten und weitere Aktienrückkäufe.",
+     "jetzt": "Die Aktie steht nahe ihrem Jahrestief von 31,15 Dollar und kostet nur rund das 7,5-Fache des Gewinns. Vom Eröffnungskurs am Donnerstag (33,28 Dollar) sind es rund 62 Prozent bis zum Ziel von Freedom Broker und rund 47 Prozent bis zum Durchschnittsziel von 48,95 Dollar. Die neue Eskalation am Golf könnte Energiewerte am Montag zusätzlich stützen, das ist aber unsere Einschätzung und nicht Teil der Studie.",
+     "risiko": "Der Kurs hängt am US-Gaspreis, nicht direkt am Ölpreis. Mizuho hat wegen des schwächeren US-Gasmarkts auf neutral abgestuft (Ziel 37 Dollar), Barclays senkte das Ziel am 22.12. auf 41 Dollar. Der Kurs liegt unter der 50- und der 200-Tage-Linie, der Trend zeigt also abwärts.",
+     "q": [
+      [
+       "MarketBeat: Antero Resources Now Covered by Freedom Broker, 31.12.2026",
+       "https://www.marketbeat.com/instant-alerts/analyst-antero-resources-nyse-ar-now-covered-by-freedom-broker-2026-12-31/"
+      ],
+      [
+       "Investing.com: Freedom Broker initiates Antero Resources with Buy, $54 target",
+       "https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-antero-resources-stock-with-buy-rating-54-target-93CH-5108791"
+      ]
+     ],
+     "y": "AR"
+    },
+    {
+     "n": "Pinnacle West Capital",
+     "t": "PNW · NYSE",
+     "kurs": 99.1,
+     "ziel": 115,
+     "cur": "$",
+     "haus": "BofA Securities (Julien Dumoulin-Smith); KeyBanc; Mizuho",
+     "rating": "Buy (bestätigt), Ziel 113 → 115 $, 31.12.; KeyBanc Overweight, Ziel 113 $; Mizuho Outperform (hochgestuft), Ziel 109 $",
+     "these": "Der Stromversorger aus Arizona ist ein defensiver Wert mit rund 3,7 Prozent Dividendenrendite, die Ausschüttung stieg 15 Jahre in Folge. Im dritten Quartal lag der Gewinn je Aktie mit 3,49 Dollar über den erwarteten 3,34 Dollar. BofA rechnet für 2026 mit 5,15 Dollar je Aktie, etwas mehr als der Markt.",
+     "jetzt": "BofA hob das Ziel am letzten Handelstag des Jahres an. KeyBanc und Mizuho haben die Aktie hochgestuft, KeyBanc verweist auf bessere Aussichten bei der Regulierung in Arizona. Vom Schlusskurs am Mittwoch (99,10 Dollar) sind es rund 16 Prozent bis zum Ziel. In unruhigen Zeiten sind Versorger oft stabiler als der Gesamtmarkt.",
+     "risiko": "Die Gewinne hängen an Entscheidungen der Regulierungsbehörde zu den Strompreisen. Hohe Zinsen verteuern die Schulden und machen Dividendenwerte weniger attraktiv. BofA erwartet für das vierte Quartal einen kleinen Verlust von 0,05 Dollar je Aktie, und InvestingPro hält die Aktie für eher teuer.",
+     "q": [
+      [
+       "Benzinga: Top Analyst Forecasts For Thursday, Kurs und Ziel, 31.12.2026",
+       "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64536630/pinnacle-west-capital-to-rally-around-16-here-are-top-analyst-forecasts-for-thursday"
+      ],
+      [
+       "Investing.com: Pinnacle West price target raised to $115 by BofA",
+       "https://ca.investing.com/news/stock-market-news/pinnacle-west-stock-price-target-raised-to-115-by-bofa-on-earnings-outlook-93CH-5032983"
+      ]
+     ],
+     "y": "PNW"
+    },
+    {
+     "n": "Heidelberg Materials",
+     "t": "DE0006047004 · Xetra",
+     "kurs": 171.4,
+     "ziel": 230,
+     "cur": "€",
+     "haus": "UBS; JPMorgan (Elodie Rall); Barclays (Celine Soo-Huynh); Jefferies",
+     "rating": "Buy, Ziel 230 €, 17.12.; JPMorgan Overweight, Ziel 230 → 225 €, 15.12.; Barclays Overweight, Ziel 225 €, 09.12.; Jefferies Buy, Ziel 285 €, 15.12.",
+     "these": "JPMorgan und Barclays nennen den Zementkonzern ihren Favoriten unter Europas Baustoffwerten. Der Umsatz stieg im dritten Quartal um 10 Prozent auf 6,41 Mrd. Euro, das operative Ergebnis um 9 Prozent auf 1,28 Mrd. Euro, beides über den Erwartungen. Bis Ende 2028 will der Konzern weitere 300 Mio. Euro einsparen.",
+     "jetzt": "Im Januar steht die wichtige Preisrunde für 2027 an, der Konzern will die Preise stärker als die Inflation anheben. Nach dem Rückschlag Mitte Dezember sind es vom zuletzt gemeldeten Kurs (171,40 Euro) rund 34 Prozent bis zum UBS-Ziel; alle sechs im Dezember erfassten Studien sind positiv. Am 25. Februar folgen Jahreszahlen und Ausblick.",
+     "risiko": "Zement braucht viel Energie: Steigen Öl und Gas nach den Angriffen auf den Iran weiter, drückt das direkt auf den Gewinn. Am 15.12. fiel die Aktie nach vorsichtigen Aussagen des Konzerns um 7 Prozent. Offen ist auch die Reform des EU-Emissionshandels, und BNP Paribas erwartet erst 2028 eine Erholung am Bau.",
+     "q": [
+      [
+       "finanzen.ch: So schätzen die Analysten die Heidelberg Materials-Aktie im Dezember 2026 ein",
+       "https://www.finanzen.ch/nachrichten/aktien/so-schatzen-die-analysten-die-heidelberg-materials-aktie-im-dezember-2026-ein-1036857690"
+      ],
+      [
+       "aktiencheck.de: Baustoff-Aktien 2027, Favoriten der Großbanken, 26.12.2026",
+       "https://aktiencheck.de/artikel/baustoff-aktien-2027-favoriten-grossbanken"
+      ],
+      [
+       "aktiencheck.de: Heidelberg Materials Aktienanalyse, 04.12.2026",
+       "https://aktiencheck.de/artikel/heidelberg-materials-aktienanalyse-jpmorgan-kuert-den-zementriesen-zum-top"
+      ]
+     ],
+     "y": "HEI.DE"
+    },
+    {
+     "n": "Nordex",
+     "t": "DE000A0D6554 · Xetra",
+     "kurs": 41.22,
+     "ziel": 53.5,
+     "cur": "€",
+     "haus": "Goldman Sachs; Barclays (Vlad Sergievskii); Bank of America",
+     "rating": "Buy, Ziel 53,50 €, 11.12.; Barclays Overweight (vorher Equal Weight), Ziel 38 → 48 €, 14.12.; Bank of America Buy, Ziel 60 → 70 €, 01.12.",
+     "these": "Der Windanlagenbauer verdient deutlich mehr: Im dritten Quartal stieg der Umsatz um 28 Prozent auf rund 2,19 Mrd. Euro, der Überschuss von 51,7 auf 147,1 Mio. Euro. Der Auftragsbestand liegt bei rund 19,3 Mrd. Euro, und für 2026 hob Nordex das Ziel für die operative Marge (EBITDA) auf 11,5 bis 12,5 Prozent an.",
+     "jetzt": "Barclays hat die Aktie im Dezember hochgestuft, der Bundestag beschloss am 10.12. die EEG-Novelle und ein Netzpaket. Vom zuletzt gemeldeten Kurs (41,22 Euro) sind es rund 30 Prozent bis zum Goldman-Ziel. Teures Öl und die Lage am Golf können das Interesse an heimischer Energie stärken, das ist unsere Einschätzung. Jahreszahlen werden für den 24. Februar erwartet.",
+     "risiko": "RBC rät mit einem Ziel von 36 Euro zum Verkauf. Die Aktie ist 2026 schon um rund 40 Prozent gestiegen. Hohe Zinsen verteuern Windparks, der Preis je Megawatt sank im dritten Quartal leicht, und Konkurrenz aus China sowie die US-Politik bleiben Unsicherheiten.",
+     "q": [
+      [
+       "finanzen.ch: Experten sehen bei Nordex-Aktie Potenzial, Dezember 2026",
+       "https://www.finanzen.ch/nachrichten/aktien/experten-sehen-bei-nordex-aktie-potenzial-1036857712"
+      ],
+      [
+       "aktiencheck.de: Nordex Aktie, Auftragsboom und Margensprung, 17.12.2026",
+       "https://aktiencheck.de/artikel/nordex-aktie-auftragsboom-margensprung-und-die-grosse-chance-fuer-2027"
+      ],
+      [
+       "aktiencheck.de: Nordex und AUTO1, Kursziele 2027, 28.12.2026",
+       "https://aktiencheck.de/artikel/nordex-auto1-aktie-kursziele-2027-vergleich"
+      ]
+     ],
+     "y": "NDX1.DE"
+    },
+    {
+     "n": "Fresenius",
+     "t": "DE000FRE5EN2 · Xetra",
+     "kurs": 52.13,
+     "ziel": 60.4,
+     "cur": "€",
+     "haus": "JPMorgan (David Adlington); Goldman Sachs; Deutsche Bank",
+     "rating": "Overweight (bestätigt), Ziel 60,40 €, 18.12.; Goldman Sachs Ziel 67 €; Deutsche Bank Ziel 58 €",
+     "these": "Der Gesundheitskonzern betreibt Kliniken (Helios) und stellt Infusionen und Nachahmer-Biotechmittel (Biosimilars) her. Dieses Biosimilar-Geschäft wuchs im dritten Quartal aus eigener Kraft um 29 Prozent. Mit knapp dem 14-Fachen des für 2027 erwarteten Gewinns ist die Aktie moderat bewertet.",
+     "jetzt": "Alle neun erfassten Banken raten zum Kauf, im Schnitt mit einem Ziel von rund 63 Euro. Vom Kurs am Mittwoch (52,13 Euro) sind es rund 16 Prozent bis zum JPMorgan-Ziel und rund 29 Prozent bis zum Goldman-Ziel. Klinik- und Arzneigeschäft hängen wenig an Konjunktur und Ölpreis, das spricht für die Aktie in einer unruhigen Marktphase. Am 24. Februar folgen Jahreszahlen und Ausblick.",
+     "risiko": "JPMorgan hat die Gewinnschätzungen für 2027 und 2028 wegen der Kosten einer Partnerschaft mit WuXi Biologics gesenkt und liegt unter dem Marktschnitt. Sparpläne der Krankenkassen können die Kliniken treffen. Weil schon alle zum Kauf raten, würde eine Enttäuschung stärker wirken.",
+     "q": [
+      [
+       "aktiencheck.de: Fresenius Aktie Prognose 2027, 30.12.2026",
+       "https://aktiencheck.de/artikel/fresenius-aktie-prognose-2027-30-12-2026"
+      ],
+      [
+       "finanzen.net: Fresenius Overweight (JPMorgan), 18.12.2026",
+       "https://www.finanzen.net/analyse/fresenius_seco_overweight-jp_morgan_chase__co__1125578"
+      ]
+     ],
+     "y": "FRE.DE"
+    }
+   ]
+  },
   {
    "d": "2027-01-01",
    "titel": "Neujahr, Börsen geschlossen: Argus hebt DuPont auf 176 Dollar, Stifel Jazz Pharmaceuticals auf 300 Dollar, Freedom Broker startet Bunge mit Kaufen und dem größten Abstand zum Kursziel, Airbus vor den Auslieferungszahlen, Volkswagen als Auto-Favorit von Barclays",
@@ -1826,144 +1956,6 @@
       [
        "finanzen.net: Gerresheimer Buy (Berenberg), 14.12.2026",
        "https://www.finanzen.net/analyse/gerresheimer_buy-joh_berenberg_gossler__co_kg_berenberg_bank__1125328"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "d": "2026-12-19",
-   "titel": "Wochenrückblick: Wells Fargo und Ormat in einer Woche doppelt hochgestuft, Accenture und CarMax nach Zahlen mit zwei Kaufvoten, Siemens mit dem größten Abstand zum Kursziel",
-   "markt": "Eine Woche mit versöhnlichem Ende: Der Dax schloss am Freitag, dem großen Verfallstag, 1,15 Prozent höher bei 25.464,88 Punkten und gewann auf Wochensicht 0,6 Prozent, nachdem er am Mittwoch noch nahe an sein November-Zwischentief gefallen war; der MDax stieg um 0,95 Prozent auf 30.217 Punkte. Rückenwind kam von der Wall Street, wo Anleger auch vor dem Wochenende weiter zugriffen. Die EZB hat am Donnerstag zum dritten Mal in diesem Jahr die Zinsen erhöht, nachdem die Fed eine Woche zuvor angehoben hatte; der Ölpreis liegt bei rund 90 Dollar. Zins- und KI-Sorgen bleiben, Analysten setzen verstärkt auf günstig bewertete Banken, Dienstleister und Versorger.",
-   "picks": [
-    {
-     "n": "Wells Fargo",
-     "t": "US9497461015 · NYSE",
-     "y": "WFC",
-     "kurs": 78.16,
-     "ziel": 105,
-     "cur": "$",
-     "haus": "Oppenheimer (Chris Kotowski); JPMorgan (Vivek Juneja)",
-     "rating": "Outperform (vorher Perform), 18.12.; JPMorgan Overweight (vorher Neutral), Ziel 92 $, 17.12.",
-     "these": "Zwei Hochstufungen an zwei Tagen: Nach JPMorgan am Donnerstag dreht am Freitag auch Oppenheimer auf Kaufen. Kotowski und sein Kollege John Coffey halten Geschäftsbanken nach dem Ausverkauf für wieder günstig, verweisen auf stabile Fundamentaldaten und stufen neben Wells Fargo auch Citigroup hoch. JPMorgan sieht Spielraum durch bessere Kosteneffizienz und eine sich stabilisierende Zinsmarge.",
-     "jetzt": "Neues Argument seit unserem Eintrag vom 18.12.: Das Oppenheimer-Ziel von 105 Dollar liegt rund 34 Prozent über dem Kurs von 78,16 Dollar bei Veröffentlichung. Die Aktie hat seit Jahresanfang deutlich verloren und wird nur mit rund dem 10-Fachen des erwarteten Gewinns bewertet; wenn sich zwei Häuser binnen zwei Tagen umentscheiden, deutet das auf eine Sektorwende hin.",
-     "risiko": "Eine flachere Zinskurve, strengere Kapitalvorgaben und höhere Kreditausfälle bei weiter steigenden Zinsen; nach dem Kursanstieg seit Donnerstag ist ein Teil der Erholung schon gelaufen.",
-     "q": [
-      [
-       "GuruFocus: WFC Upgraded to Outperform by Oppenheimer, PT $105, 18.12.2026",
-       "https://www.gurufocus.com/news/9264300/wfc-upgraded-to-outperform-by-oppenheimer-pt-105"
-      ],
-      [
-       "SquawkNews: Most bank stock valuations make them cheap again, Oppenheimer says, 18.12.2026",
-       "https://squawknews.com/news/1107283-most-bank-stock-valuations-make-them-cheap-again-oppenheimer-says-market-talk"
-      ],
-      [
-       "MarketBeat: Wells Fargo upgraded by JPMorgan, 17.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-wells-fargo-company-nyse-wfc-stock-rating-upgraded-by-jpmorgan-chase-co-2026-12-17/"
-      ]
-     ]
-    },
-    {
-     "n": "Accenture",
-     "t": "IE00B4BNMY34 · NYSE",
-     "y": "ACN",
-     "kurs": 213.98,
-     "ziel": 260,
-     "cur": "$",
-     "haus": "Jefferies (Surinder Thind); William Blair",
-     "rating": "Buy (vorher Hold), Ziel 240 → 260 $, 18.12.; William Blair Overweight (vorher Equal Weight), 18.12.",
-     "these": "Nach soliden Zahlen zum ersten Geschäftsquartal (Umsatz 19,4 Mrd. Dollar, bereinigter Gewinn je Aktie 4,06 Dollar, beides über den Erwartungen; starke Auftragseingänge, operative Marge 17,2 Prozent) stufen gleich zwei Häuser hoch. Jefferies erwartet einen anhaltenden Investitionszyklus bei Unternehmen, weil KI, Modernisierung der IT und Cyberbedrohungen kaum noch zu ignorieren seien; William Blair sieht die Sorgen hinter seiner Abstufung im Juni weitgehend ausgeräumt.",
-     "jetzt": "Die Bewertung gibt laut William Blair der besseren Umsetzung kaum Kredit, obwohl die Sorge vor KI-Disruption nachlässt. Vom Schlusskurs am Donnerstag (213,98 Dollar) sind es rund 22 Prozent bis zum Jefferies-Ziel; die Aktie stieg am Freitag um knapp 4 Prozent.",
-     "risiko": "Jefferies erwartet kurzfristig weiter gedämpfte Nachfrage, das organische Wachstum hat noch nicht gedreht, und der Gewinnausblick wurde wegen des Dollars um rund 0,28 Dollar je Aktie gesenkt; Mizuho und Morgan Stanley haben ihre Ziele deshalb reduziert.",
-     "q": [
-      [
-       "Investing.com: Jefferies upgrades Accenture stock rating to Buy, raises price target to $260, 18.12.2026",
-       "https://www.investing.com/news/analyst-ratings/jefferies-upgrades-accenture-stock-rating-to-buy-raises-price-target-to-260-93CH-5094555"
-      ],
-      [
-       "Investing.com: Accenture stock rating upgraded by William Blair on bookings recovery, AI demand, 18.12.2026",
-       "https://www.investing.com/news/analyst-ratings/accenture-stock-rating-upgraded-by-william-blair-on-bookings-recovery-ai-demand-93CH-5094642"
-      ],
-      [
-       "Benzinga: Top 5 Upgrades For Friday, 18.12.2026",
-       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64286301/this-wayfair-analyst-turns-bullish-here-are-top-5-upgrades-for-friday"
-      ]
-     ]
-    },
-    {
-     "n": "CarMax",
-     "t": "US1431301027 · NYSE",
-     "y": "KMX",
-     "kurs": 56.29,
-     "ziel": 71,
-     "cur": "$",
-     "haus": "UBS (Joseph Spak); JPMorgan (Rajat Gupta)",
-     "rating": "Buy (vorher Neutral), Ziel 71 $, 18.12.; JPMorgan Overweight (vorher Neutral), Ziel 65 → 70 $, 18.12.",
-     "these": "Der größte US-Gebrauchtwagenhändler hat im dritten Quartal klar überzeugt: bereinigter Gewinn je Aktie 0,76 Dollar statt erwarteter 0,44 Dollar, Umsatz plus 15 Prozent auf 6,68 Mrd. Dollar. Dazu hob CarMax den Margenausblick für Garantieverlängerungen von 35 auf rund 60 Dollar je Fahrzeug an und erwartet einen geringeren Rückgang der Händlermarge. JPMorgan und UBS stufen daraufhin am selben Tag hoch.",
-     "jetzt": "Effizienzprogramm, niedrigere Kosten und klügere Preise zeigen Wirkung, während die Kundschaft laut Konzernchef robust bleibt. Vom Schlusskurs am Donnerstag (56,29 Dollar) sind es rund 26 Prozent bis zum UBS-Ziel; auch BofA, RBC, Truist, Mizuho und Morgan Stanley haben ihre Ziele angehoben.",
-     "risiko": "Die Aktie sprang am Freitag bereits um fast 8 Prozent auf rund 60,70 Dollar. Needham warnt vor schwierigeren Vergleichswerten und nachlassendem Rückenwind; hohe Kreditzinsen und Ausfälle in der Autofinanzierung bleiben Risiken.",
-     "q": [
-      [
-       "Benzinga: CarMax Stock Surges Again Friday: What's Going On?, 18.12.2026",
-       "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64307909/carmax-stock-surges-again-friday-whats-going-on"
-      ],
-      [
-       "Benzinga: Top 5 Upgrades For Friday, 18.12.2026",
-       "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64286301/this-wayfair-analyst-turns-bullish-here-are-top-5-upgrades-for-friday"
-      ],
-      [
-       "MarketBeat: CarMax upgraded by UBS Group, 18.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-carmax-nyse-kmx-stock-rating-upgraded-by-ubs-group-2026-12-18/"
-      ]
-     ]
-    },
-    {
-     "n": "Ormat Technologies",
-     "t": "US6866881021 · NYSE",
-     "y": "ORA",
-     "kurs": 88.27,
-     "ziel": 101,
-     "cur": "$",
-     "haus": "Jefferies; JPMorgan",
-     "rating": "Buy (vorher Hold), Ziel 101 $, 18.12.; JPMorgan Overweight (vorher Neutral), Ziel 98 $, 14.12.",
-     "these": "Der Geothermie-Spezialist wird innerhalb einer Woche zum zweiten Mal hochgestuft. Jefferies sieht die Bilanz nach der Kapitalerhöhung über 600 Mio. Dollar vom 10.12. entlastet und das Wachstum bei Geothermie und Energiespeichern finanziert; JPMorgan lobt die wiederkehrenden Cashflows und die Nachfrage nach Grundlaststrom rund um die Uhr für Rechenzentren.",
-     "jetzt": "Neues Argument seit unserem Eintrag vom 15.12.: Der Markt hat laut Finexus auf die Verwässerung durch die Kapitalerhöhung (zu 84,30 Dollar) überreagiert, jetzt gilt der Ausbau als durchfinanziert. Zur Eröffnung am Freitag bei 88,27 Dollar lag das Jefferies-Ziel rund 14 Prozent höher, der Konsens laut MarketBeat bei knapp 121 Dollar; vom 52-Wochen-Hoch bei 146 Dollar ist die Aktie weit entfernt.",
-     "risiko": "Versorger-ähnliche Werte leiden unter weiter steigenden Zinsen; Projektverzögerungen, Änderungen bei der Förderung und weitere Kapitalmaßnahmen sind Risiken. Der Abstand zum Jefferies-Ziel ist der kleinste in dieser Liste.",
-     "q": [
-      [
-       "MarketBeat: Ormat Technologies upgraded at Jefferies, 18.12.2026",
-       "https://www.marketbeat.com/instant-alerts/analyst-ormat-technologies-nyse-ora-upgraded-at-jefferies-financial-group-2026-12-18/"
-      ],
-      [
-       "Finexus: Analyst Upgrades and Funding Clarity Spark Pre-Market Surge for Ormat, 18.12.2026",
-       "https://api.finexus.net/api/news/earnings/139576/html"
-      ],
-      [
-       "MyAllies: J.P. Morgan Upgrades Ormat Technologies to Overweight, 14.12.2026",
-       "https://news.apps.myallies.com/article/654107/j-p-morgan-upgrades-ormat-technologies-to-overweight"
-      ]
-     ]
-    },
-    {
-     "n": "Siemens",
-     "t": "DE0007236101 · Xetra",
-     "y": "SIE.DE",
-     "kurs": 253.9,
-     "ziel": 345,
-     "cur": "€",
-     "haus": "JPMorgan (Phil Buller)",
-     "rating": "Overweight (bestätigt), 17.12.",
-     "these": "JPMorgan erwartet einen starken Start ins neue Geschäftsjahr und rundum gute Ergebnisse. Siemens profitiert als Automatisierungs- und Digitalisierungskonzern von Investitionen in Fabriken, Stromnetze und Rechenzentren.",
-     "jetzt": "Unter den Empfehlungen der Woche bietet Siemens den größten Abstand zum Ziel: 345 Euro liegen rund 36 Prozent über dem Kurs von 253,90 Euro bei Studienveröffentlichung. Mit der Dax-Erholung zum Wochenschluss und den Zahlen zum ersten Quartal am 11.02.2027 als nächstem Anlass ist die Aktie der deutsche Kernwert der Liste.",
-     "risiko": "Eine schwache Industriekonjunktur in China und Europa oder ein stärkerer Euro könnten das Automatisierungsgeschäft bremsen; steigende Zinsen dämpfen Investitionen der Kunden.",
-     "q": [
-      [
-       "finanzen.net: Siemens-Aktie: Overweight-Bewertung durch JP Morgan, 17.12.2026",
-       "https://www.finanzen.net/nachricht/aktien/siemens-aktie-overweight-bewertung-durch-jp-morgan-chase-co-16122901"
-      ],
-      [
-       "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss: Dax knüpft an Vortagserholung an - Wochenplus, 18.12.2026",
-       "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-1036847899"
       ]
      ]
     }
